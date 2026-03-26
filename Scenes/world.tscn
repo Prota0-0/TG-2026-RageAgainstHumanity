@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bt8dlldbb3awo"]
 
 [ext_resource type="Script" uid="uid://di18hwwb01cgy" path="res://Scripts/Player/Player.gd" id="1_a02cp"]
+[ext_resource type="PackedScene" uid="uid://0s1ojat8m4cj" path="res://Assets/Braço/generic_hand.gltf" id="2_go701"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_go701"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -30,40 +31,68 @@ environment = SubResource("Environment_8j60k")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 8.72652, 0)
 shadow_enabled = true
 
-[node name="CSGBox3D2" type="CSGBox3D" parent="." unique_id=361808766]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.622667, 1.2520347, -1.3612444)
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=235332100]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.724524, 1.2520347, -1.3612444)
 use_collision = true
-size = Vector3(0.48876953, 4.241699, 36.301147)
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="." unique_id=1404460761]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.41472626, 1.2520347, 16.723934)
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=361808766]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.34719, 0, -12.939545)
+use_collision = true
+size = Vector3(0.48876953, 4.241699, 10.422058)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1612698539]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.34719, 0, 12.695442)
+use_collision = true
+size = Vector3(0.48876953, 4.241699, 10.422058)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="CSGCombiner3D" unique_id=2082132008]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 43.612797, 0, 7.533248)
+use_collision = true
+size = Vector3(0.48876953, 4.241699, 18.197357)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="CSGCombiner3D" unique_id=492276411]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 67.04518, 0, -7.351755)
+use_collision = true
+size = Vector3(0.48876953, 4.241699, 18.197357)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1404460761]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 17.309797, 0, 18.085178)
 use_collision = true
 size = Vector3(0.48876953, 4.241699, 34.553406)
 
-[node name="CSGBox3D5" type="CSGBox3D" parent="." unique_id=2136231812]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.41472626, 1.2520347, -19.472157)
+[node name="CSGBox3D5" type="CSGBox3D" parent="CSGCombiner3D" unique_id=2136231812]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 17.309797, 0, -18.110912)
 use_collision = true
 size = Vector3(0.48876953, 4.241699, 34.553406)
 
-[node name="CSGBox3D4" type="CSGBox3D" parent="." unique_id=677038647]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.724525, 1.2520347, -1.3612444)
+[node name="CSGBox3D4" type="CSGBox3D" parent="CSGCombiner3D" unique_id=677038647]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9073486e-06, 0, 0)
 use_collision = true
 size = Vector3(0.48876953, 4.241699, 36.301147)
 
-[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=405088530]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.45235538, -1.3696666, -1.5)
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=405088530]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.272167, -2.6217012, -0.13875556)
 material_override = SubResource("StandardMaterial3D_a02cp")
 use_collision = true
 size = Vector3(34.379883, 1.0822754, 35.850586)
 
-[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=2015227906]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.49422753, 0)
+[node name="CSGBox3D9" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1879848861]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 92.86988, -2.6217012, -0.13875556)
+material_override = SubResource("StandardMaterial3D_a02cp")
+use_collision = true
+size = Vector3(34.379883, 1.0822754, 35.850586)
+
+[node name="Prota" type="CharacterBody3D" parent="." unique_id=2015227906]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.49422753, 0)
 script = ExtResource("1_a02cp")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=700711409]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Prota" unique_id=700711409]
 shape = SubResource("ConvexPolygonShape3D_a02cp")
 
-[node name="Head" type="Node3D" parent="CharacterBody3D" unique_id=2112762463]
+[node name="Head" type="Node3D" parent="Prota" unique_id=2112762463]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35403895, 0)
 
-[node name="Camera3D" type="Camera3D" parent="CharacterBody3D/Head" unique_id=874435408]
+[node name="Camera3D" type="Camera3D" parent="Prota/Head" unique_id=874435408]
+
+[node name="Hand" parent="Prota/Head/Camera3D" unique_id=1976682609 instance=ExtResource("2_go701")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7237787, -1.5869166, -0.6519181)
