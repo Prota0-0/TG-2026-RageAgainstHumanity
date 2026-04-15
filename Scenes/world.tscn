@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bt8dlldbb3awo"]
 
-[ext_resource type="Script" uid="uid://di18hwwb01cgy" path="res://Scripts/Player/Player.gd" id="1_a02cp"]
-[ext_resource type="PackedScene" uid="uid://0s1ojat8m4cj" path="res://Assets/Braço/generic_hand.gltf" id="2_go701"]
+[ext_resource type="PackedScene" uid="uid://cdqwimno4qhiu" path="res://Scenes/prota.tscn" id="1_a02cp"]
+[ext_resource type="PackedScene" uid="uid://drfhg8npl1wxp" path="res://Scenes/pause_menu.tscn" id="2_go701"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_go701"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -18,9 +18,6 @@ glow_enabled = true
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a02cp"]
 albedo_color = Color(0, 0.4509804, 0, 1)
-
-[sub_resource type="ConvexPolygonShape3D" id="ConvexPolygonShape3D_a02cp"]
-points = PackedVector3Array(-0.12520654, -0.532801, -0.4805069, 0.022783129, 0.4760704, 0.49888408, 0.16971254, 0.5591441, 0.46417162, 0.23105091, -0.8035912, 0.32045516, 0.40741014, 0.651043, -0.24352328, -0.4827893, 0.59484255, 0.082213186, -0.3628679, -0.68231165, 0.2896967, 0.46904355, -0.65452886, -0.06627126, -0.12744367, 0.8427015, -0.33810276, -0.39343542, -0.6839421, -0.24471663, 0.43825462, 0.62330925, 0.20084947, 0.0841477, 0.977454, 0.11479468, -0.06820232, -0.9764576, -0.12927033, 0.20054972, -0.56312895, -0.4514544, -0.18552664, 0.59545326, -0.4534751, -0.27336287, 0.59226835, 0.40775412, -0.0069364863, -0.47682306, 0.49966025, 0.37582088, -0.5886136, 0.31695515, 0.111579016, 0.5630594, -0.48117727, -0.41725034, 0.5278656, -0.27049688, -0.48454633, -0.59697217, -0.06650971, -0.27974695, 0.90856135, 0.05333608, -0.25019687, -0.8807117, 0.20531891, 0.263647, -0.90277094, -0.1273943, 0.29336792, 0.8715263, -0.15719566, 0.3734115, -0.5263189, -0.32824618, 0.4996626, 0.47664148, -0.0068885577, 0.053105574, 0.8750009, 0.32470253, -0.15454252, -0.5908538, 0.4658794, -0.09727988, -0.7823577, -0.39818847, -0.3876489, -0.49817133, 0.31564978, -0.30067965, -0.58799505, -0.38890144)
 
 [node name="World" type="Node3D" unique_id=317098201]
 
@@ -84,17 +81,9 @@ material_override = SubResource("StandardMaterial3D_a02cp")
 use_collision = true
 size = Vector3(34.379883, 1.0822754, 35.850586)
 
-[node name="prota" type="CharacterBody3D" parent="." unique_id=2015227906]
+[node name="prota" parent="." unique_id=570270767 instance=ExtResource("1_a02cp")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.18315947, 0)
-script = ExtResource("1_a02cp")
+dashForce = 20
+dashCooldown = 1
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="prota" unique_id=700711409]
-shape = SubResource("ConvexPolygonShape3D_a02cp")
-
-[node name="hand" parent="prota" unique_id=1976682609 instance=ExtResource("2_go701")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7237787, -1.0342305, -0.6519181)
-
-[node name="head" type="Node3D" parent="prota" unique_id=2112762463]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
-
-[node name="Camera3D" type="Camera3D" parent="prota/head" unique_id=874435408]
+[node name="PauseMenu" parent="." unique_id=1912172386 instance=ExtResource("2_go701")]

@@ -21,6 +21,13 @@ var mover_camera : bool = true
 @onready var camera: Camera3D = $head/Camera3D
 @onready var head: Node3D = $head
 
+#Variáveis do Dash
+@export var dashForce = 0
+@export var dashCooldown = 0
+var canDash = true
+var doDash = false
+
+
 func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
@@ -48,7 +55,11 @@ func _physics_process(delta: float) -> void:
 	# Se não estiver no chão adiciona velocidade para baixo relativo a gravidade
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-	
+		
+	#DashInput
+	if Input.is_action_just_pressed("dash") and canDash:
+		_do_dash()
+		
 	# Cuida do pulo
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = velocidade_pulo
@@ -79,10 +90,30 @@ func _physics_process(delta: float) -> void:
 	else:
 		velocity.x = lerp(velocity.x, direction.x * speed, delta * 7.0)
 		velocity.z = lerp(velocity.z, direction.z * speed, delta * 7.0)
-
 	# FOV
 	var velocity_clamped = clamp(velocity.length(), 0.5, speed * 2)
 	var target_fov = BASE_FOV + FOV_CHANGE * velocity_clamped
 	camera.fov = lerp(camera.fov, target_fov, delta * 8.0)
 	
+	# Dash
+	if doDash:
+		var dashDir = direction
+		velocity = dashDir * dashForce * 3
+		velocity.y = 0
+	
 	move_and_slide()
+
+#Timer do Dash
+func _do_dash() -> void:
+	canDash = false
+	doDash = true
+	
+	#Quanto tempo dura o Dash
+	var dashDuration = 0.2
+	await get_tree().create_timer(dashDuration).timeout
+	doDash = false
+	
+	await get_tree().create_timer(dashCooldown).timeout
+	canDash = true
+	
+	pass
