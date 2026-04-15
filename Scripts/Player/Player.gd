@@ -3,70 +3,83 @@ extends CharacterBody3D
 
 #Variavais de velocidade
 var speed
-@export var VELOCIDADE_ANDANDO = 5.0
-@export var VELOCIDADE_CORRENDO = 20.0
-@export var JUMP_VELOCITY = 4.8
-@export var SENSITIVITY = 0.004
+@export_category("Controle")
+var mover_camera : bool = true
+
+@export_category("Velocidades")
+@export var velocidade_andando : float = 5
+@export var velocidade_correndo : float = 20
+@export var velocidade_pulo : float = 4.5
+@export var sensibilidade : float = 0.004
 
 #FOV Variaveis
-@export var BASE_FOV = 75.0
-@export var FOV_CHANGE = 1.5
+@export_category("FOV")
+@export var BASE_FOV : int = 75
+@export var FOV_CHANGE  : float = 1.5
 
-#Define a gravidade do jogo (Por padrão é 9.8)
-var gravity = 9.8
+#Seta a variavel para para o calculo da camera
+@onready var camera: Camera3D = $head/Camera3D
+@onready var head: Node3D = $head
 
-#Seta as variaveis para para o calculo da camera
-@onready var head = $Head
-@onready var camera = $Head/Camera3D
-
-#Pega o mouse ao iniciar o jogo
-func _ready():
+func _ready() -> void:
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
-#Ao encontrar o movimento do mouse rotaciona a cabeça na direção do mouse. Tambem limita o Eixo X de movimentação
-func _unhandled_input(event):
-	if event is InputEventMouseMotion:
-		head.rotate_y(-event.relative.x * SENSITIVITY)
-		camera.rotate_x(-event.relative.y * SENSITIVITY)
-		camera.rotation.x = clamp(camera.rotation.x, deg_to_rad(-40), deg_to_rad(60))
+func _unhandled_input(event: InputEvent) -> void:
+	#Segue o mouse se apertar com o botao esquerdo na tela
+	if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
+		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+		mover_camera = true
+	#Nao segue se apertar esc
+	if Input.is_key_pressed(KEY_ESCAPE):
+		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
+		mover_camera = false
+	
+	#Ao encontrar o movimento do mouse rotaciona a cabeça na direção do mouse baseado na sensibilidade. Tambem limita o Eixo X de movimentação
+	if mover_camera and event is InputEventMouseMotion:
+		rotate_y(-event.relative.x * sensibilidade)
+		head.rotate_x(-event.relative.y * sensibilidade)
+		head.rotation.x = clamp(head.rotation.x, deg_to_rad(-85), deg_to_rad(85))
 
+	#Reinicia o jogo
+	if Input.is_action_just_pressed("restart"):
+		get_tree().reload_current_scene()
 #Physics_process para poder usar o delta e contar
-func _physics_process(delta):
+func _physics_process(delta: float) -> void:
 	# Se não estiver no chão adiciona velocidade para baixo relativo a gravidade
 	if not is_on_floor():
-		velocity.y -= gravity * delta
+		velocity += get_gravity() * delta
 	
 	# Cuida do pulo
 	if Input.is_action_just_pressed("jump") and is_on_floor():
-		velocity.y = JUMP_VELOCITY
+		velocity.y = velocidade_pulo
 	# Cuida do pulo na parede
 	if Input.is_action_just_pressed("jump") and is_on_wall():
-		velocity.y = JUMP_VELOCITY
+		velocity.y = velocidade_pulo
 		velocity.x = get_wall_normal().x * speed
 		velocity.z = get_wall_normal().z * speed
 		
+	#Define as velocidade de corrida
 	if Input.is_action_pressed("sprint"):
-		speed = VELOCIDADE_CORRENDO
+		speed = velocidade_correndo
 	else:
-		speed = VELOCIDADE_ANDANDO
-
-	if Input.is_action_just_pressed("restart"):
-		get_tree().reload_current_scene()
+		speed = velocidade_andando
 	
-	# Recebe os botões de movimento e adiciona velocidade e 
+	# Recebe os botões de movimento
 	var input_dir = Input.get_vector("left", "right", "up", "down")
-	var direction = (head.transform.basis * transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
+	# Troca o Get_Vector de Vector2 para Vector3 e faz seguir a visao da cabeca do jogador
+	var direction = (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
 	if is_on_floor():
 		if direction:
 			velocity.x = direction.x * speed
 			velocity.z = direction.z * speed
+		#Se for zero transforma a velocidade lentamente em zero
 		else:
 			velocity.x = lerp(velocity.x, direction.x * speed, delta * 7.0)
 			velocity.z = lerp(velocity.z, direction.z * speed, delta * 7.0)
 	else:
-		velocity.x = lerp(velocity.x, direction.x * speed, delta * 3.0)
-		velocity.z = lerp(velocity.z, direction.z * speed, delta * 3.0)
-	
+		velocity.x = lerp(velocity.x, direction.x * speed, delta * 7.0)
+		velocity.z = lerp(velocity.z, direction.z * speed, delta * 7.0)
+
 	# FOV
 	var velocity_clamped = clamp(velocity.length(), 0.5, speed * 2)
 	var target_fov = BASE_FOV + FOV_CHANGE * velocity_clamped

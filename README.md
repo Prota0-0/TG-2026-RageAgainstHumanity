@@ -12,3 +12,8 @@ Coisas para serem adicionadas:
 - Manter a camera olhando em direção da parede
 - Frufrus de velocidade 
 - Frufus de gameplay
+
+Tutorias Maneiros
+How 3D Games Brackeys - https://youtu.be/ke5KpqcoiIU?si=G_J50yWsztw65txv
+How to code Brackeys - https://youtu.be/e1zJS31tr88?si=zfMX-JGI6dvaBe5p
+First Pearson on Godot - https://youtu.be/xIKErMgJ1Yk?si=WZ8mFQdo72zaN41H
