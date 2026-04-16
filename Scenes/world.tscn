@@ -83,7 +83,10 @@ size = Vector3(34.379883, 1.0822754, 35.850586)
 
 [node name="prota" parent="." unique_id=570270767 instance=ExtResource("1_a02cp")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0.18315947, 0)
+velocidade_correndo = 10.0
+FOV_CHANGE = 1.1
 dashForce = 20
 dashCooldown = 1
 
 [node name="PauseMenu" parent="." unique_id=1912172386 instance=ExtResource("2_go701")]
+layer = 2

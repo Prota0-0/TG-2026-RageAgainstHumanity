@@ -22,6 +22,7 @@ var mover_camera : bool = true
 @onready var head: Node3D = $head
 
 #Variáveis do Dash
+@export_category("Dash")
 @export var dashForce = 0
 @export var dashCooldown = 0
 var canDash = true
