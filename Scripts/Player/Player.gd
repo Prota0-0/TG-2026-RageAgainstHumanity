@@ -5,6 +5,7 @@ extends CharacterBody3D
 var speed
 @export_category("Controle")
 var mover_camera : bool = true
+@export var pulo_parede : int = 3
 
 @export_category("Velocidades")
 @export var velocidade_andando : float = 5
@@ -51,6 +52,10 @@ func _unhandled_input(event: InputEvent) -> void:
 	#Reinicia o jogo
 	if Input.is_action_just_pressed("restart"):
 		get_tree().reload_current_scene()
+		
+func _process(delta: float) -> void:
+	$"../GameCanva(HUD)/Label".text = "Velocidade: " + str(velocity.normalized())
+
 #Physics_process para poder usar o delta e contar
 func _physics_process(delta: float) -> void:
 	# Se não estiver no chão adiciona velocidade para baixo relativo a gravidade
@@ -67,8 +72,8 @@ func _physics_process(delta: float) -> void:
 	# Cuida do pulo na parede
 	if Input.is_action_just_pressed("jump") and is_on_wall():
 		velocity.y = velocidade_pulo
-		velocity.x = get_wall_normal().x * speed
-		velocity.z = get_wall_normal().z * speed
+		velocity.x = get_wall_normal().x * speed * pulo_parede
+		velocity.z = get_wall_normal().z * speed * pulo_parede
 		
 	#Define as velocidade de corrida
 	if Input.is_action_pressed("sprint"):
@@ -111,7 +116,7 @@ func _do_dash() -> void:
 	
 	#Quanto tempo dura o Dash
 	var dashDuration = 0.2
-	await get_tree().create_timer(dashDuration).timeout
+	await get_tree().create_timer(0.2).timeout
 	doDash = false
 	
 	await get_tree().create_timer(dashCooldown).timeout

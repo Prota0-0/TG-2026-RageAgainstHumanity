@@ -1,3 +1,16 @@
 [gd_scene format=3 uid="uid://cu2ge4x34u31w"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_kme8d"]
+font_size = 48
+
 [node name="GameCanva(HUD)" type="CanvasLayer" unique_id=678460407]
+
+[node name="Label" type="Label" parent="." unique_id=43973396]
+offset_left = 712.0
+offset_top = 754.0
+offset_right = 1178.0
+offset_bottom = 855.0
+text = "Velocidade"
+label_settings = SubResource("LabelSettings_kme8d")
+horizontal_alignment = 1
+vertical_alignment = 1

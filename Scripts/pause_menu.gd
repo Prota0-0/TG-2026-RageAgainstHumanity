@@ -1,7 +1,6 @@
 extends CanvasLayer
 
 	#Segue o mouse se apertar com o botao esquerdo na tela
-
 	#Nao segue se apertar esc
 
 # Called when the node enters the scene tree for the first time.
