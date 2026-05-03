@@ -1,71 +1,52 @@
 extends CharacterBody3D
 #https://youtu.be/A3HLeyaBCq4?si=o71uzM7SJ_aY8HDR
+signal dashing(dashing: bool, cooldown: float)
+@export_category("Controle")
+@export var sensibilidade : float = 0.25
+var mover_camera : bool = true
 
 #Variavais de velocidade
-var speed
-@export_category("Controle")
-var mover_camera : bool = true
-@export var pulo_parede : int = 3
-
 @export_category("Velocidades")
+var speed
 @export var velocidade_andando : float = 5
 @export var velocidade_correndo : float = 20
 @export var velocidade_pulo : float = 4.5
-@export var sensibilidade : float = 0.004
+@export var pulo_parede : int = 3
 
 #FOV Variaveis
 @export_category("FOV")
 @export var BASE_FOV : int = 75
 @export var FOV_CHANGE  : float = 1.5
 
+#Variáveis do Dash
+@export_category("Dash")
+@export var dashForce: int = 20
+@export var dashCooldown: int = 1
+var canDash: bool = true
+var doDash: bool = false
+
 #Seta a variavel para para o calculo da camera
 @onready var camera: Camera3D = $head/Camera3D
 @onready var head: Node3D = $head
 
-#Variáveis do Dash
-@export_category("Dash")
-@export var dashForce = 0
-@export var dashCooldown = 0
-var canDash = true
-var doDash = false
-
-
-func _ready() -> void:
-	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
-
+#Unhandled_input é chamado após o _input, dando prioridade para as ações de input como a da hud
 func _unhandled_input(event: InputEvent) -> void:
-	#Segue o mouse se apertar com o botao esquerdo na tela
-	if Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
-		Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
-		mover_camera = true
-	#Nao segue se apertar esc
-	if Input.is_key_pressed(KEY_ESCAPE):
-		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
-		mover_camera = false
-	
 	#Ao encontrar o movimento do mouse rotaciona a cabeça na direção do mouse baseado na sensibilidade. Tambem limita o Eixo X de movimentação
 	if mover_camera and event is InputEventMouseMotion:
-		rotate_y(-event.relative.x * sensibilidade)
-		head.rotate_x(-event.relative.y * sensibilidade)
+		rotate_y(deg_to_rad(-event.relative.x) * sensibilidade)
+		head.rotate_x(deg_to_rad(-event.relative.y) * sensibilidade)
 		head.rotation.x = clamp(head.rotation.x, deg_to_rad(-85), deg_to_rad(85))
 
 	#Reinicia o jogo
 	if Input.is_action_just_pressed("restart"):
 		get_tree().reload_current_scene()
-		
-func _process(delta: float) -> void:
-	$"../GameCanva(HUD)/Label".text = "Velocidade: " + str(velocity.normalized())
 
 #Physics_process para poder usar o delta e contar
 func _physics_process(delta: float) -> void:
 	# Se não estiver no chão adiciona velocidade para baixo relativo a gravidade
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-		
-	#DashInput
-	if Input.is_action_just_pressed("dash") and canDash:
-		_do_dash()
-		
+
 	# Cuida do pulo
 	if Input.is_action_just_pressed("jump") and is_on_floor():
 		velocity.y = velocidade_pulo
@@ -101,6 +82,10 @@ func _physics_process(delta: float) -> void:
 	var target_fov = BASE_FOV + FOV_CHANGE * velocity_clamped
 	camera.fov = lerp(camera.fov, target_fov, delta * 8.0)
 	
+	#DashInput
+	if Input.is_action_just_pressed("dash") and canDash and direction:
+		_do_dash()
+	
 	# Dash
 	if doDash:
 		var dashDir = direction
@@ -114,12 +99,12 @@ func _do_dash() -> void:
 	canDash = false
 	doDash = true
 	
+	dashing.emit(doDash, dashCooldown)
 	#Quanto tempo dura o Dash
 	var dashDuration = 0.2
-	await get_tree().create_timer(0.2).timeout
+	await get_tree().create_timer(dashDuration).timeout
 	doDash = false
 	
+	dashing.emit(doDash, dashCooldown)
 	await get_tree().create_timer(dashCooldown).timeout
 	canDash = true
-	
-	pass
