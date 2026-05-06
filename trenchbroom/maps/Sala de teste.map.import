@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://c3h6xvftiu7me"
+path="res://.godot/imported/Sala de teste.map-5747e4182ae109a8fe27947c8db42daf.tres"
+
+[deps]
+
+source_file="res://trenchbroom/maps/Sala de teste.map"
+dest_files=["res://.godot/imported/Sala de teste.map-5747e4182ae109a8fe27947c8db42daf.tres"]
+
+[params]
+

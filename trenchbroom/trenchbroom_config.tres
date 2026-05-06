@@ -9,5 +9,6 @@
 
 [resource]
 script = ExtResource("6_lhd7s")
+game_name = "RAH"
 fgd_file = ExtResource("4_e3e8l")
 metadata/_custom_type_script = "uid://cx44c4vnq8bt5"
