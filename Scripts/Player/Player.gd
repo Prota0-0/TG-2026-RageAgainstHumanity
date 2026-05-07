@@ -3,7 +3,7 @@ extends CharacterBody3D
 signal dashing(dashing: bool, cooldown: float)
 @export_category("Controle")
 @export var sensibilidade : float = 0.25
-var mover_camera : bool = true
+@export var mover_camera : bool = true
 
 #Condicionais
 var correndo : bool
@@ -40,12 +40,9 @@ func _unhandled_input(event: InputEvent) -> void:
 		head.rotate_x(deg_to_rad(-event.relative.y) * sensibilidade)
 		head.rotation.x = clamp(head.rotation.x, deg_to_rad(-85), deg_to_rad(85))
 
-	#Reinicia o jogo
-	if Input.is_action_just_pressed("restart"):
-		get_tree().reload_current_scene()
-
 #Physics_process para poder usar o delta e contar
 func _physics_process(delta: float) -> void:
+	
 	# Se não estiver no chão adiciona velocidade para baixo relativo a gravidade
 	if not is_on_floor():
 		velocity += get_gravity() * delta
