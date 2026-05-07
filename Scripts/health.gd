@@ -8,6 +8,7 @@ signal health_depleted
 @export var max_health: int = 1: set = set_max_health, get = get_max_health
 @export var invulnerability: bool = false: set = set_invulnerability, get = get_invulnerabilty
 
+var isDead: bool = false
 var invulnerabilty_timer: Timer = null
 
 @onready var health: int = max_health : set = set_health, get = get_health
@@ -26,7 +27,7 @@ func set_max_health(value: int):
 func get_max_health() -> int:
 	return max_health
 
-func set_invulnerability(value: bool):
+func set_invulnerability(_value: bool):
 	pass
 
 func get_invulnerabilty() -> bool:
@@ -60,6 +61,7 @@ func set_health(value: int):
 		
 		if health <= 0:
 			health_depleted.emit()
+			isDead = true
 
 func get_health() -> int:
 	return health

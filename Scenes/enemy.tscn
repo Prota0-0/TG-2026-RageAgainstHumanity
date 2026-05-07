@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://2hxtntv6ygua"]
 
+[ext_resource type="Material" uid="uid://dmy4pdx7kcwrf" path="res://Assets/Materials/EnemyColor.tres" id="1_1f0kj"]
 [ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Scripts/hitbox.gd" id="1_hghv2"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_5ukr8"]
@@ -11,6 +12,7 @@
 [node name="CSGCylinder3D" type="CSGCylinder3D" parent="." unique_id=1566858876]
 radius = 0.46
 height = 1.58
+material = ExtResource("1_1f0kj")
 
 [node name="EnemyCollider" type="CollisionShape3D" parent="." unique_id=286667418]
 shape = SubResource("CapsuleShape3D_5ukr8")
