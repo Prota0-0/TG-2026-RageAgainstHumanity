@@ -5,6 +5,9 @@ signal dashing(dashing: bool, cooldown: float)
 @export var sensibilidade : float = 0.25
 @export var mover_camera : bool = true
 
+#Condicionais
+var correndo : bool
+
 #Variavais de velocidade
 @export_category("Velocidades")
 var speed
@@ -13,7 +16,7 @@ var speed
 @export var velocidade_pulo : float = 4.5
 @export var pulo_parede : int = 3
 
-#FOV Variaveis
+#FOV Variaveiswasdw
 @export_category("FOV")
 @export var BASE_FOV : int = 75
 @export var FOV_CHANGE  : float = 1.5
@@ -56,8 +59,10 @@ func _physics_process(delta: float) -> void:
 	#Define as velocidade de corrida
 	if Input.is_action_pressed("sprint"):
 		speed = velocidade_correndo
+		correndo = true
 	else:
 		speed = velocidade_andando
+		correndo = false
 	
 	# Recebe os botões de movimento
 	var input_dir = Input.get_vector("left", "right", "up", "down")
@@ -85,8 +90,10 @@ func _physics_process(delta: float) -> void:
 	
 	# Dash
 	if doDash:
-		var dashDir = direction
-		velocity = dashDir * dashForce * 3
+		if correndo:
+			velocity = direction * velocidade_correndo * dashForce
+		else:
+			velocity = direction * velocidade_andando * dashForce
 		velocity.y = 0
 	
 	move_and_slide()
