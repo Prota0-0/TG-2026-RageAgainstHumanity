@@ -1,29 +1,33 @@
 extends CharacterBody3D
-#https://youtu.be/A3HLeyaBCq4?si=o71uzM7SJ_aY8HDR
+
 signal dashing(dashing: bool, cooldown: float)
+
 @export_category("Controle")
 @export var sensibilidade : float = 0.25
-@export var mover_camera : bool = true
-
 #Condicionais
+@export var mover_camera : bool = true
+@export var agachado_visao : float = 0.5
 var correndo : bool
 
 #Variavais de velocidade
 @export_category("Velocidades")
-var speed
-@export var velocidade_andando : float = 5
-@export var velocidade_correndo : float = 20
-@export var velocidade_pulo : float = 4.5
+var velocidade
+var velocidade_pulando
+@export var andando_velocidade : float = 9
+@export var correndo_velocidade : float = 12
+@export var agachado_velocidade : float = 5
+@export var pulo_velocidade : float = 4.5
+@export var lerp_velocidade : float = 7.0
 @export var pulo_parede : int = 3
 
 #FOV Variaveiswasdw
 @export_category("FOV")
-@export var BASE_FOV : int = 75
-@export var FOV_CHANGE  : float = 1.5
+@export var base_fov : float = 75
+@export var maximo_fov  : float = 1.5
 
 #Variáveis do Dash
 @export_category("Dash")
-@export var dashForce: int = 20
+@export var dashForce: int = 3
 @export var dashCooldown: int = 1
 var canDash: bool = true
 var doDash: bool = false
@@ -31,6 +35,10 @@ var doDash: bool = false
 #Seta a variavel para para o calculo da camera
 @onready var camera: Camera3D = $head/Camera3D
 @onready var head: Node3D = $head
+@onready var colisao_de_pe: CollisionShape3D = $colisadoDePe
+@onready var colisao_agachado: CollisionShape3D = $colisaoAgachado
+@onready var verificar_teto: RayCast3D = $VerificarTeto
+@onready var posicao_cabeca = head.position.y
 
 #Unhandled_input é chamado após o _input, dando prioridade para as ações de input como a da hud
 func _unhandled_input(event: InputEvent) -> void:
@@ -43,57 +51,71 @@ func _unhandled_input(event: InputEvent) -> void:
 #Physics_process para poder usar o delta e contar
 func _physics_process(delta: float) -> void:
 	
+	#Define as velocidade de corrida e agachado
+	if Input.is_action_pressed("crouch"):
+		velocidade = agachado_velocidade
+		head.position.y = lerp(head.position.y, posicao_cabeca - agachado_visao, delta * lerp_velocidade)
+		colisao_agachado.disabled = false
+		colisao_de_pe.disabled = true
+	elif !verificar_teto.is_colliding():
+		colisao_agachado.disabled = true
+		colisao_de_pe.disabled = false
+		head.position.y = lerp(head.position.y, posicao_cabeca, delta * lerp_velocidade)
+		if Input.is_action_pressed("sprint"):
+			velocidade = correndo_velocidade
+			correndo = true
+		else:
+			velocidade = andando_velocidade
+			correndo = false
+	
 	# Se não estiver no chão adiciona velocidade para baixo relativo a gravidade
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 
 	# Cuida do pulo
 	if Input.is_action_just_pressed("jump") and is_on_floor():
-		velocity.y = velocidade_pulo
+		velocidade_pulando = velocity
+		velocity.y = pulo_velocidade
 	# Cuida do pulo na parede
-	if Input.is_action_just_pressed("jump") and is_on_wall():
-		velocity.y = velocidade_pulo
-		velocity.x = get_wall_normal().x * speed * pulo_parede
-		velocity.z = get_wall_normal().z * speed * pulo_parede
+	if Input.is_action_just_pressed("jump") and is_on_wall_only():
+		var normal_colisao = get_last_slide_collision().get_normal()
+		if velocidade_pulando.x == 0 and velocidade_pulando.z == 0:
+			velocidade_pulando = -normal_colisao * velocidade
 		
-	#Define as velocidade de corrida
-	if Input.is_action_pressed("sprint"):
-		speed = velocidade_correndo
-		correndo = true
-	else:
-		speed = velocidade_andando
-		correndo = false
+		velocity = velocidade_pulando.bounce(normal_colisao)
+		velocity.y = pulo_velocidade
+		
+		velocidade_pulando = velocity
+		
 	
 	# Recebe os botões de movimento
 	var input_dir = Input.get_vector("left", "right", "up", "down")
 	# Troca o Get_Vector de Vector2 para Vector3 e faz seguir a visao da cabeca do jogador
-	var direction = (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
-	if is_on_floor():
-		if direction:
-			velocity.x = direction.x * speed
-			velocity.z = direction.z * speed
-		#Se for zero transforma a velocidade lentamente em zero
-		else:
-			velocity.x = lerp(velocity.x, direction.x * speed, delta * 7.0)
-			velocity.z = lerp(velocity.z, direction.z * speed, delta * 7.0)
+	var direcao = (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
+	if direcao:
+		velocity.x = direcao.x * velocidade
+		velocity.z = direcao.z * velocidade
+	#Se for zero transforma a velocidade lentamente em zero
 	else:
-		velocity.x = lerp(velocity.x, direction.x * speed, delta * 7.0)
-		velocity.z = lerp(velocity.z, direction.z * speed, delta * 7.0)
-	# FOV
-	var velocity_clamped = clamp(velocity.length(), 0.5, speed * 2)
-	var target_fov = BASE_FOV + FOV_CHANGE * velocity_clamped
+		velocity.x = lerp(velocity.x, direcao.x * velocidade, delta * lerp_velocidade)
+		velocity.z = lerp(velocity.z, direcao.z * velocidade, delta * lerp_velocidade)
+	
+
+	# Aumenta o Fov enquanto corre
+	var velocity_clamped = clamp(velocity.length(), 0.5, velocidade * 2)
+	var target_fov = base_fov + maximo_fov * velocity_clamped
 	camera.fov = lerp(camera.fov, target_fov, delta * 8.0)
 	
 	#DashInput
-	if Input.is_action_just_pressed("dash") and canDash and direction:
+	if Input.is_action_just_pressed("dash") and canDash and direcao:
 		_do_dash()
 	
-	# Dash
+	#Roda o dash
 	if doDash:
 		if correndo:
-			velocity = direction * velocidade_correndo * dashForce
+			velocity = direcao * correndo_velocidade * dashForce
 		else:
-			velocity = direction * velocidade_andando * dashForce
+			velocity = direcao * andando_velocidade * dashForce
 		velocity.y = 0
 	
 	move_and_slide()
