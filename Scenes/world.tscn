@@ -111,6 +111,7 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 24.87057, 0, -96.417206)
 
 [node name="prota" parent="." unique_id=570270767 instance=ExtResource("1_a02cp")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+pulo_parede = 10
 
 [node name="PauseMenu" parent="." unique_id=1912172386 instance=ExtResource("2_go701")]
 layer = 2

@@ -114,11 +114,14 @@ func _physics_process(delta: float) -> void:
 	# Se não estiver no chão adiciona velocidade para baixo relativo a gravidade
 	if not is_on_floor():
 		velocity += get_gravity() * delta
+	else:
+		pulando = false
 
 	# Cuida do pulo
 	if Input.is_action_just_pressed("jump") && is_on_floor():
 		velocity.y = pulo_velocidade
 		deslizando = false
+		pulando = true
 	# Cuida do pulo na parede
 	if Input.is_action_just_pressed("jump") && is_on_wall_only():
 		var normal_colisao : Vector3 = get_last_slide_collision().get_normal()
@@ -130,12 +133,16 @@ func _physics_process(delta: float) -> void:
 	if deslizando:
 		direcao = (transform.basis * Vector3(vector_deslizar.x, 0, vector_deslizar.y)).normalized()
 	if direcao:
-		velocity.x = direcao.x * velocidade
-		velocity.z = direcao.z * velocidade
 		if deslizando:
 			velocity.x = direcao.x * (tempo_deslizar + 0.1) * velocidade_deslizar
 			velocity.z = direcao.z * (tempo_deslizar + 0.1) * velocidade_deslizar
-	#Se for zero transforma a velocidade lentamente em zero
+		elif is_on_floor():
+			velocity.x = direcao.x * velocidade
+			velocity.z = direcao.z * velocidade
+		else:
+			velocity.x = lerp(velocity.x, direcao.x * velocidade, delta * 3.0)
+			velocity.z = lerp(velocity.z, direcao.z * velocidade, delta * 3.0)
+	# Se for zero transforma a velocidade lentamente em zero
 	else:
 		velocity.x = lerp(velocity.x, direcao.x * velocidade, delta * lerp_velocidade)
 		velocity.z = lerp(velocity.z, direcao.z * velocidade, delta * lerp_velocidade)
