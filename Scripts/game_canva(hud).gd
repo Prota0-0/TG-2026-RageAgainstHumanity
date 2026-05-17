@@ -6,6 +6,8 @@ extends CanvasLayer
 @onready var dash_icon: TextureRect = $dashIcon
 @onready var velocidade: Label = $velocidade
 @onready var estado_atual: Label = $EstadoAtual
+@onready var estados_player: Node = $EstadosPlayer
+var estados: Array[bool]
 
 func _ready() -> void:
 	prota_health.health_depleted.connect(gameOver)
@@ -16,6 +18,15 @@ func _process(_delta: float) -> void:
 	
 	if Input.is_action_just_pressed("restart") and prota_health.isDead == true:
 		get_tree().reload_current_scene()
+		
+	var numero : int = 0
+	estados = [prota.parado, prota.andando, prota.correndo, prota.agachado, prota.deslizando, prota.pulando]
+	for textos in estados_player.get_children():
+		if estados[numero] == true:
+			textos.text = textos.name + "= true"
+		else:
+			textos.text = textos.name + "= false"
+		numero += 1
 		
 func _physics_process(_delta: float) -> void:
 	if prota.is_on_floor():

@@ -194,3 +194,73 @@ text = "Estado: "
 label_settings = SubResource("LabelSettings_6gp88")
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="EstadosPlayer" type="Node" parent="GameCanva(HUD)" unique_id=766067315]
+
+[node name="Parado" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=494411320]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 49.0
+offset_top = -68.0
+offset_right = 89.0
+offset_bottom = -45.0
+grow_vertical = 2
+text = "asd"
+
+[node name="Andando" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=656446318]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 49.0
+offset_top = -48.0
+offset_right = 89.0
+offset_bottom = -25.0
+grow_vertical = 2
+text = "asd"
+
+[node name="Correndo" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=1601830733]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 49.0
+offset_top = -25.0
+offset_right = 89.0
+offset_bottom = -2.0
+grow_vertical = 2
+text = "asd"
+
+[node name="Agachado" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=532089506]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 49.0
+offset_top = -2.0
+offset_right = 96.0
+offset_bottom = 21.0
+grow_vertical = 2
+text = "asdAS"
+
+[node name="Deslizando" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=1701507453]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 49.0
+offset_top = 21.0
+offset_right = 96.0
+offset_bottom = 44.0
+grow_vertical = 2
+text = "asdAS"
+
+[node name="Pulando" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=1340121673]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 49.0
+offset_top = 44.0
+offset_right = 96.0
+offset_bottom = 67.0
+grow_vertical = 2
+text = "asdAS"
+
+[connection signal="dashing" from="." to="GameCanva(HUD)" method="_on_prota_dashing"]
