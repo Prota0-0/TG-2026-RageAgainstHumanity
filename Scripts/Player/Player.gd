@@ -1,29 +1,43 @@
 extends CharacterBody3D
-#https://youtu.be/A3HLeyaBCq4?si=o71uzM7SJ_aY8HDR
+
+#Sinal pra avisar a UI de dash
 signal dashing(dashing: bool, cooldown: float)
+
 @export_category("Controle")
 @export var sensibilidade : float = 0.25
-@export var mover_camera : bool = true
-
+@export var agachado_visao : float = 0.5
 #Condicionais
+var mover_camera : bool = true
+var parado : bool
+var andando : bool
 var correndo : bool
+var agachado : bool
+var deslizando : bool
+var pulando : bool
 
-#Variavais de velocidade
 @export_category("Velocidades")
-var speed
-@export var velocidade_andando : float = 5
-@export var velocidade_correndo : float = 20
-@export var velocidade_pulo : float = 4.5
+var velocidade : float = 0
+@export var andando_velocidade : float = 5.0
+@export var correndo_velocidade : float = 8.0
+@export var agachado_velocidade : float = 3.0
+@export var velocidade_deslizar : float = 13.0
+@export var pulo_velocidade : float = 4.5
+@export var lerp_velocidade : float = 7.0
 @export var pulo_parede : int = 3
 
-#FOV Variaveiswasdw
+@export_category("Dashes")
+var tempo_deslizar_max : float = 1
+var vector_deslizar : Vector2 = Vector2.ZERO
+var tempo_deslizar : float = 0
+
+#FOV Variaveis
 @export_category("FOV")
-@export var BASE_FOV : int = 75
-@export var FOV_CHANGE  : float = 1.5
+@export var base_fov : float = 75
+@export var maximo_fov  : float = 1.5
 
 #Variáveis do Dash
 @export_category("Dash")
-@export var dashForce: int = 20
+@export var dashForce: int = 3
 @export var dashCooldown: int = 1
 var canDash: bool = true
 var doDash: bool = false
@@ -31,69 +45,124 @@ var doDash: bool = false
 #Seta a variavel para para o calculo da camera
 @onready var camera: Camera3D = $head/Camera3D
 @onready var head: Node3D = $head
+@onready var colisao_de_pe: CollisionShape3D = $colisadoDePe
+@onready var colisao_agachado: CollisionShape3D = $colisaoAgachado
+@onready var verificar_teto: RayCast3D = $VerificarTeto
+@onready var posicao_cabeca = head.position.y
 
 #Unhandled_input é chamado após o _input, dando prioridade para as ações de input como a da hud
 func _unhandled_input(event: InputEvent) -> void:
 	#Ao encontrar o movimento do mouse rotaciona a cabeça na direção do mouse baseado na sensibilidade. Tambem limita o Eixo X de movimentação
-	if mover_camera and event is InputEventMouseMotion:
+	if mover_camera && event is InputEventMouseMotion:
 		rotate_y(deg_to_rad(-event.relative.x) * sensibilidade)
 		head.rotate_x(deg_to_rad(-event.relative.y) * sensibilidade)
 		head.rotation.x = clamp(head.rotation.x, deg_to_rad(-85), deg_to_rad(85))
 
 #Physics_process para poder usar o delta e contar
 func _physics_process(delta: float) -> void:
+	# Recebe os botões de movimento
+	var input_dir = Input.get_vector("left", "right", "up", "down")
+	
+	#Define as velocidade de corrida e agachado
+	if Input.is_action_pressed("crouch") || deslizando:
+		velocidade = agachado_velocidade
+		head.position.y = lerp(head.position.y, posicao_cabeca - agachado_visao, delta * lerp_velocidade)
+		colisao_agachado.disabled = false
+		colisao_de_pe.disabled = true
+		#logica de deslizar
+		if correndo && input_dir != Vector2.ZERO:
+			deslizando = true
+			tempo_deslizar = tempo_deslizar_max
+			vector_deslizar = input_dir
+		#indicando condicionais de acoes
+		parado = false
+		correndo = false
+		andando = false
+		agachado = true
+	#Verifica se tem algo acima para poder sair do agachado
+	elif !verificar_teto.is_colliding():
+		colisao_agachado.disabled = true
+		colisao_de_pe.disabled = false
+		head.position.y = lerp(head.position.y, posicao_cabeca, delta * lerp_velocidade)
+		if Input.is_action_pressed("sprint"):
+			velocidade = correndo_velocidade
+			parado = false
+			correndo = true
+			andando = false
+			agachado = false
+		elif input_dir:
+			velocidade = andando_velocidade
+			parado = false
+			correndo = false
+			andando = true
+			agachado = false
+		else:
+			parado = true
+			correndo = false
+			andando = false
+			agachado = false
+			
+	#Contador pro deslizar
+	if deslizando:
+		tempo_deslizar -= delta
+		camera.rotation.z = lerp(camera.rotation.z, -deg_to_rad(7.0), delta * lerp_velocidade)
+		if velocity.length() <= andando_velocidade:
+			deslizando = false
+	else:
+		camera.rotation.z = lerp(camera.rotation.z, 0.0, delta * lerp_velocidade)
 	
 	# Se não estiver no chão adiciona velocidade para baixo relativo a gravidade
 	if not is_on_floor():
 		velocity += get_gravity() * delta
+	else:
+		pulando = false
 
 	# Cuida do pulo
-	if Input.is_action_just_pressed("jump") and is_on_floor():
-		velocity.y = velocidade_pulo
+	if Input.is_action_just_pressed("jump") && is_on_floor():
+		velocity.y = pulo_velocidade
+		deslizando = false
+		pulando = true
 	# Cuida do pulo na parede
-	if Input.is_action_just_pressed("jump") and is_on_wall():
-		velocity.y = velocidade_pulo
-		velocity.x = get_wall_normal().x * speed * pulo_parede
-		velocity.z = get_wall_normal().z * speed * pulo_parede
+	if Input.is_action_just_pressed("jump") && is_on_wall_only():
+		var normal_colisao : Vector3 = get_last_slide_collision().get_normal()
+		velocity.y = pulo_velocidade
+		velocity += normal_colisao * pulo_parede
 		
-	#Define as velocidade de corrida
-	if Input.is_action_pressed("sprint"):
-		speed = velocidade_correndo
-		correndo = true
-	else:
-		speed = velocidade_andando
-		correndo = false
-	
-	# Recebe os botões de movimento
-	var input_dir = Input.get_vector("left", "right", "up", "down")
 	# Troca o Get_Vector de Vector2 para Vector3 e faz seguir a visao da cabeca do jogador
-	var direction = (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
-	if is_on_floor():
-		if direction:
-			velocity.x = direction.x * speed
-			velocity.z = direction.z * speed
-		#Se for zero transforma a velocidade lentamente em zero
+	var direcao = (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
+	if deslizando:
+		direcao = (transform.basis * Vector3(vector_deslizar.x, 0, vector_deslizar.y)).normalized()
+	if direcao:
+		if deslizando:
+			velocity.x = direcao.x * (tempo_deslizar + 0.1) * velocidade_deslizar
+			velocity.z = direcao.z * (tempo_deslizar + 0.1) * velocidade_deslizar
+		elif is_on_floor():
+			velocity.x = direcao.x * velocidade
+			velocity.z = direcao.z * velocidade
 		else:
-			velocity.x = lerp(velocity.x, direction.x * speed, delta * 7.0)
-			velocity.z = lerp(velocity.z, direction.z * speed, delta * 7.0)
+			velocity.x = lerp(velocity.x, direcao.x * velocidade, delta * 3.0)
+			velocity.z = lerp(velocity.z, direcao.z * velocidade, delta * 3.0)
+	# Se for zero transforma a velocidade lentamente em zero
 	else:
-		velocity.x = lerp(velocity.x, direction.x * speed, delta * 7.0)
-		velocity.z = lerp(velocity.z, direction.z * speed, delta * 7.0)
-	# FOV
-	var velocity_clamped = clamp(velocity.length(), 0.5, speed * 2)
-	var target_fov = BASE_FOV + FOV_CHANGE * velocity_clamped
+		velocity.x = lerp(velocity.x, direcao.x * velocidade, delta * lerp_velocidade)
+		velocity.z = lerp(velocity.z, direcao.z * velocidade, delta * lerp_velocidade)
+	
+
+	# Aumenta o Fov enquanto corre
+	var velocity_clamped = clamp(velocity.length(), 0.5, velocidade * 2)
+	var target_fov = base_fov + maximo_fov * velocity_clamped
 	camera.fov = lerp(camera.fov, target_fov, delta * 8.0)
 	
 	#DashInput
-	if Input.is_action_just_pressed("dash") and canDash and direction:
+	if Input.is_action_just_pressed("dash") && canDash && direcao:
 		_do_dash()
 	
-	# Dash
+	#Roda o dash
 	if doDash:
 		if correndo:
-			velocity = direction * velocidade_correndo * dashForce
+			velocity = direcao * correndo_velocidade * dashForce
 		else:
-			velocity = direction * velocidade_andando * dashForce
+			velocity = direcao * andando_velocidade * dashForce
 		velocity.y = 0
 	
 	move_and_slide()
