@@ -1,0 +1,266 @@
+[gd_scene format=3 uid="uid://bdpf4ae5hcj0l"]
+
+[ext_resource type="Script" uid="uid://di18hwwb01cgy" path="res://Assets/Scripts/Player/Player.gd" id="1_r5tyx"]
+[ext_resource type="PackedScene" uid="uid://0s1ojat8m4cj" path="res://Assets/Braço/generic_hand.gltf" id="2_a6ytl"]
+[ext_resource type="Script" uid="uid://c8x8vtmv00gew" path="res://Assets/Scripts/health.gd" id="2_s5lh2"]
+[ext_resource type="Script" uid="uid://bpjbqtw5xhg2f" path="res://Assets/Scripts/hurtbox.gd" id="4_s5lh2"]
+[ext_resource type="Script" uid="uid://behx53tl0cqu3" path="res://Assets/Scripts/Player/game_canva(hud).gd" id="5_6gp88"]
+[ext_resource type="Texture2D" uid="uid://drmmti4oueeqh" path="res://icon.svg" id="6_1hu3k"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6gp88"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1hu3k"]
+height = 1.2
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_r5tyx"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_kme8d"]
+font_size = 48
+
+[sub_resource type="LabelSettings" id="LabelSettings_nc0jk"]
+font_size = 36
+
+[sub_resource type="Animation" id="Animation_u52hg"]
+resource_name = "GameOver"
+length = 2.0333333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("GameOverTxt:visible_ratio")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(1, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 0, 0, 0), Color(1, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_o3507"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("GameOverTxt:visible_ratio")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("ColorRect:color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 0, 0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xqy31"]
+_data = {
+&"GameOver": SubResource("Animation_u52hg"),
+&"RESET": SubResource("Animation_o3507")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_6gp88"]
+font_size = 48
+
+[node name="prota" type="CharacterBody3D" unique_id=570270767]
+script = ExtResource("1_r5tyx")
+
+[node name="Health" type="Node" parent="." unique_id=289670452]
+script = ExtResource("2_s5lh2")
+
+[node name="colisadoDePe" type="CollisionShape3D" parent="." unique_id=1692955397]
+shape = SubResource("CapsuleShape3D_6gp88")
+
+[node name="colisaoAgachado" type="CollisionShape3D" parent="." unique_id=568861351]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4, 0)
+shape = SubResource("CapsuleShape3D_1hu3k")
+
+[node name="head" type="Node3D" parent="." unique_id=402140611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+
+[node name="Camera3D" type="Camera3D" parent="head" unique_id=427079181]
+
+[node name="hand" parent="head" unique_id=952099260 instance=ExtResource("2_a6ytl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7237787, -1.5342305, -0.6519181)
+
+[node name="VerificarTeto" type="RayCast3D" parent="." unique_id=1179425955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+target_position = Vector3(0, 2, 0)
+
+[node name="HurtBox" type="Area3D" parent="." unique_id=610480619 node_paths=PackedStringArray("health")]
+collision_layer = 0
+collision_mask = 7
+script = ExtResource("4_s5lh2")
+health = NodePath("../Health")
+
+[node name="HurtBoxCollider" type="CollisionShape3D" parent="HurtBox" unique_id=192707181]
+transform = Transform3D(1.0750002, 0, 0, 0, 1.0750002, 0, 0, 0, 1.0750002, 0, 0, 0)
+shape = SubResource("CapsuleShape3D_r5tyx")
+debug_color = Color(0.63475454, 0.23610505, 0.26863152, 0.41960785)
+
+[node name="GameCanva(HUD)" type="CanvasLayer" parent="." unique_id=678460407]
+process_mode = 3
+script = ExtResource("5_6gp88")
+
+[node name="velocidade" type="Label" parent="GameCanva(HUD)" unique_id=43973396]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -233.0
+offset_top = -142.0
+offset_right = 233.0
+offset_bottom = -41.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Velocidade"
+label_settings = SubResource("LabelSettings_kme8d")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="dashIcon" type="TextureRect" parent="GameCanva(HUD)" unique_id=1165015862]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -138.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = 138.0
+grow_horizontal = 0
+texture = ExtResource("6_1hu3k")
+
+[node name="ColorRect" type="ColorRect" parent="GameCanva(HUD)" unique_id=777972014]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(1, 0, 0, 0)
+
+[node name="GameOverTxt" type="Label" parent="GameCanva(HUD)" unique_id=1217890680]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -93.5
+offset_top = -24.5
+offset_right = 93.5
+offset_bottom = 24.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Você perdeu
+aperte \"R\" para reiniciar"
+label_settings = SubResource("LabelSettings_nc0jk")
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="GameCanva(HUD)" unique_id=1678104079]
+process_mode = 3
+libraries/ = SubResource("AnimationLibrary_xqy31")
+
+[node name="EstadoAtual" type="Label" parent="GameCanva(HUD)" unique_id=340786468]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 81.0
+offset_bottom = 43.0
+text = "Estado: "
+label_settings = SubResource("LabelSettings_6gp88")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="EstadosPlayer" type="Node" parent="GameCanva(HUD)" unique_id=766067315]
+
+[node name="Parado" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=494411320]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 49.0
+offset_top = -68.0
+offset_right = 89.0
+offset_bottom = -45.0
+grow_vertical = 2
+text = "asd"
+
+[node name="Andando" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=656446318]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 49.0
+offset_top = -48.0
+offset_right = 89.0
+offset_bottom = -25.0
+grow_vertical = 2
+text = "asd"
+
+[node name="Correndo" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=1601830733]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 49.0
+offset_top = -25.0
+offset_right = 89.0
+offset_bottom = -2.0
+grow_vertical = 2
+text = "asd"
+
+[node name="Agachado" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=532089506]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 49.0
+offset_top = -2.0
+offset_right = 96.0
+offset_bottom = 21.0
+grow_vertical = 2
+text = "asdAS"
+
+[node name="Deslizando" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=1701507453]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 49.0
+offset_top = 21.0
+offset_right = 96.0
+offset_bottom = 44.0
+grow_vertical = 2
+text = "asdAS"
+
+[node name="Pulando" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=1340121673]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 49.0
+offset_top = 44.0
+offset_right = 96.0
+offset_bottom = 67.0
+grow_vertical = 2
+text = "asdAS"
+
+[connection signal="dashing" from="." to="GameCanva(HUD)" method="_on_prota_dashing"]
