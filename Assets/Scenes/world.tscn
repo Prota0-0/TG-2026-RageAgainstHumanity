@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://bt8dlldbb3awo"]
 
 [ext_resource type="Material" uid="uid://bi4efysy5hb71" path="res://Assets/kenney_prototype_textures/dark/GridDark.tres" id="1_5a7ea"]
-[ext_resource type="PackedScene" uid="uid://bdpf4ae5hcj0l" path="res://Scenes/prota.tscn" id="1_a02cp"]
-[ext_resource type="PackedScene" path="res://Scenes/pause_menu.tscn" id="2_go701"]
-[ext_resource type="PackedScene" uid="uid://coqni5dpfsr3y" path="res://Scenes/prototipo_sala.tscn" id="5_fo5ed"]
-[ext_resource type="PackedScene" uid="uid://2hxtntv6ygua" path="res://Scenes/enemy.tscn" id="6_5ukr8"]
-[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Scripts/hitbox.gd" id="7_o06y3"]
+[ext_resource type="PackedScene" uid="uid://bdpf4ae5hcj0l" path="res://Assets/Scenes/prota.tscn" id="1_a02cp"]
+[ext_resource type="PackedScene" uid="uid://drfhg8npl1wxp" path="res://Assets/Scenes/pause_menu.tscn" id="2_go701"]
+[ext_resource type="PackedScene" uid="uid://coqni5dpfsr3y" path="res://Assets/Scenes/prototipo_sala.tscn" id="5_fo5ed"]
+[ext_resource type="PackedScene" uid="uid://2hxtntv6ygua" path="res://Assets/Scenes/enemy.tscn" id="6_5ukr8"]
+[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Assets/Scripts/hitbox.gd" id="7_o06y3"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_go701"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -124,7 +124,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.352528, 0.79000384, -51.14
 
 [node name="KillBox" type="Area3D" parent="." unique_id=569575400]
 script = ExtResource("7_o06y3")
-metadata/_custom_type_script = "uid://dedaal1rid746"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="KillBox" unique_id=749585346]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20.825, -80)

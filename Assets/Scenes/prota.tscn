@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://bdpf4ae5hcj0l"]
 
-[ext_resource type="Script" uid="uid://di18hwwb01cgy" path="res://Scripts/Player/Player.gd" id="1_r5tyx"]
+[ext_resource type="Script" uid="uid://di18hwwb01cgy" path="res://Assets/Scripts/Player/Player.gd" id="1_r5tyx"]
 [ext_resource type="PackedScene" uid="uid://0s1ojat8m4cj" path="res://Assets/Braço/generic_hand.gltf" id="2_a6ytl"]
-[ext_resource type="Script" uid="uid://c8x8vtmv00gew" path="res://Scripts/health.gd" id="2_s5lh2"]
-[ext_resource type="Script" uid="uid://bpjbqtw5xhg2f" path="res://Scripts/hurtbox.gd" id="4_s5lh2"]
-[ext_resource type="Script" uid="uid://behx53tl0cqu3" path="res://Scripts/game_canva(hud).gd" id="5_6gp88"]
+[ext_resource type="Script" uid="uid://c8x8vtmv00gew" path="res://Assets/Scripts/health.gd" id="2_s5lh2"]
+[ext_resource type="Script" uid="uid://bpjbqtw5xhg2f" path="res://Assets/Scripts/hurtbox.gd" id="4_s5lh2"]
+[ext_resource type="Script" uid="uid://behx53tl0cqu3" path="res://Assets/Scripts/game_canva(hud).gd" id="5_6gp88"]
 [ext_resource type="Texture2D" uid="uid://drmmti4oueeqh" path="res://icon.svg" id="6_1hu3k"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6gp88"]
