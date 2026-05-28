@@ -1,7 +1,7 @@
 extends CanvasLayer
+
 	#Segue o mouse se apertar com o botao esquerdo na tela
 	#Nao segue se apertar esc
-	#Reinicia o jogo no pause
 @onready var prota: CharacterBody3D = $"../prota"
 var pausado: bool
 
@@ -28,8 +28,8 @@ func pausar():
 	pausado = true
 	
 func despausar():
-	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	visible = false
 	get_tree().paused = false
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	prota.mover_camera = true
 	pausado = false

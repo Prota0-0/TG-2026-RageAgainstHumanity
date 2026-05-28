@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://2hxtntv6ygua"]
 
 [ext_resource type="Material" uid="uid://dmy4pdx7kcwrf" path="res://Assets/Materials/EnemyColor.tres" id="1_1f0kj"]
-[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Assets/Scripts/hitbox.gd" id="1_hghv2"]
+[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Scripts/hitbox.gd" id="1_hghv2"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_5ukr8"]
 

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cu2ge4x34u31w"]
 
-[ext_resource type="Script" uid="uid://behx53tl0cqu3" path="res://Assets/Scripts/Player/game_canva(hud).gd" id="1_x5dgw"]
+[ext_resource type="Script" uid="uid://behx53tl0cqu3" path="res://Assets/Scripts/game_canva(hud).gd" id="1_x5dgw"]
 [ext_resource type="Texture2D" uid="uid://drmmti4oueeqh" path="res://icon.svg" id="2_nc0jk"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_kme8d"]
