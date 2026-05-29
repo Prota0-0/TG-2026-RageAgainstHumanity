@@ -2,7 +2,7 @@
 
 [ext_resource type="Material" uid="uid://bi4efysy5hb71" path="res://Assets/kenney_prototype_textures/dark/GridDark.tres" id="1_5a7ea"]
 [ext_resource type="PackedScene" uid="uid://bdpf4ae5hcj0l" path="res://Assets/Scenes/prota.tscn" id="1_a02cp"]
-[ext_resource type="PackedScene" uid="uid://drfhg8npl1wxp" path="res://Assets/Scenes/pause_menu.tscn" id="2_go701"]
+[ext_resource type="PackedScene" uid="uid://bv3e88cb47i62" path="res://Assets/Scenes/pause_menu.tscn" id="2_go701"]
 [ext_resource type="PackedScene" uid="uid://coqni5dpfsr3y" path="res://Assets/Scenes/prototipo_sala.tscn" id="5_fo5ed"]
 [ext_resource type="PackedScene" uid="uid://2hxtntv6ygua" path="res://Assets/Scenes/enemy.tscn" id="6_5ukr8"]
 [ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Assets/Scripts/hitbox.gd" id="7_o06y3"]
@@ -114,7 +114,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 pulo_parede = 10
 
 [node name="PauseMenu" parent="." unique_id=1912172386 instance=ExtResource("2_go701")]
-layer = 2
 
 [node name="Prototipo_Sala" parent="." unique_id=1397097883 instance=ExtResource("5_fo5ed")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.850346, 0.4667964, -82.49998)

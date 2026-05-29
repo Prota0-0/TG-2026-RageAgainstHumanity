@@ -24,12 +24,10 @@ func pausar():
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	visible = true
 	get_tree().paused = true
-	prota.mover_camera = false
 	pausado = true
 	
 func despausar():
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	visible = false
 	get_tree().paused = false
-	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
-	prota.mover_camera = true
 	pausado = false

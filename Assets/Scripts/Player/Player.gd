@@ -7,7 +7,6 @@ signal dashing(dashing: bool, cooldown: float)
 @export var sensibilidade : float = 0.25
 @export var agachado_visao : float = 0.5
 #Condicionais
-var mover_camera : bool = true
 var parado : bool
 var andando : bool
 var correndo : bool
@@ -53,7 +52,7 @@ var doDash: bool = false
 #Unhandled_input é chamado após o _input, dando prioridade para as ações de input como a da hud
 func _unhandled_input(event: InputEvent) -> void:
 	#Ao encontrar o movimento do mouse rotaciona a cabeça na direção do mouse baseado na sensibilidade. Tambem limita o Eixo X de movimentação
-	if mover_camera && event is InputEventMouseMotion:
+	if Input.MOUSE_MODE_CAPTURED && event is InputEventMouseMotion:
 		rotate_y(deg_to_rad(-event.relative.x) * sensibilidade)
 		head.rotate_x(deg_to_rad(-event.relative.y) * sensibilidade)
 		head.rotation.x = clamp(head.rotation.x, deg_to_rad(-85), deg_to_rad(85))
