@@ -1,15 +1,15 @@
 [remap]
 
-importer="scene"
+importer="animation_library"
 importer_version=1
-type="PackedScene"
+type="AnimationLibrary"
 uid="uid://b2sxvjhgs8cqv"
-path="res://.godot/imported/Modelo jogo.blend-1489be3e850fdbd3522ca82ec4114c31.scn"
+path="res://.godot/imported/Modelo jogo.blend-07fc176af9e66cc88ba785ff1f977892.res"
 
 [deps]
 
-source_file="res://Assets/Modelo jogo.blend"
-dest_files=["res://.godot/imported/Modelo jogo.blend-1489be3e850fdbd3522ca82ec4114c31.scn"]
+source_file="res://Assets/Modelos/Modelo jogo.blend"
+dest_files=["res://.godot/imported/Modelo jogo.blend-07fc176af9e66cc88ba785ff1f977892.res"]
 
 [params]
 

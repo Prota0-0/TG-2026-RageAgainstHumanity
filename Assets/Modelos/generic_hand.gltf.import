@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://0s1ojat8m4cj"
-path="res://.godot/imported/generic_hand.gltf-9d66742b8e585c9f368d1febf2b4fee7.scn"
+path="res://.godot/imported/generic_hand.gltf-910e8391ad349075781c81b8942cd052.scn"
 
 [deps]
 
-source_file="res://Assets/Braço/generic_hand.gltf"
-dest_files=["res://.godot/imported/generic_hand.gltf-9d66742b8e585c9f368d1febf2b4fee7.scn"]
+source_file="res://Assets/Modelos/generic_hand.gltf"
+dest_files=["res://.godot/imported/generic_hand.gltf-910e8391ad349075781c81b8942cd052.scn"]
 
 [params]
 

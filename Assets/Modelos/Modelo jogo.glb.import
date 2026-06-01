@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://dgdvhjugo4gxh"
-path="res://.godot/imported/Modelo Menu.glb-ee82115b5d50b7d82eda6fbd32c32b1f.scn"
+uid="uid://bvmrtrupiuf7h"
+path="res://.godot/imported/Modelo jogo.glb-3af6b4c13b21ccf954ce52a0d0380afa.scn"
 
 [deps]
 
-source_file="res://Assets/Modelo Menu.glb"
-dest_files=["res://.godot/imported/Modelo Menu.glb-ee82115b5d50b7d82eda6fbd32c32b1f.scn"]
+source_file="res://Assets/Modelos/Modelo jogo.glb"
+dest_files=["res://.godot/imported/Modelo jogo.glb-3af6b4c13b21ccf954ce52a0d0380afa.scn"]
 
 [params]
 
@@ -39,12 +39,12 @@ materials/extract_format=0
 materials/extract_path=""
 _subresources={
 "animations": {
-"rigAction_003": {
+"Parado": {
 "save_to_file/enabled": false,
 "save_to_file/fallback_path": "",
 "save_to_file/keep_custom_tracks": "",
 "save_to_file/path": "",
-"settings/loop_mode": 1,
+"settings/loop_mode": 2,
 "slice_1/end_frame": 0,
 "slice_1/loop_mode": 0,
 "slice_1/name": "",

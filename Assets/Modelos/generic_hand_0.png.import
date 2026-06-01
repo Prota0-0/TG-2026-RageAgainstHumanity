@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cn6lqq6s1i7ek"
-path.s3tc="res://.godot/imported/generic_hand_0.png-2a1bb7e355660cb6d44551b68afb0647.s3tc.ctex"
+path.s3tc="res://.godot/imported/generic_hand_0.png-b98e4e7c5728a0dece1465df6b743744.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://Assets/Braço/generic_hand_0.png"
-dest_files=["res://.godot/imported/generic_hand_0.png-2a1bb7e355660cb6d44551b68afb0647.s3tc.ctex"]
+source_file="res://Assets/Modelos/generic_hand_0.png"
+dest_files=["res://.godot/imported/generic_hand_0.png-b98e4e7c5728a0dece1465df6b743744.s3tc.ctex"]
 
 [params]
 

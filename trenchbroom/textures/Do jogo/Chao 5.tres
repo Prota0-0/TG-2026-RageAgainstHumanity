@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dsojlix8gaifu"]
+
+[ext_resource type="Texture2D" uid="uid://cqltffv050e3h" path="res://trenchbroom/textures/Do jogo/Chao 5.png" id="1_d3tja"]
+
+[resource]
+albedo_texture = ExtResource("1_d3tja")
+metallic_specular = 0.0
+texture_filter = 2

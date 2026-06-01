@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://bt8dlldbb3awo"]
 
-[ext_resource type="Material" uid="uid://bi4efysy5hb71" path="res://Assets/kenney_prototype_textures/dark/GridDark.tres" id="1_5a7ea"]
-[ext_resource type="PackedScene" uid="uid://bdpf4ae5hcj0l" path="res://Assets/Scenes/prota.tscn" id="1_a02cp"]
-[ext_resource type="PackedScene" uid="uid://bv3e88cb47i62" path="res://Assets/Scenes/pause_menu.tscn" id="2_go701"]
-[ext_resource type="PackedScene" uid="uid://coqni5dpfsr3y" path="res://Assets/Scenes/prototipo_sala.tscn" id="5_fo5ed"]
-[ext_resource type="PackedScene" uid="uid://2hxtntv6ygua" path="res://Assets/Scenes/enemy.tscn" id="6_5ukr8"]
-[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Assets/Scripts/hitbox.gd" id="7_o06y3"]
+[ext_resource type="Material" uid="uid://bi4efysy5hb71" path="res://Assets/kenney_prototype_textures/dark/GridDark.tres" id="1_p7mpy"]
+[ext_resource type="PackedScene" uid="uid://bdpf4ae5hcj0l" path="res://Scenes/prota.tscn" id="2_4bp3v"]
+[ext_resource type="PackedScene" uid="uid://bv3e88cb47i62" path="res://Scenes/pause_menu.tscn" id="3_g04qx"]
+[ext_resource type="PackedScene" uid="uid://coqni5dpfsr3y" path="res://Scenes/prototipo_sala.tscn" id="4_4nxni"]
+[ext_resource type="PackedScene" uid="uid://2hxtntv6ygua" path="res://Scenes/enemy.tscn" id="5_xg0fq"]
+[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Assets/Scripts/hitbox.gd" id="6_g61rp"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_go701"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -40,7 +40,7 @@ transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545
 shadow_enabled = true
 
 [node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=971589864]
-material_override = ExtResource("1_5a7ea")
+material_override = ExtResource("1_p7mpy")
 use_collision = true
 
 [node name="Parede" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1404460761]
@@ -109,20 +109,20 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 4.6115284, 0, -83.624115)
 [node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1846777092]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 24.87057, 0, -96.417206)
 
-[node name="prota" parent="." unique_id=570270767 instance=ExtResource("1_a02cp")]
+[node name="prota" parent="." unique_id=570270767 instance=ExtResource("2_4bp3v")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 pulo_parede = 10
 
-[node name="PauseMenu" parent="." unique_id=1912172386 instance=ExtResource("2_go701")]
+[node name="PauseMenu" parent="." unique_id=1912172386 instance=ExtResource("3_g04qx")]
 
-[node name="Prototipo_Sala" parent="." unique_id=1397097883 instance=ExtResource("5_fo5ed")]
+[node name="Prototipo_Sala" parent="." unique_id=1397097883 instance=ExtResource("4_4nxni")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.850346, 0.4667964, -82.49998)
 
-[node name="Enemy" parent="." unique_id=1258378918 instance=ExtResource("6_5ukr8")]
+[node name="Enemy" parent="." unique_id=1258378918 instance=ExtResource("5_xg0fq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.352528, 0.79000384, -51.146175)
 
 [node name="KillBox" type="Area3D" parent="." unique_id=569575400]
-script = ExtResource("7_o06y3")
+script = ExtResource("6_g61rp")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="KillBox" unique_id=749585346]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20.825, -80)

@@ -11,8 +11,10 @@ func _ready() -> void:
 func _on_button_pressed() -> void:
 	despausar()
 	
-func _input(_event: InputEvent) -> void:
-	if Input.is_action_just_pressed("pause"):
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton:
+		despausar()
+	elif event.is_action_pressed("pause"):
 		if get_tree().paused:
 			despausar()
 		else:
