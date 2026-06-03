@@ -215,17 +215,24 @@ tracks/3/loop_wrap = true
 tracks/3/keys = PackedFloat32Array(0, 1, 0.34202015, 0, 0, 0.9396926, 0.2, 1, 0.024432167, 0, 0, 0.9997015, 0.41666666, 1, -0.32143947, 0, 0, 0.9469301)
 
 [sub_resource type="Animation" id="Animation_afpow"]
-resource_name = "reset"
+resource_name = "attack"
 length = 3.0
+
+[sub_resource type="Animation" id="Animation_287tu"]
+resource_name = "idle"
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_tk7xo"]
 _data = {
 &"anda": SubResource("Animation_3ycid"),
-&"reset": SubResource("Animation_afpow")
+&"attack": SubResource("Animation_afpow"),
+&"idle": SubResource("Animation_287tu")
 }
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_287tu"]
 animation = &"reset"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0830c"]
+animation = &"idle"
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_afpow"]
 animation = &"anda"
@@ -241,17 +248,27 @@ switch_mode = 2
 advance_mode = 2
 advance_condition = &"run"
 
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_1dp5w"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_auwsv"]
+advance_mode = 2
+advance_condition = &"run"
+
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_afpow"]
 advance_mode = 2
+advance_condition = &"die"
 
 [sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_ghaa6"]
 states/Attack/node = SubResource("AnimationNodeAnimation_287tu")
 states/Attack/position = Vector2(639.93567, 92.05376)
 states/End/position = Vector2(839.19995, 163.2)
+states/Idle/node = SubResource("AnimationNodeAnimation_0830c")
+states/Idle/position = Vector2(382.6557, 67.99999)
 states/Run/node = SubResource("AnimationNodeAnimation_afpow")
 states/Run/position = Vector2(448.25568, 171.104)
 states/Start/position = Vector2(228.8, 99.923195)
-transitions = ["Run", "Attack", SubResource("AnimationNodeStateMachineTransition_0830c"), "Attack", "Run", SubResource("AnimationNodeStateMachineTransition_ghaa6"), "Start", "Run", SubResource("AnimationNodeStateMachineTransition_afpow")]
+transitions = ["Run", "Attack", SubResource("AnimationNodeStateMachineTransition_0830c"), "Attack", "Run", SubResource("AnimationNodeStateMachineTransition_ghaa6"), "Start", "Idle", SubResource("AnimationNodeStateMachineTransition_1dp5w"), "Idle", "Run", SubResource("AnimationNodeStateMachineTransition_auwsv"), "Attack", "End", SubResource("AnimationNodeStateMachineTransition_afpow")]
 graph_offset = Vector2(70.25568, 0)
 
 [node name="Enemy" type="CharacterBody3D" unique_id=1258378918]
@@ -386,5 +403,6 @@ path_height_offset = 0.15
 root_node = NodePath("../Corpo")
 tree_root = SubResource("AnimationNodeStateMachine_ghaa6")
 anim_player = NodePath("../Corpo/AnimationPlayer")
-parameters/conditions/attack = true
+parameters/conditions/attack = false
+parameters/conditions/die = false
 parameters/conditions/run = false
