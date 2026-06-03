@@ -44,6 +44,10 @@ environment = SubResource("Environment_8j60k")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 8.72652, 0)
 shadow_enabled = true
 
+[node name="Enemy" parent="." unique_id=1258378918 instance=ExtResource("6_5ukr8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2928047, 0.98448133, -59.81518)
+player_path = NodePath("../prota")
+
 [node name="prota" parent="." unique_id=570270767 instance=ExtResource("1_a02cp")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -47.86281)
 pulo_parede = 10
@@ -53,10 +57,6 @@ layer = 2
 
 [node name="Prototipo_Sala" parent="." unique_id=1397097883 instance=ExtResource("5_fo5ed")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.850346, 0.4667964, -82.49998)
-
-[node name="Enemy" parent="." unique_id=1258378918 instance=ExtResource("6_5ukr8")]
-transform = Transform3D(0.75, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 22.352528, 0.7900041, -51.146175)
-player_path = NodePath("../prota")
 
 [node name="KillBox" type="Area3D" parent="." unique_id=569575400]
 script = ExtResource("7_o06y3")

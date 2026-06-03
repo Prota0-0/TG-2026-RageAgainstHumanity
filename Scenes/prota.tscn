@@ -187,13 +187,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
 
 [node name="Camera3D" type="Camera3D" parent="head" unique_id=427079181]
 
-[node name="Arm2" type="Node3D" parent="head" unique_id=1006885106]
-transform = Transform3D(0.915, 0, 0, 0, 0.915, 0, 0, 0, 0.915, -0.0015740395, 0.17546463, -0.13460767)
+[node name="Arm2" type="Node3D" parent="head/Camera3D" unique_id=1006885106]
+transform = Transform3D(0.915, 0, 0, 0, 0.915, 0, 0, 0, 0.915, -0.0015740395, 0.20638943, -0.13460767)
 
-[node name="arm pt1" type="Node3D" parent="head/Arm2" unique_id=1184353253]
+[node name="arm pt1" type="Node3D" parent="head/Camera3D/Arm2" unique_id=1184353253]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.66117793, -0.4830116, 0.43229166)
 
-[node name="Skeleton3D" type="Skeleton3D" parent="head/Arm2/arm pt1" unique_id=2125126931]
+[node name="Skeleton3D" type="Skeleton3D" parent="head/Camera3D/Arm2/arm pt1" unique_id=2125126931]
 bones/0/name = "arm pt1_2"
 bones/0/parent = -1
 bones/0/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
@@ -216,12 +216,12 @@ bones/2/position = Vector3(0.0065104165, -0.004543374, -0.49200365)
 bones/2/rotation = Quaternion(0, 0, 0, 1)
 bones/2/scale = Vector3(1, 1, 1)
 
-[node name="arm pt1" type="MeshInstance3D" parent="head/Arm2/arm pt1/Skeleton3D" unique_id=1992764428]
+[node name="arm pt1" type="MeshInstance3D" parent="head/Camera3D/Arm2/arm pt1/Skeleton3D" unique_id=1992764428]
 mesh = SubResource("ArrayMesh_syh46")
 skin = SubResource("Skin_scn0y")
 skeleton = NodePath("..")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="head/Arm2" unique_id=1119457784]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="head/Camera3D/Arm2" unique_id=1119457784]
 libraries/ = SubResource("AnimationLibrary_7qqhx")
 
 [node name="VerificarTeto" type="RayCast3D" parent="." unique_id=1179425955]

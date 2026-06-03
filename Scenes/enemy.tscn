@@ -191,14 +191,14 @@ tracks/0/enabled = true
 tracks/0/path = NodePath("Leg2/Skeleton3D:Leg2_2")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
-tracks/0/keys = PackedFloat32Array(0, 1, -0.25881904, 0, 0, 0.9659258, 0.13333334, 1, -0.029084701, 0, 0, 0.9995769, 0.25, 1, 0.1736482, 0, 0, 0.98480785)
+tracks/0/keys = PackedFloat32Array(0, 1, -0.25881904, 0, 0, 0.9659258, 0.16666667, 1, -0.029084701, 0, 0, 0.9995769, 0.4, 1, 0.1736482, 0, 0, 0.98480785)
 tracks/1/type = "rotation_3d"
 tracks/1/imported = true
 tracks/1/enabled = true
 tracks/1/path = NodePath("Leg1/Skeleton3D:Leg1_2")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
-tracks/1/keys = PackedFloat32Array(0, 1, 0.19509035, 0, 0, 0.98078537, 0.1, 1, 0.013089597, 0, 0, 0.9999144, 0.25, 1, -0.25881907, 0, 0, 0.96592593)
+tracks/1/keys = PackedFloat32Array(0, 1, 0.19509035, 0, 0, 0.98078537, 0.16666667, 1, 0.013089597, 0, 0, 0.9999144, 0.4, 1, -0.25881907, 0, 0, 0.96592593)
 tracks/2/type = "rotation_3d"
 tracks/2/imported = true
 tracks/2/enabled = true
@@ -217,20 +217,6 @@ tracks/3/keys = PackedFloat32Array(0, 1, 0.34202015, 0, 0, 0.9396926, 0.2, 1, 0.
 [sub_resource type="Animation" id="Animation_afpow"]
 resource_name = "reset"
 length = 3.0
-tracks/0/type = "method"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("..")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(3),
-"transitions": PackedFloat32Array(1),
-"values": [{
-"args": [],
-"method": &"_hit_finished"
-}]
-}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_tk7xo"]
 _data = {
@@ -238,14 +224,11 @@ _data = {
 &"reset": SubResource("Animation_afpow")
 }
 
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_afpow"]
-animation = &"anda"
-
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_287tu"]
 animation = &"reset"
 
-[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_287tu"]
-advance_mode = 2
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_afpow"]
+animation = &"anda"
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_0830c"]
 xfade_time = 0.25
@@ -258,14 +241,17 @@ switch_mode = 2
 advance_mode = 2
 advance_condition = &"run"
 
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_afpow"]
+advance_mode = 2
+
 [sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_ghaa6"]
+states/Attack/node = SubResource("AnimationNodeAnimation_287tu")
+states/Attack/position = Vector2(639.93567, 92.05376)
 states/End/position = Vector2(839.19995, 163.2)
+states/Run/node = SubResource("AnimationNodeAnimation_afpow")
+states/Run/position = Vector2(448.25568, 171.104)
 states/Start/position = Vector2(228.8, 99.923195)
-states/anda/node = SubResource("AnimationNodeAnimation_afpow")
-states/anda/position = Vector2(380.25568, 99.904)
-"states/reset(attack placeholder)/node" = SubResource("AnimationNodeAnimation_287tu")
-"states/reset(attack placeholder)/position" = Vector2(625.53564, 99.67999)
-transitions = ["Start", "anda", SubResource("AnimationNodeStateMachineTransition_287tu"), "anda", "reset(attack placeholder)", SubResource("AnimationNodeStateMachineTransition_0830c"), "reset(attack placeholder)", "anda", SubResource("AnimationNodeStateMachineTransition_ghaa6")]
+transitions = ["Run", "Attack", SubResource("AnimationNodeStateMachineTransition_0830c"), "Attack", "Run", SubResource("AnimationNodeStateMachineTransition_ghaa6"), "Start", "Run", SubResource("AnimationNodeStateMachineTransition_afpow")]
 graph_offset = Vector2(70.25568, 0)
 
 [node name="Enemy" type="CharacterBody3D" unique_id=1258378918]
@@ -400,5 +386,5 @@ path_height_offset = 0.15
 root_node = NodePath("../Corpo")
 tree_root = SubResource("AnimationNodeStateMachine_ghaa6")
 anim_player = NodePath("../Corpo/AnimationPlayer")
-parameters/conditions/attack = false
+parameters/conditions/attack = true
 parameters/conditions/run = false
