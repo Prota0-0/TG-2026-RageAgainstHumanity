@@ -72,6 +72,20 @@ tracks/1/path = NodePath("arm pt1/Skeleton3D:arm pt1_2")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = PackedFloat32Array(0, 1, -0.15212339, 0, 0, 0.98836154, 0.1, 1, -0.03053851, 0, 0, 0.9995336, 0.13333334, 1, 0.013089608, 0, 0, 0.99991435, 0.23333333, 1, 0.16934954, 0, 0, 0.9855561, 0.26666668, 1, 0.2121777, 0, 0, 0.9772311, 0.375, 1, 0.32143947, 0, 0, 0.9469301)
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../..")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.36666667),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_on_animation_finished"
+}]
+}
 
 [sub_resource type="Animation" id="Animation_5101v"]
 resource_name = "bater"
@@ -90,12 +104,73 @@ tracks/1/path = NodePath("arm pt1/Skeleton3D:arm pt1_2")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = PackedFloat32Array(0, 1, 0, 0.6087614, 0, 0.7933533, 0.13333334, 1, 0, 0.118981645, 0, 0.9928965, 0.25, 1, 0, -0.34202015, 0, 0.9396926)
+tracks/2/type = "method"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../../..")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.24166666),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_on_animation_finished"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_6gp88"]
+resource_name = "reset"
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_7qqhx"]
 _data = {
 &"atirar": SubResource("Animation_66akh"),
-&"bater": SubResource("Animation_5101v")
+&"bater": SubResource("Animation_5101v"),
+&"reset": SubResource("Animation_6gp88")
 }
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_1hu3k"]
+animation = &"atirar"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0p8cd"]
+animation = &"bater"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_syh46"]
+animation = &"reset"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_scn0y"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7qqhx"]
+advance_mode = 2
+advance_condition = &"shoot"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_tu4er"]
+advance_mode = 2
+advance_condition = &"attack"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_8u4so"]
+advance_mode = 2
+advance_condition = &"attack"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_6gp88"]
+xfade_time = 0.4
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_1hu3k"]
+xfade_time = 1.5
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_ob0jp"]
+states/atirar/node = SubResource("AnimationNodeAnimation_1hu3k")
+states/atirar/position = Vector2(405.2, 144.8)
+states/bater/node = SubResource("AnimationNodeAnimation_0p8cd")
+states/bater/position = Vector2(662, 57.6)
+states/reset/node = SubResource("AnimationNodeAnimation_syh46")
+states/reset/position = Vector2(325.2, 37.6)
+transitions = ["Start", "reset", SubResource("AnimationNodeStateMachineTransition_scn0y"), "reset", "atirar", SubResource("AnimationNodeStateMachineTransition_7qqhx"), "atirar", "bater", SubResource("AnimationNodeStateMachineTransition_tu4er"), "reset", "bater", SubResource("AnimationNodeStateMachineTransition_8u4so"), "bater", "reset", SubResource("AnimationNodeStateMachineTransition_6gp88"), "atirar", "reset", SubResource("AnimationNodeStateMachineTransition_1hu3k")]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_r5tyx"]
 
@@ -199,14 +274,14 @@ bones/0/parent = -1
 bones/0/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 bones/0/enabled = true
 bones/0/position = Vector3(0, 0, 0)
-bones/0/rotation = Quaternion(-0.15212339, 0, 0, 0.98836154)
+bones/0/rotation = Quaternion(0, 0, 0, 1)
 bones/0/scale = Vector3(1, 1, 1)
 bones/1/name = "arm pt2"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.4375)
 bones/1/enabled = true
 bones/1/position = Vector3(0, 0, -0.4375)
-bones/1/rotation = Quaternion(0.13052619, 0, 0, 0.9914449)
+bones/1/rotation = Quaternion(0, 0, 0, 1)
 bones/1/scale = Vector3(1, 1, 1)
 bones/2/name = "gun"
 bones/2/parent = 1
@@ -217,6 +292,7 @@ bones/2/rotation = Quaternion(0, 0, 0, 1)
 bones/2/scale = Vector3(1, 1, 1)
 
 [node name="arm pt1" type="MeshInstance3D" parent="head/Camera3D/Arm2/arm pt1/Skeleton3D" unique_id=1992764428]
+cast_shadow = 0
 mesh = SubResource("ArrayMesh_syh46")
 skin = SubResource("Skin_scn0y")
 skeleton = NodePath("..")
@@ -224,13 +300,22 @@ skeleton = NodePath("..")
 [node name="AnimationPlayer" type="AnimationPlayer" parent="head/Camera3D/Arm2" unique_id=1119457784]
 libraries/ = SubResource("AnimationLibrary_7qqhx")
 
+[node name="GunAnimTree" type="AnimationTree" parent="head/Camera3D/Arm2" unique_id=353422930]
+tree_root = SubResource("AnimationNodeStateMachine_ob0jp")
+anim_player = NodePath("../AnimationPlayer")
+parameters/conditions/attack = false
+parameters/conditions/shoot = false
+
+[node name="RayCast3D" type="RayCast3D" parent="head/Camera3D/Arm2" unique_id=1023600427]
+transform = Transform3D(1.0000004, 0, 0, 0, 1.0000004, 0, 0, 0, 1.0000004, 0.67445654, -0.47582594, -1.1746354)
+target_position = Vector3(0, 0, -1)
+
 [node name="VerificarTeto" type="RayCast3D" parent="." unique_id=1179425955]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
 target_position = Vector3(0, 2, 0)
 
 [node name="HurtBox" type="Area3D" parent="." unique_id=610480619 node_paths=PackedStringArray("health")]
-collision_layer = 0
-collision_mask = 7
+collision_layer = 8
 script = ExtResource("4_s5lh2")
 health = NodePath("../Health")
 

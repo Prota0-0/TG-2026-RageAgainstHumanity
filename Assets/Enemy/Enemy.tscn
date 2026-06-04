@@ -3,6 +3,14 @@
 [ext_resource type="Script" uid="uid://o2c41wdbkbua" path="res://Scripts/enemy/enemy.gd" id="1_afpow"]
 [ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Scripts/hitbox.gd" id="1_hghv2"]
 [ext_resource type="Texture2D" uid="uid://cuf1kmqg0mmql" path="res://Assets/Enemy/rob(1)_0.png" id="3_afpow"]
+[ext_resource type="Script" uid="uid://bpjbqtw5xhg2f" path="res://Scripts/hurtbox.gd" id="4_oqe0u"]
+[ext_resource type="Script" uid="uid://c8x8vtmv00gew" path="res://Scripts/health.gd" id="5_driln"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_driln"]
+size = Vector3(1, 2.4394531, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_afpow"]
+size = Vector3(0.7748413, 2.4591665, 0.7574463)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_b22te"]
 resource_name = "material_0"
@@ -1137,6 +1145,20 @@ tracks/15/path = NodePath("corpo/corpo2/torso2/Leg2/pt2 leg2")
 tracks/15/interp = 1
 tracks/15/loop_wrap = true
 tracks/15/keys = PackedFloat32Array(0, 1, 0, 0, 0, 1)
+tracks/16/type = "method"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath(".")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"times": PackedFloat32Array(0.04010937),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"_shoot"
+}]
+}
 
 [sub_resource type="Animation" id="Animation_0eimh"]
 resource_name = "walk"
@@ -1275,6 +1297,9 @@ animation = &"idle"
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_afpow"]
 animation = &"walk"
 
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_driln"]
+animation = &"playing dead"
+
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_0830c"]
 xfade_time = 0.1
 advance_mode = 2
@@ -1295,10 +1320,6 @@ xfade_time = 0.25
 advance_mode = 2
 advance_condition = &"run"
 
-[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_afpow"]
-advance_mode = 2
-advance_condition = &"die"
-
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_287tu"]
 xfade_time = 0.25
 advance_mode = 2
@@ -1309,6 +1330,18 @@ xfade_time = 0.25
 break_loop_at_end = true
 advance_mode = 2
 advance_condition = &"idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_gvkay"]
+advance_mode = 2
+advance_condition = &"die"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_jw16w"]
+advance_mode = 2
+advance_condition = &"die"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_gmp36"]
+advance_mode = 2
+advance_condition = &"die"
 
 [sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_ghaa6"]
 states/Attack/node = SubResource("AnimationNodeAnimation_287tu")
@@ -1321,28 +1354,50 @@ states/Idle/position = Vector2(382.6557, 67.99999)
 states/Run/node = SubResource("AnimationNodeAnimation_afpow")
 states/Run/position = Vector2(448.25568, 171.104)
 states/Start/position = Vector2(228.8, 99.923195)
-transitions = ["Run", "Attack", SubResource("AnimationNodeStateMachineTransition_0830c"), "Attack", "Run", SubResource("AnimationNodeStateMachineTransition_ghaa6"), "Start", "Idle", SubResource("AnimationNodeStateMachineTransition_1dp5w"), "Idle", "Run", SubResource("AnimationNodeStateMachineTransition_auwsv"), "Attack", "End", SubResource("AnimationNodeStateMachineTransition_afpow"), "Idle", "Attack", SubResource("AnimationNodeStateMachineTransition_287tu"), "Run", "Idle", SubResource("AnimationNodeStateMachineTransition_8uf12")]
+"states/playing dead/node" = SubResource("AnimationNodeAnimation_driln")
+"states/playing dead/position" = Vector2(641.05566, 208)
+transitions = ["Run", "Attack", SubResource("AnimationNodeStateMachineTransition_0830c"), "Attack", "Run", SubResource("AnimationNodeStateMachineTransition_ghaa6"), "Start", "Idle", SubResource("AnimationNodeStateMachineTransition_1dp5w"), "Idle", "Run", SubResource("AnimationNodeStateMachineTransition_auwsv"), "Idle", "Attack", SubResource("AnimationNodeStateMachineTransition_287tu"), "Run", "Idle", SubResource("AnimationNodeStateMachineTransition_8uf12"), "Idle", "playing dead", SubResource("AnimationNodeStateMachineTransition_gvkay"), "Run", "playing dead", SubResource("AnimationNodeStateMachineTransition_jw16w"), "Attack", "playing dead", SubResource("AnimationNodeStateMachineTransition_gmp36")]
 graph_offset = Vector2(62.255676, 32)
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_afpow"]
-size = Vector3(0.7748413, 2.7438927, 0.7574463)
-
 [sub_resource type="BoxShape3D" id="BoxShape3D_287tu"]
-size = Vector3(1.181778, 2.5328262, 1)
+size = Vector3(1.181778, 2.1612217, 1)
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_0830c"]
-radius = 20.0
+radius = 25.0
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_287tu"]
 height = 1.9483643
-radius = 40.0
+radius = 25.0
 
-[node name="Enemy" type="CharacterBody3D" unique_id=1258378918]
+[node name="Enemy" type="CharacterBody3D" unique_id=1258378918 node_paths=PackedStringArray("collider", "hitBox")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.93558025, 0)
 script = ExtResource("1_afpow")
+collider = NodePath("Collider")
+hitBox = NodePath("HitBox")
+
+[node name="Health" type="Node" parent="." unique_id=1584118383]
+script = ExtResource("5_driln")
+max_health = 2
+metadata/_custom_type_script = "uid://c8x8vtmv00gew"
+
+[node name="HurtBox" type="Area3D" parent="." unique_id=1053369046 node_paths=PackedStringArray("health")]
+collision_layer = 0
+collision_mask = 8
+script = ExtResource("4_oqe0u")
+health = NodePath("../Health")
+metadata/_custom_type_script = "uid://bpjbqtw5xhg2f"
+
+[node name="HurtBoxCollider" type="CollisionShape3D" parent="HurtBox" unique_id=894993534]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2629288, 0)
+shape = SubResource("BoxShape3D_driln")
+debug_color = Color(5.3425133e-06, 0.6433958, 0.3064144, 0.41960785)
+
+[node name="Collider" type="CollisionShape3D" parent="." unique_id=1476745676]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.025726318, 1.2387966, -0.007019043)
+shape = SubResource("BoxShape3D_afpow")
 
 [node name="corpo" type="Node3D" parent="." unique_id=232476141]
-transform = Transform3D(0.8, 0, 0, 0, 0.8, 0, 0, 0, 0.8, 0, 0, 0)
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
 
 [node name="corpo2" type="Node3D" parent="corpo" unique_id=1983512227]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.375, 0)
@@ -1418,7 +1473,7 @@ mesh = SubResource("ArrayMesh_hgeoe")
 mesh = SubResource("ArrayMesh_tk7xo")
 
 [node name="torso1" type="Node3D" parent="corpo/corpo2" unique_id=694019480]
-transform = Transform3D(0.95371693, -0.3007058, 0, 0.3007058, 0.95371693, 0, 0, 0, 1, 0, 0.0021633804, 0)
+transform = Transform3D(0.95371693, -0.3007058, 0, 0.3007058, 0.95371693, 0, 0, 0, 1, 0, 0.015463308, 0)
 
 [node name="mesh9" type="MeshInstance3D" parent="corpo/corpo2/torso1" unique_id=1686818872]
 mesh = SubResource("ArrayMesh_scl1n")
@@ -1438,7 +1493,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1875, -0.0625)
 mesh = SubResource("ArrayMesh_5xdhn")
 
 [node name="Arm1" type="Node3D" parent="corpo/corpo2/torso1" unique_id=629704057]
-transform = Transform3D(0.9961947, 0.08715573, 0, -0.08715574, 0.99619466, 0, 0, 0, 1, 0.5625, 0.4346155, 0)
+transform = Transform3D(0.9961947, 0.08715573, 0, -0.08715574, 0.99619466, 0, 0, 0, 1, 0.5625, 0.37916666, 0)
 
 [node name="sphere7" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm1" unique_id=202902366]
 mesh = SubResource("ArrayMesh_4jyny")
@@ -1462,7 +1517,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.625, 0)
 mesh = SubResource("ArrayMesh_4ycey")
 
 [node name="Arm2" type="Node3D" parent="corpo/corpo2/torso1" unique_id=934818409]
-transform = Transform3D(0.95371693, 0.3007058, 0, -0.3007058, 0.95371693, 0, 0, 0, 1, -0.5625, 0.4346155, 0)
+transform = Transform3D(0.95371693, 0.3007058, 0, -0.3007058, 0.95371693, 0, 0, 0, 1, -0.5625, 0.37916666, 0)
 
 [node name="sphere9" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm2" unique_id=1106981549]
 mesh = SubResource("ArrayMesh_8cim4")
@@ -1479,7 +1534,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3125, 0)
 mesh = SubResource("ArrayMesh_iatxd")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="corpo" unique_id=395178396]
-active = false
 root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_qqxsh")
 
@@ -1491,18 +1545,14 @@ parameters/conditions/die = false
 parameters/conditions/idle = false
 parameters/conditions/run = false
 
-[node name="Collider" type="CollisionShape3D" parent="." unique_id=1476745676]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.025726318, 1.3811597, -0.007019043)
-shape = SubResource("BoxShape3D_afpow")
-
 [node name="HitBox" type="Area3D" parent="." unique_id=1388720174]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.98499537, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0612204, 0)
 collision_mask = 0
 script = ExtResource("1_hghv2")
 metadata/_custom_type_script = "uid://dedaal1rid746"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="HitBox" unique_id=1118723329]
-transform = Transform3D(1.125, 0, 0, 0, 1.125, 0, 0, 0, 1.125, -0.01437664, 0.40709162, 0)
+transform = Transform3D(1.125, 0, 0, 0, 1.125, 0, 0, 0, 1.125, -0.01437664, 0.19806409, 0)
 shape = SubResource("BoxShape3D_287tu")
 debug_color = Color(0.85715765, 0.31175217, 0.47952616, 0.41960785)
 
@@ -1510,14 +1560,16 @@ debug_color = Color(0.85715765, 0.31175217, 0.47952616, 0.41960785)
 path_height_offset = 1.0
 
 [node name="EnemyArea" type="Area3D" parent="." unique_id=1729432382]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6473489, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.058145, 0)
+visible = false
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="EnemyArea" unique_id=494104650]
 shape = SubResource("CylinderShape3D_0830c")
 debug_color = Color(0.95088524, 8.663535e-07, 0.56881344, 0.41960785)
 
 [node name="ChaseArea" type="Area3D" parent="." unique_id=378851505]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.7895942, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.20039034, 0)
+visible = false
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ChaseArea" unique_id=240337681]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.86505127, 0)
@@ -1526,10 +1578,14 @@ shape = SubResource("CylinderShape3D_287tu")
 [node name="Timer" type="Timer" parent="." unique_id=764130802]
 
 [node name="Canon" type="Node3D" parent="." unique_id=86440324]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22560906, 2.2700229, -1.5022206)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20268297, 1.975488, -1.2900363)
+visible = false
 
-[node name="Spawner" type="Node3D" parent="Canon" unique_id=1054744813]
+[node name="RayCast3D" type="RayCast3D" parent="Canon" unique_id=1159149891]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.004871726, -0.053592682, -0.107185125)
+target_position = Vector3(0, 0, -1)
 
+[connection signal="health_depleted" from="Health" to="." method="_on_health_health_depleted"]
 [connection signal="body_entered" from="EnemyArea" to="." method="_on_enemy_area_body_entered"]
 [connection signal="body_exited" from="ChaseArea" to="." method="_on_chase_area_body_exited"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

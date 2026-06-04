@@ -1,28 +1,49 @@
 extends CharacterBody3D
 
 var player = null
-var state_machine
 
+@onready var enemyHealth: Health = $Health
+@export var collider: Node3D
+@export var hitBox: Node3D
+
+const SPEED = 4.0
+const ATTACK_RANGE = 15
+
+#Navegação
+@export var player_path : NodePath
+@onready var chaseTimer = $Timer
+@onready var nav_agent = $NavigationAgent3D
 var isOnLOS: bool
 var outOfReach: bool
 var chaseTime = 5
 var chasing: bool
 
-const SPEED = 4.0
-const ATTACK_RANGE = 15
-
-@export var player_path : NodePath
-
-@onready var chaseTimer = $Timer
-@onready var nav_agent = $NavigationAgent3D
+#Animação
+var state_machine
 @onready var anim_tree = $AnimationTree
+var isDead: bool = false
+
+#Tiro
+@onready var barrel = $Canon/RayCast3D
+var bullet = load("res://Scenes/EnemyBullet.tscn")
+var instance
+var canShoot: bool = true
 
 func _ready():
 	player = get_node(player_path)
+	
 	state_machine = anim_tree.get("parameters/playback")
 
 func _process(_delta: float) -> void:
 	velocity = Vector3.ZERO
+	
+	#death
+	if enemyHealth.isDead:
+		collider.PROCESS_MODE_DISABLED
+		hitBox.PROCESS_MODE_DISABLED
+		anim_tree.set("parameters/conditions/die", true)
+
+		
 	
 	match state_machine.get_current_node():
 		"Idle":
@@ -86,3 +107,13 @@ func _on_timer_timeout() -> void:
 	chasing = false
 	isOnLOS = false
 	pass # Replace with function body.
+
+func _shoot():
+	if canShoot:
+		instance = bullet.instantiate()
+		instance.position = barrel.global_position
+		instance.transform.basis = barrel.global_transform.basis
+		get_parent().add_child(instance)
+		canShoot = false
+		get_tree().create_timer(1.0).timeout
+		canShoot = true

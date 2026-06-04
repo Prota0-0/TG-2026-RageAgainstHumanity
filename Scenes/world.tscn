@@ -73,6 +73,7 @@ navigation_mesh = SubResource("NavigationMesh_5ukr8")
 [node name="CSGCombiner3D" type="CSGCombiner3D" parent="NavigationRegion3D" unique_id=971589864]
 material_override = ExtResource("1_5a7ea")
 use_collision = true
+collision_layer = 3
 
 [node name="Parede" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1404460761]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 15.250001)
