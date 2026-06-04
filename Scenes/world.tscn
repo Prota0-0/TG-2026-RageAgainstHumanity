@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://bdpf4ae5hcj0l" path="res://Scenes/prota.tscn" id="1_a02cp"]
 [ext_resource type="PackedScene" uid="uid://drfhg8npl1wxp" path="res://Scenes/pause_menu.tscn" id="2_go701"]
 [ext_resource type="PackedScene" uid="uid://coqni5dpfsr3y" path="res://Scenes/prototipo_sala.tscn" id="5_fo5ed"]
-[ext_resource type="PackedScene" uid="uid://2hxtntv6ygua" path="res://Scenes/enemy.tscn" id="6_5ukr8"]
+[ext_resource type="PackedScene" uid="uid://2hxtntv6ygua" path="res://Assets/Enemy/enemy.tscn" id="6_5ukr8"]
 [ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Scripts/hitbox.gd" id="7_o06y3"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_go701"]
@@ -45,7 +45,7 @@ transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545
 shadow_enabled = true
 
 [node name="Enemy" parent="." unique_id=1258378918 instance=ExtResource("6_5ukr8")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2928047, 0.98448133, -59.81518)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.164253, 0.03340125, -71.57976)
 player_path = NodePath("../prota")
 
 [node name="prota" parent="." unique_id=570270767 instance=ExtResource("1_a02cp")]

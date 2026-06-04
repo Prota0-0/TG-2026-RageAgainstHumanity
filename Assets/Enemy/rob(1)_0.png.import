@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dbjy23pcm6qpv"
-path.s3tc="res://.godot/imported/rob_0.png-addd26b649e437a2af5cb177971cfade.s3tc.ctex"
+uid="uid://cuf1kmqg0mmql"
+path.s3tc="res://.godot/imported/rob(1)_0.png-2e6ba288fd42e43f76cba189c78f3a2f.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "79c49880b578d266b0339c3ab028b39b"
+"md5": "17ddc3dcf13eb045a55ac8091064de8f"
 }
 
 [deps]
 
-source_file="res://Assets/Enemy/rob_0.png"
-dest_files=["res://.godot/imported/rob_0.png-addd26b649e437a2af5cb177971cfade.s3tc.ctex"]
+source_file="res://Assets/Enemy/rob(1)_0.png"
+dest_files=["res://.godot/imported/rob(1)_0.png-2e6ba288fd42e43f76cba189c78f3a2f.s3tc.ctex"]
 
 [params]
 
