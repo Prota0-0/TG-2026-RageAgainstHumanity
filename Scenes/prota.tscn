@@ -306,7 +306,11 @@ anim_player = NodePath("../AnimationPlayer")
 parameters/conditions/attack = false
 parameters/conditions/shoot = false
 
-[node name="RayCast3D" type="RayCast3D" parent="head/Camera3D/Arm2" unique_id=1023600427]
+[node name="AttackSpawn" type="RayCast3D" parent="head/Camera3D/Arm2" unique_id=287155644]
+transform = Transform3D(1.0000004, 0, 0, 0, 1.0000004, 0, 0, 0, 1.0000004, -0.006034531, -0.48301172, -2.2077389)
+target_position = Vector3(0, 0, -1)
+
+[node name="GunBarrel" type="RayCast3D" parent="head/Camera3D/Arm2" unique_id=1023600427]
 transform = Transform3D(1.0000004, 0, 0, 0, 1.0000004, 0, 0, 0, 1.0000004, 0.67445654, -0.47582594, -1.1746354)
 target_position = Vector3(0, 0, -1)
 

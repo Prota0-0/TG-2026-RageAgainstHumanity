@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c2n46glvpvvxp"]
 
-[ext_resource type="Script" uid="uid://clkxpb7o4qas" path="res://Scenes/bullet.gd" id="1_aolh2"]
+[ext_resource type="Script" uid="uid://clkxpb7o4qas" path="res://Scripts/bullet.gd" id="1_aolh2"]
 [ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Scripts/hitbox.gd" id="2_i5veg"]
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_aolh2"]

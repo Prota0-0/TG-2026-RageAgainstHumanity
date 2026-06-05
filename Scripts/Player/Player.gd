@@ -50,12 +50,15 @@ var doDash: bool = false
 @onready var verificar_teto: RayCast3D = $VerificarTeto
 @onready var posicao_cabeca = head.position.y
 
-#Variáveis Tiro
+#Variáveis Tiro/Soco
 @onready var gun_animTree = $head/Camera3D/Arm2/GunAnimTree
-@onready var gun_barrel = $head/Camera3D/Arm2/RayCast3D
+@onready var gun_barrel = $head/Camera3D/Arm2/GunBarrel
+@onready var attack_spawn = $head/Camera3D/Arm2/AttackSpawn
 
+var canAttack: bool = true
 var canShoot: bool = true
 var bullet = load("res://Scenes/PlayerBullet.tscn")
+var attackHitbox = load("res://Scenes/attack_hitbox.tscn")
 var instance
 
 
@@ -184,7 +187,17 @@ func _physics_process(delta: float) -> void:
 		canShoot = false
 		await get_tree().create_timer(3).timeout
 		canShoot = true
-		
+	
+	if Input.is_action_just_pressed("Attack") && canAttack:
+		gun_animTree.set("parameters/conditions/attack", true)
+		canAttack = false
+		instance = attackHitbox.instantiate()
+		instance.position = attack_spawn.global_position
+		instance.transform.basis = attack_spawn.global_transform.basis
+		get_parent().add_child(instance)
+		await get_tree().create_timer(0.75).timeout
+		canAttack = true
+		pass
 	
 	move_and_slide()
 	

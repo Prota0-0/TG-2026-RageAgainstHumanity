@@ -4,6 +4,7 @@ var SPEED = 30.0
 
 @onready var mesh = $MeshInstance3D
 @onready var rayCast = $RayCast3D
+@onready var hitBox = $HitBox
 @onready var particles = $GPUParticles3D
 
 # Called when the node enters the scene tree for the first time.

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c7m2yc8cmpd3n"]
 
-[ext_resource type="Script" uid="uid://clkxpb7o4qas" path="res://Scenes/bullet.gd" id="1_vlxeq"]
+[ext_resource type="Script" uid="uid://clkxpb7o4qas" path="res://Scripts/bullet.gd" id="1_vlxeq"]
 [ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Scripts/hitbox.gd" id="2_65pnx"]
 
 [sub_resource type="SphereMesh" id="SphereMesh_vlxeq"]
