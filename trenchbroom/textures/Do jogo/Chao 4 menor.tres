@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://563tpyhoninx"]
+
+[ext_resource type="Texture2D" uid="uid://dwldg6n5tfw5" path="res://trenchbroom/textures/Do jogo/Chao 4 menor.png" id="1_2hwpb"]
+
+[resource]
+albedo_texture = ExtResource("1_2hwpb")
+metallic_specular = 0.0
+texture_filter = 2

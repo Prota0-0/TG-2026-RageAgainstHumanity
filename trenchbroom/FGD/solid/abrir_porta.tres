@@ -1,12 +1,14 @@
 [gd_resource type="Resource" script_class="FuncGodotFGDSolidClass" format=3 uid="uid://bqfu18dfssdxr"]
 
 [ext_resource type="Script" uid="uid://5cow84q03m6a" path="res://addons/func_godot/src/fgd/func_godot_fgd_solid_class.gd" id="1_o8pqj"]
-
-[sub_resource type="GDScript" id="GDScript_o8pqj"]
+[ext_resource type="Script" uid="uid://7ddguhemqfgl" path="res://Assets/Scripts/Abrir_Porta.gd" id="2_ya8bx"]
 
 [resource]
 script = ExtResource("1_o8pqj")
-script_class = SubResource("GDScript_o8pqj")
+script_class = ExtResource("2_ya8bx")
 classname = "func_porta"
+class_properties = Dictionary[String, Variant]({
+"direita": false
+})
 node_class = "AnimatableBody3D"
 metadata/_custom_type_script = "uid://5cow84q03m6a"

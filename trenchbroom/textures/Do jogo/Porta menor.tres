@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cihnn7udaq5gs"]
+
+[ext_resource type="Texture2D" uid="uid://becyc7s3mc2tr" path="res://trenchbroom/textures/Do jogo/Porta menor.png" id="1_m63ng"]
+
+[resource]
+albedo_texture = ExtResource("1_m63ng")
+metallic_specular = 0.0
+texture_filter = 2

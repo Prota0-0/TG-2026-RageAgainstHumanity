@@ -5,9 +5,6 @@ extends CanvasLayer
 @onready var prota: CharacterBody3D = $"../prota"
 var pausado: bool
 
-func _ready() -> void:
-	despausar()
-
 func _on_button_pressed() -> void:
 	despausar()
 	

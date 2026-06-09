@@ -49,13 +49,18 @@ var doDash: bool = false
 @onready var verificar_teto: RayCast3D = $VerificarTeto
 @onready var posicao_cabeca = head.position.y
 
+func _ready() -> void:
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+
 #Unhandled_input é chamado após o _input, dando prioridade para as ações de input como a da hud
 func _unhandled_input(event: InputEvent) -> void:
 	#Ao encontrar o movimento do mouse rotaciona a cabeça na direção do mouse baseado na sensibilidade. Tambem limita o Eixo X de movimentação
-	if Input.MOUSE_MODE_CAPTURED && event is InputEventMouseMotion:
+	if Input.get_mouse_mode() == Input.MOUSE_MODE_CAPTURED && event is InputEventMouseMotion:
 		rotate_y(deg_to_rad(-event.relative.x) * sensibilidade)
 		head.rotate_x(deg_to_rad(-event.relative.y) * sensibilidade)
 		head.rotation.x = clamp(head.rotation.x, deg_to_rad(-85), deg_to_rad(85))
+	if event.is_action_pressed("pause"):
+		Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 
 #Physics_process para poder usar o delta e contar
 func _physics_process(delta: float) -> void:
