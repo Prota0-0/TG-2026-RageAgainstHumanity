@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bhnhdefvih1xs"]
+
+[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Scripts/hitbox.gd" id="1_kwgkr"]
+[ext_resource type="Script" uid="uid://njiu5rw65n1e" path="res://Scripts/Player/attackScript.gd" id="1_oe0od"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_oe0od"]
+size = Vector3(3.2502441, 1, 0.56152344)
+
+[node name="AttackHitbox" type="Node3D" unique_id=309407607]
+script = ExtResource("1_oe0od")
+
+[node name="HitBox" type="Area3D" parent="." unique_id=1314126334]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("1_kwgkr")
+metadata/_custom_type_script = "uid://dedaal1rid746"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HitBox" unique_id=1412163899]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 2.9934425, 0, 0, 0)
+shape = SubResource("BoxShape3D_oe0od")
+debug_color = Color(1, 0, 0, 0.41960785)

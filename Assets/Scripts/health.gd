@@ -62,6 +62,7 @@ func set_health(value: int):
 		if health <= 0:
 			health_depleted.emit()
 			isDead = true
+	print(health)
 
 func get_health() -> int:
 	return health

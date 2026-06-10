@@ -1,0 +1,71 @@
+[gd_scene format=3 uid="uid://c7m2yc8cmpd3n"]
+
+[ext_resource type="Script" uid="uid://clkxpb7o4qas" path="res://Scripts/bullet.gd" id="1_vlxeq"]
+[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Scripts/hitbox.gd" id="2_65pnx"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_vlxeq"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qvus8"]
+albedo_color = Color(0, 0.24313726, 1, 1)
+emission_enabled = true
+emission = Color(0.007843138, 0.15294118, 0.9647059, 1)
+emission_energy_multiplier = 3.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vlxeq"]
+albedo_color = Color(0.14509805, 0.73333335, 1, 1)
+emission_enabled = true
+emission = Color(0.065440506, 0.3032629, 1, 1)
+emission_energy_multiplier = 8.0
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_14k46"]
+angle_min = -74.19999
+angle_max = 148.30002
+initial_velocity_min = 3.0
+initial_velocity_max = 5.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_qvus8"]
+size = Vector3(0.04, 0.04, 0.04)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_38ect"]
+radius = 0.57
+
+[node name="Bullet" type="Node3D" unique_id=1911387410]
+script = ExtResource("1_vlxeq")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=729459823]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 0, 0)
+mesh = SubResource("SphereMesh_vlxeq")
+surface_material_override/0 = SubResource("StandardMaterial3D_qvus8")
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=446455573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.675, 0, 0, 0)
+target_position = Vector3(0, 0, -1)
+collision_mask = 8
+collide_with_areas = true
+debug_shape_thickness = 5
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=1609532928]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -0.73280287)
+material_override = SubResource("StandardMaterial3D_vlxeq")
+emitting = false
+lifetime = 0.5
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_14k46")
+draw_pass_1 = SubResource("BoxMesh_qvus8")
+
+[node name="Timer" type="Timer" parent="." unique_id=1784020134]
+wait_time = 10.0
+one_shot = true
+autostart = true
+
+[node name="HitBox" type="Area3D" parent="." unique_id=980149827]
+collision_layer = 8
+collision_mask = 0
+script = ExtResource("2_65pnx")
+damage = 2
+metadata/_custom_type_script = "uid://dedaal1rid746"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="HitBox" unique_id=189482670]
+shape = SubResource("SphereShape3D_38ect")
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

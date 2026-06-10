@@ -49,8 +49,16 @@ var doDash: bool = false
 @onready var verificar_teto: RayCast3D = $VerificarTeto
 @onready var posicao_cabeca = head.position.y
 
-func _ready() -> void:
-	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
+#Variáveis Tiro/Soco
+@onready var gun_animTree = $head/Camera3D/Arm2/GunAnimTree
+@onready var gun_barrel = $head/Camera3D/Arm2/GunBarrel
+@onready var attack_spawn = $head/Camera3D/Arm2/AttackSpawn
+
+var canAttack: bool = true
+var canShoot: bool = true
+var bullet = load("res://Scenes/PlayerBullet.tscn")
+var attackHitbox = load("res://Scenes/attack_hitbox.tscn")
+var instance
 
 #Unhandled_input é chamado após o _input, dando prioridade para as ações de input como a da hud
 func _unhandled_input(event: InputEvent) -> void:
@@ -169,7 +177,34 @@ func _physics_process(delta: float) -> void:
 			velocity = direcao * andando_velocidade * dashForce
 		velocity.y = 0
 	
+	#Tiro
+	if Input.is_action_just_pressed("Shoot") && canShoot:
+		gun_animTree.set("parameters/conditions/shoot", true)
+		instance = bullet.instantiate()
+		instance.position = gun_barrel.global_position
+		instance.transform.basis = gun_barrel.global_transform.basis
+		get_parent().add_child(instance)
+		canShoot = false
+		await get_tree().create_timer(3).timeout
+		canShoot = true
+	
+	if Input.is_action_just_pressed("Attack") && canAttack:
+		gun_animTree.set("parameters/conditions/attack", true)
+		canAttack = false
+		instance = attackHitbox.instantiate()
+		instance.position = attack_spawn.global_position
+		instance.transform.basis = attack_spawn.global_transform.basis
+		get_parent().add_child(instance)
+		await get_tree().create_timer(0.75).timeout
+		canAttack = true
+		pass
+	
 	move_and_slide()
+	
+	
+func _on_animation_finished():
+	gun_animTree.set("parameters/conditions/attack", false)
+	gun_animTree.set("parameters/conditions/shoot", false)
 
 #Timer do Dash
 func _do_dash() -> void:
