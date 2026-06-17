@@ -2,8 +2,11 @@ extends CanvasLayer
 
 	#Segue o mouse se apertar com o botao esquerdo na tela
 	#Nao segue se apertar esc
-@onready var prota: CharacterBody3D = $"../prota"
+@onready var prota: CharacterBody3D = $".."
 var pausado: bool
+
+func _ready() -> void:
+	despausar()
 
 func _on_button_pressed() -> void:
 	despausar()

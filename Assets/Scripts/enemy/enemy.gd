@@ -39,12 +39,11 @@ func _process(_delta: float) -> void:
 	
 	#death
 	if enemyHealth.isDead:
-		collider.PROCESS_MODE_DISABLED
-		hitBox.PROCESS_MODE_DISABLED
+		collider.process_mode = PROCESS_MODE_DISABLED
+		hitBox.process_mode = PROCESS_MODE_DISABLED
 		anim_tree.set("parameters/conditions/die", true)
+		return
 
-		
-	
 	match state_machine.get_current_node():
 		"Idle":
 			anim_tree.set("parameters/conditions/idle", !isOnLOS)
@@ -115,5 +114,5 @@ func _shoot():
 		instance.transform.basis = barrel.global_transform.basis
 		get_parent().add_child(instance)
 		canShoot = false
-		get_tree().create_timer(1.0).timeout
+		await get_tree().create_timer(1.0).timeout
 		canShoot = true

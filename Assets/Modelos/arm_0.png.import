@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bx8i8wm7354ww"
-path.s3tc="res://.godot/imported/arm_0.png-57fd10fb1f6eebb7db8a9ce17e347a31.s3tc.ctex"
+path.s3tc="res://.godot/imported/arm_0.png-8fad08514ce59607f75b4ead83120d37.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -14,8 +14,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://Assets/Braço/arm_0.png"
-dest_files=["res://.godot/imported/arm_0.png-57fd10fb1f6eebb7db8a9ce17e347a31.s3tc.ctex"]
+source_file="res://Assets/Modelos/arm_0.png"
+dest_files=["res://.godot/imported/arm_0.png-8fad08514ce59607f75b4ead83120d37.s3tc.ctex"]
 
 [params]
 

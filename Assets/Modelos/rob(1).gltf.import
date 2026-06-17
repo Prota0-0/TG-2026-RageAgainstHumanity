@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cihrgi6nj3kvl"
-path="res://.godot/imported/rob(1).gltf-c5e0b383e47d786abeefc21660b535f3.scn"
+path="res://.godot/imported/rob(1).gltf-42682ed01db0eef208d130604fbe4c13.scn"
 
 [deps]
 
-source_file="res://Assets/Enemy/rob(1).gltf"
-dest_files=["res://.godot/imported/rob(1).gltf-c5e0b383e47d786abeefc21660b535f3.scn"]
+source_file="res://Assets/Modelos/rob(1).gltf"
+dest_files=["res://.godot/imported/rob(1).gltf-42682ed01db0eef208d130604fbe4c13.scn"]
 
 [params]
 

@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuf1kmqg0mmql"
-path.s3tc="res://.godot/imported/rob(1)_0.png-2e6ba288fd42e43f76cba189c78f3a2f.s3tc.ctex"
+uid="uid://cc7hdvwrfdraq"
+path.s3tc="res://.godot/imported/zeromeia_0.png-032a50aa4d41e6954af86d0eb8e10255.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "17ddc3dcf13eb045a55ac8091064de8f"
+"md5": "2b90dd0bb9c58331ff159baa345f6246"
 }
 
 [deps]
 
-source_file="res://Assets/Enemy/rob(1)_0.png"
-dest_files=["res://.godot/imported/rob(1)_0.png-2e6ba288fd42e43f76cba189c78f3a2f.s3tc.ctex"]
+source_file="res://Assets/Modelos/zeromeia_0.png"
+dest_files=["res://.godot/imported/zeromeia_0.png-032a50aa4d41e6954af86d0eb8e10255.s3tc.ctex"]
 
 [params]
 

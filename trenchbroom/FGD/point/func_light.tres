@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="FuncGodotFGDPointClass" format=3 uid="uid://bksn0u6yfpcg4"]
+
+[ext_resource type="Script" uid="uid://d1nwwgcrner8b" path="res://addons/func_godot/src/fgd/func_godot_fgd_point_class_display_descriptor.gd" id="1_g55iu"]
+[ext_resource type="PackedScene" uid="uid://cciy4a7lcksc4" path="res://Scenes/Light.tscn" id="2_icb4m"]
+[ext_resource type="Script" uid="uid://cxsqwtsqd8w33" path="res://addons/func_godot/src/fgd/func_godot_fgd_point_class.gd" id="3_1gj33"]
+
+[resource]
+script = ExtResource("3_1gj33")
+scene_file = ExtResource("2_icb4m")
+classname = "func_light"
+description = "Adds a light"
+metadata/_custom_type_script = "uid://cxsqwtsqd8w33"

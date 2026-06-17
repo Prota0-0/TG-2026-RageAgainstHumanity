@@ -2,21 +2,20 @@
 
 [ext_resource type="Material" uid="uid://bi4efysy5hb71" path="res://Assets/kenney_prototype_textures/dark/GridDark.tres" id="1_p7mpy"]
 [ext_resource type="PackedScene" uid="uid://bdpf4ae5hcj0l" path="res://Scenes/prota.tscn" id="2_4bp3v"]
-[ext_resource type="PackedScene" uid="uid://bv3e88cb47i62" path="res://Scenes/pause_menu.tscn" id="3_g04qx"]
 [ext_resource type="PackedScene" uid="uid://coqni5dpfsr3y" path="res://Scenes/prototipo_sala.tscn" id="4_4nxni"]
-[ext_resource type="PackedScene" uid="uid://2hxtntv6ygua" path="res://Scenes/enemy.tscn" id="5_xg0fq"]
+[ext_resource type="PackedScene" uid="uid://2hxtntv6ygua" path="res://Scenes/Enemy.tscn" id="5_xg0fq"]
 [ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Assets/Scripts/hitbox.gd" id="6_g61rp"]
 
-[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_go701"]
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mhw20"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 
-[sub_resource type="Sky" id="Sky_5a7ea"]
-sky_material = SubResource("ProceduralSkyMaterial_go701")
+[sub_resource type="Sky" id="Sky_p7mpy"]
+sky_material = SubResource("ProceduralSkyMaterial_mhw20")
 
-[sub_resource type="Environment" id="Environment_8j60k"]
+[sub_resource type="Environment" id="Environment_4bp3v"]
 background_mode = 2
-sky = SubResource("Sky_5a7ea")
+sky = SubResource("Sky_p7mpy")
 tonemap_mode = 2
 glow_enabled = true
 
@@ -32,12 +31,12 @@ size = Vector3(250, 1, 250)
 
 [node name="mundo" type="Node3D" parent="." unique_id=753640623]
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="mundo" unique_id=1071589247]
-environment = SubResource("Environment_8j60k")
-
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="mundo" unique_id=239375994]
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 8.72652, 0)
 shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="mundo" unique_id=1643543641]
+environment = SubResource("Environment_4bp3v")
 
 [node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=971589864]
 material_override = ExtResource("1_p7mpy")
@@ -110,16 +109,15 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 4.6115284, 0, -83.624115)
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 24.87057, 0, -96.417206)
 
 [node name="prota" parent="." unique_id=570270767 instance=ExtResource("2_4bp3v")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
-pulo_parede = 10
-
-[node name="PauseMenu" parent="." unique_id=1912172386 instance=ExtResource("3_g04qx")]
+transform = Transform3D(-0.9519531, 0, -0.30624366, 0, 1, 0, 0.30624366, 0, -0.9519531, 22.433853, 1.4842267, -83.322174)
+pulo_parede = 20
 
 [node name="Prototipo_Sala" parent="." unique_id=1397097883 instance=ExtResource("4_4nxni")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.850346, 0.4667964, -82.49998)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.803555, 0.46679544, -82.46453)
 
 [node name="Enemy" parent="." unique_id=1258378918 instance=ExtResource("5_xg0fq")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.352528, 0.79000384, -51.146175)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.352528, -0.035369575, -51.146175)
+player_path = NodePath("../prota")
 
 [node name="KillBox" type="Area3D" parent="." unique_id=569575400]
 script = ExtResource("6_g61rp")

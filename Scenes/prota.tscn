@@ -1,11 +1,12 @@
 [gd_scene format=4 uid="uid://bdpf4ae5hcj0l"]
 
-[ext_resource type="Script" uid="uid://di18hwwb01cgy" path="res://Scripts/Player/Player.gd" id="1_r5tyx"]
-[ext_resource type="PackedScene" uid="uid://0s1ojat8m4cj" path="res://Assets/Braço/generic_hand.gltf" id="2_a6ytl"]
-[ext_resource type="Script" uid="uid://c8x8vtmv00gew" path="res://Scripts/health.gd" id="2_s5lh2"]
-[ext_resource type="Script" uid="uid://bpjbqtw5xhg2f" path="res://Scripts/hurtbox.gd" id="4_s5lh2"]
-[ext_resource type="Script" uid="uid://behx53tl0cqu3" path="res://Scripts/game_canva(hud).gd" id="5_6gp88"]
-[ext_resource type="Texture2D" uid="uid://drmmti4oueeqh" path="res://icon.svg" id="6_1hu3k"]
+[ext_resource type="Script" uid="uid://di18hwwb01cgy" path="res://Assets/Scripts/Player/Player.gd" id="1_r5tyx"]
+[ext_resource type="Script" uid="uid://c8x8vtmv00gew" path="res://Assets/Scripts/health.gd" id="2_s5lh2"]
+[ext_resource type="Texture2D" uid="uid://bx8i8wm7354ww" path="res://Assets/Modelos/arm_0.png" id="4_0p8cd"]
+[ext_resource type="Script" uid="uid://bpjbqtw5xhg2f" path="res://Assets/Scripts/hurtbox.gd" id="4_s5lh2"]
+[ext_resource type="Script" uid="uid://behx53tl0cqu3" path="res://Assets/Scripts/game_canva(hud).gd" id="5_6gp88"]
+[ext_resource type="Texture2D" uid="uid://bi7kbihwxoqdv" path="res://Assets/Icons/dash_icon.png" id="6_1hu3k"]
+[ext_resource type="Script" uid="uid://c3hlxngxdyh0c" path="res://Assets/Scripts/pause_menu.gd" id="7_1hu3k"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6gp88"]
 
@@ -333,6 +334,7 @@ process_mode = 3
 script = ExtResource("5_6gp88")
 
 [node name="velocidade" type="Label" parent="GameCanva(HUD)" unique_id=43973396]
+visible = false
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
@@ -350,6 +352,8 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="dashIcon" type="TextureRect" parent="GameCanva(HUD)" unique_id=1165015862]
+texture_filter = 1
+texture_repeat = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -394,6 +398,7 @@ process_mode = 3
 libraries/ = SubResource("AnimationLibrary_xqy31")
 
 [node name="EstadoAtual" type="Label" parent="GameCanva(HUD)" unique_id=340786468]
+visible = false
 offset_left = 20.0
 offset_top = 20.0
 offset_right = 81.0
@@ -406,6 +411,7 @@ vertical_alignment = 1
 [node name="EstadosPlayer" type="Node" parent="GameCanva(HUD)" unique_id=766067315]
 
 [node name="Parado" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=494411320]
+visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -417,6 +423,7 @@ grow_vertical = 2
 text = "asd"
 
 [node name="Andando" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=656446318]
+visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -428,6 +435,7 @@ grow_vertical = 2
 text = "asd"
 
 [node name="Correndo" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=1601830733]
+visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -439,6 +447,7 @@ grow_vertical = 2
 text = "asd"
 
 [node name="Agachado" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=532089506]
+visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -450,6 +459,7 @@ grow_vertical = 2
 text = "asdAS"
 
 [node name="Deslizando" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=1701507453]
+visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -461,6 +471,7 @@ grow_vertical = 2
 text = "asdAS"
 
 [node name="Pulando" type="Label" parent="GameCanva(HUD)/EstadosPlayer" unique_id=1340121673]
+visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -471,4 +482,33 @@ offset_bottom = 67.0
 grow_vertical = 2
 text = "asdAS"
 
+[node name="PauseMenu" type="CanvasLayer" parent="." unique_id=1912172386]
+process_mode = 3
+layer = 2
+script = ExtResource("7_1hu3k")
+
+[node name="ColorRect" type="ColorRect" parent="PauseMenu" unique_id=913591123]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.60784316)
+
+[node name="Button" type="Button" parent="PauseMenu" unique_id=1626190139]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -197.5
+offset_top = -72.5
+offset_right = 197.5
+offset_bottom = 72.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 100
+text = "Resume"
+
 [connection signal="dashing" from="." to="GameCanva(HUD)" method="_on_prota_dashing"]
+[connection signal="pressed" from="PauseMenu/Button" to="PauseMenu" method="_on_button_pressed"]
