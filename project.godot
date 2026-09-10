@@ -10,10 +10,10 @@ config_version=5
 
 [application]
 
-config/name="Rage Against Humanity"
+config/name="RAH: Rage Against Humanity"
 run/main_scene="uid://cqsxehdcbovh5"
 config/features=PackedStringArray("4.7", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="uid://ba6b8yr2f7ow5"
 
 [editor_plugins]
 
