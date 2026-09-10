@@ -4,7 +4,7 @@ extends CanvasLayer
 @onready var prota: CharacterBody3D = $".." as CharacterBody3D
 @onready var prota_health: Health = $"../Health"
 @onready var dash_icon: TextureRect = $dashIcon
-@onready var velocidade: Label = $velocidade
+@onready var speed: Label = $speed
 @onready var estado_atual: Label = $EstadoAtual
 @onready var estados_player: Node = $EstadosPlayer
 var estados: Array[bool]
@@ -14,13 +14,13 @@ func _ready() -> void:
 	Engine.time_scale = 1
 
 func _process(_delta: float) -> void:
-	velocidade.text = "Velocidade = %.1f" % prota.velocity.length()
+	speed.text = "speed = %.1f" % prota.velocity.length()
 	
 	if Input.is_action_just_pressed("restart") and prota_health.isDead == true:
 		get_tree().reload_current_scene()
 		
 	var numero : int = 0
-	estados = [prota.parado, prota.andando, prota.correndo, prota.agachado, prota.deslizando, prota.pulando]
+	estados = [prota.idle, prota.walking, prota.running, prota.crouching, prota.sliding, prota.jumping]
 	for textos in estados_player.get_children():
 		if estados[numero] == true:
 			textos.text = textos.name + "= true"

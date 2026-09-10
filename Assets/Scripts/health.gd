@@ -33,7 +33,7 @@ func set_invulnerability(_value: bool):
 func get_invulnerabilty() -> bool:
 	return invulnerability
 
-func set_temporary_invulnerability(time: float):
+func set_speedrary_invulnerability(time: float):
 	if invulnerabilty_timer == null:
 		invulnerabilty_timer = Timer.new()
 		invulnerabilty_timer.one_shot = true

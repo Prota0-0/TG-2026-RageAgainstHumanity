@@ -3,33 +3,33 @@ extends CanvasLayer
 	#Segue o mouse se apertar com o botao esquerdo na tela
 	#Nao segue se apertar esc
 @onready var prota: CharacterBody3D = $".."
-var pausado: bool
+var paused: bool
 
 func _ready() -> void:
-	despausar()
+	unpause()
 
 func _on_button_pressed() -> void:
-	despausar()
+	unpause()
 	
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
-		despausar()
+		unpause()
 	elif event.is_action_pressed("pause"):
 		if get_tree().paused:
-			despausar()
+			unpause()
 		else:
-			pausar()
-	if Input.is_action_just_pressed("restart") and pausado:
+			pause()
+	if Input.is_action_just_pressed("restart") and paused:
 		get_tree().reload_current_scene()
 	
-func pausar():
+func pause():
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	visible = true
 	get_tree().paused = true
-	pausado = true
+	paused = true
 	
-func despausar():
+func unpause():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	visible = false
 	get_tree().paused = false
-	pausado = false
+	paused = false

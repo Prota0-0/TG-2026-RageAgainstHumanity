@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bhnhdefvih1xs"]
 
-[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Scripts/hitbox.gd" id="1_kwgkr"]
-[ext_resource type="Script" uid="uid://njiu5rw65n1e" path="res://Scripts/Player/attackScript.gd" id="1_oe0od"]
+[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Assets/Scripts/hitbox.gd" id="1_kwgkr"]
+[ext_resource type="Script" uid="uid://njiu5rw65n1e" path="res://Assets/Scripts/Player/attackScript.gd" id="1_oe0od"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_oe0od"]
 size = Vector3(3.2502441, 1, 0.56152344)

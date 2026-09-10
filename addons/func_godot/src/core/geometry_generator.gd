@@ -273,7 +273,7 @@ func smooth_entity_vertices(entity_index: int) -> void:
 		if vertex_group.faces.size() <= 1:
 			continue
 		
-		# Collect final normals in a temporary arrays
+		# Collect final normals in a speedrary arrays
 		# These cannot be applied until all original normals have been checked.
 		smoothed_normals = []
 		
