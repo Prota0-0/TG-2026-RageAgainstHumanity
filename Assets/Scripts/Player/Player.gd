@@ -73,7 +73,7 @@ func _unhandled_input(event: InputEvent) -> void:
 #Physics_process para poder usar o delta e contar
 func _physics_process(delta: float) -> void:
 	# Recebe os botões de movimento
-	var input_dir = Input.get_vector("left", "right", "up", "down")
+	var input_dir = Input.get_vector("left", "right", "up", "down").normalized()
 	
 	#Define as speed de corrida e crouching
 	if Input.is_action_pressed("crouch") || sliding:
@@ -141,7 +141,7 @@ func _physics_process(delta: float) -> void:
 		velocity += normal_colision * jumpingOnWallSpeed
 		
 	# Troca o Get_Vector de Vector2 para Vector3 e faz seguir a depth da cabeca do jogador
-	var direction = (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
+	var direction = global_transform.basis * Vector3(input_dir.x, 0, input_dir.y)
 	if sliding:
 		direction = (transform.basis * Vector3(slideVector.x, 0, slideVector.y)).normalized()
 	if direction:
