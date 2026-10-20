@@ -13,6 +13,6 @@ meta_properties = Dictionary[String, Variant]({
 "color": Color(0.8, 0.8, 0.8, 1),
 "model": "{\"path\": \"trenchbroom/models/func_inimigo.glb\", \"scale\": 32.0 }",
 "size": AABB(0, 0, -1, 0, 0, 1),
-"studio": "\"trenchbroom/models/func_inimigo.glb\""
+"studio": "\"trenchbroom/models/func_.glb\""
 })
 metadata/_custom_type_script = "uid://ldfqjtq0br35"

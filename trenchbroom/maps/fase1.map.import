@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://j8r01etf01no"
+path="res://.godot/imported/fase1.map-84c91cd7f9c2284ed0c7d8d33c508168.tres"
+
+[deps]
+
+source_file="res://trenchbroom/maps/fase1.map"
+dest_files=["res://.godot/imported/fase1.map-84c91cd7f9c2284ed0c7d8d33c508168.tres"]
+
+[params]
+

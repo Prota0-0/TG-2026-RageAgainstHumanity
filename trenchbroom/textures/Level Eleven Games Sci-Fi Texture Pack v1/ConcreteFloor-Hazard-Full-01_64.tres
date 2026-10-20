@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bej4ef3l6e63p"]
+
+[ext_resource type="Texture2D" uid="uid://csswsudgi2qri" path="res://trenchbroom/textures/Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-Hazard-Full-01_64.png" id="1_junkh"]
+
+[resource]
+albedo_texture = ExtResource("1_junkh")
+metallic_specular = 0.0
+texture_filter = 2

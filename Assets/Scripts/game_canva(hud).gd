@@ -2,12 +2,12 @@ extends CanvasLayer
 
 @onready var anim: AnimationPlayer = $AnimationPlayer
 @onready var prota: CharacterBody3D = $".." as CharacterBody3D
-@onready var prota_health: Health = $"../Health"
+@onready var prota_health: Health = $"../health"
 @onready var dash_icon: TextureRect = $dashIcon
 @onready var speed: Label = $speed
-@onready var estado_atual: Label = $EstadoAtual
-@onready var estados_player: Node = $EstadosPlayer
-var estados: Array[bool]
+@onready var isOn: Label = $isOn
+@onready var playerStates: Node = $playerStates
+var states: Array[bool]
 
 func _ready() -> void:
 	prota_health.health_depleted.connect(gameOver)
@@ -15,26 +15,26 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	speed.text = "speed = %.1f" % prota.velocity.length()
-	
+
 	if Input.is_action_just_pressed("restart") and prota_health.isDead == true:
 		get_tree().reload_current_scene()
-		
+
 	var numero : int = 0
-	estados = [prota.idle, prota.walking, prota.running, prota.crouching, prota.sliding, prota.jumping]
-	for textos in estados_player.get_children():
-		if estados[numero] == true:
-			textos.text = textos.name + "= true"
+	states = [prota.idle, prota.walking, prota.sprinting, prota.crouching, prota.sliding, prota.jumping]
+	for statesId in playerStates.get_children():
+		if states[numero] == true:
+			statesId.text = statesId.name + "= true"
 		else:
-			textos.text = textos.name + "= false"
+			statesId.text = statesId.name + "= false"
 		numero += 1
-		
+
 func _physics_process(_delta: float) -> void:
 	if prota.is_on_floor():
-		estado_atual.text = "No Chao"
+		isOn.text = "No Chao"
 	elif prota.is_on_wall():
-		estado_atual.text = "Na Parede"
+		isOn.text = "Na Parede"
 	else:
-		estado_atual.text = "Em nada"
+		isOn.text = "Em nada"
 
 func _on_prota_dashing(dashing: bool, cooldown: float) -> void:
 	if dashing:
