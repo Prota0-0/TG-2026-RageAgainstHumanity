@@ -731,7 +731,7 @@
 {
 ( 672 2848 192 ) ( 672 2849 192 ) ( 672 2848 193 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 -32 ] [ 0 0 -1 -96 ] 270 1 1
 ( 848 2656 192 ) ( 848 2656 193 ) ( 849 2656 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 -80 ] [ 0 0 -1 -96 ] 270 1 1
-( 848 2848 192 ) ( 849 2848 192 ) ( 848 2849 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 80 ] [ 0 -1 0 -32 ] 90 1 1
+( 848 2848 -304 ) ( 849 2848 -304 ) ( 848 2849 -304 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 80 ] [ 0 -1 0 -32 ] 90 1 1
 ( 960 2960 240 ) ( 960 2961 240 ) ( 961 2960 240 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 -80 ] [ 0 -1 0 -32 ] 270 1 1
 ( 960 3600 208 ) ( 961 3600 208 ) ( 960 3600 209 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 80 ] [ 0 0 -1 -96 ] 90 1 1
 ( 1136 2960 208 ) ( 1136 2960 209 ) ( 1136 2961 208 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 32 ] [ 0 0 -1 -96 ] 0 1 1
@@ -1487,7 +1487,7 @@
 {
 ( 1122.9930348413309 3594.138159294764 192 ) ( 1123.2518538864333 3595.1040851210532 192 ) ( 1122.9930348413309 3594.138159294764 193 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( 1122.9930348413309 3594.138159294764 192 ) ( 1122.9930348413309 3594.138159294764 193 ) ( 1123.95896066762 3593.8793402496617 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 1122.9930348413309 3594.138159294764 192 ) ( 1123.95896066762 3593.8793402496617 192 ) ( 1123.2518538864333 3595.1040851210532 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1122.9930348413309 3594.138159294764 -288 ) ( 1123.95896066762 3593.8793402496617 -288 ) ( 1123.2518538864333 3595.1040851210532 -288 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
 ( 1225.4110472164034 3914.5481322062506 448 ) ( 1225.6698662615058 3915.5140580325397 448 ) ( 1226.3769730426925 3914.289313161148 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
 ( 1225.4110472164034 3914.5481322062506 448 ) ( 1226.3769730426925 3914.289313161148 448 ) ( 1225.4110472164034 3914.5481322062506 449 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( 1225.4110472164034 3914.5481322062506 448 ) ( 1225.4110472164034 3914.5481322062506 449 ) ( 1225.6698662615058 3915.5140580325397 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
@@ -1496,7 +1496,7 @@
 {
 ( 1216 3904 192 ) ( 1216 3905 192 ) ( 1216 3904 193 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( 1216 3904 192 ) ( 1216 3904 193 ) ( 1217 3904 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 1216 3904 192 ) ( 1217 3904 192 ) ( 1216 3905 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1216 3904 -304 ) ( 1217 3904 -304 ) ( 1216 3905 -304 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
 ( 1232 4288 448 ) ( 1232 4289 448 ) ( 1233 4288 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
 ( 1232 4384 416 ) ( 1233 4384 416 ) ( 1232 4384 417 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( 1232 4288 416 ) ( 1232 4288 417 ) ( 1232 4289 416 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
@@ -1505,7 +1505,7 @@
 {
 ( 824 4595.470053837752 192 ) ( 824.4999999998762 4596.336079241537 192 ) ( 824 4595.470053837752 193 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( 881.7231224733887 4562.143593539449 192 ) ( 881.7231224733887 4562.143593539449 193 ) ( 882.5891478771728 4561.643593539449 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
-( 881.7231224733887 4562.143593539449 192 ) ( 882.5891478771728 4561.643593539449 192 ) ( 882.2231224733887 4563.009618943234 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 881.7231224733887 4562.143593539449 -288 ) ( 882.5891478771728 4561.643593539449 -288 ) ( 882.2231224733887 4563.009618943234 -288 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
 ( 1222.2768775266113 4384 448 ) ( 1222.7768775266113 4384.866025403783 448 ) ( 1223.1429029303963 4383.499999999998 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
 ( 1222.2768775266113 4384 448 ) ( 1223.1429029303963 4383.499999999998 448 ) ( 1222.2768775266113 4384 449 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( 1222.2768775266113 4384 448 ) ( 1222.2768775266113 4384 449 ) ( 1222.7768775266113 4384.866025403783 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
@@ -1609,6 +1609,24 @@
 ( -32 6288 448 ) ( -31 6288 448 ) ( -32 6288 449 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( -32 6288 448 ) ( -32 6288 449 ) ( -32 6289 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
+// brush 178
+{
+( -912 -480 448 ) ( -912 -479 448 ) ( -912 -480 449 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -96 -656 448 ) ( -96 -656 449 ) ( -95 -656 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -96 -480 448 ) ( -95 -480 448 ) ( -96 -479 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 16 -368 464 ) ( 16 -367 464 ) ( 17 -368 464 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 16 6288 464 ) ( 17 6288 464 ) ( 16 6288 465 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 1232 -368 464 ) ( 1232 -368 465 ) ( 1232 -367 464 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 179
+{
+( 816 3600 -272 ) ( 816 3601 -272 ) ( 816 3600 -271 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 816 3600 -272 ) ( 816 3600 -271 ) ( 817 3600 -272 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 816 3600 -272 ) ( 817 3600 -272 ) ( 816 3601 -272 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 832 3840 240 ) ( 832 3841 240 ) ( 833 3840 240 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 832 3840 272 ) ( 833 3840 272 ) ( 832 3840 273 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 832 3840 272 ) ( 832 3840 273 ) ( 832 3841 272 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
 }
 // entity 1
 {
@@ -1618,7 +1636,7 @@
 // entity 2
 {
 "classname" "func_"
-"origin" "64 432 1"
+"origin" "16 432 1"
 }
 // entity 3
 {
@@ -1836,4 +1854,175 @@
 "classname" "func_"
 "origin" "-752 4768 289"
 "angle" "270"
+}
+// entity 44
+{
+"classname" "func_light"
+"origin" "-200 1144 376"
+}
+// entity 45
+{
+"classname" "func_light"
+"origin" "328 1144 360"
+}
+// entity 46
+{
+"classname" "func_light"
+"origin" "648 1288 376"
+}
+// entity 47
+{
+"classname" "func_light"
+"origin" "648 1608 376"
+}
+// entity 48
+{
+"classname" "func_light"
+"origin" "648 2056 376"
+}
+// entity 49
+{
+"classname" "func_light"
+"origin" "296 2088 200"
+}
+// entity 50
+{
+"classname" "func_light"
+"origin" "-232 2088 216"
+}
+// entity 51
+{
+"classname" "func_light"
+"origin" "-632 3032 328"
+}
+// entity 52
+{
+"classname" "func_light"
+"origin" "-632 2584 328"
+}
+// entity 53
+{
+"classname" "func_light"
+"origin" "-632 2264 328"
+}
+// entity 54
+{
+"classname" "func_light"
+"origin" "632 2840 360"
+"angle" "270"
+}
+// entity 55
+{
+"classname" "func_light"
+"origin" "296 2936 360"
+"angle" "270"
+}
+// entity 56
+{
+"classname" "func_light"
+"origin" "-136 3032 360"
+"angle" "270"
+}
+// entity 57
+{
+"classname" "func_light"
+"origin" "888 3496 296"
+}
+// entity 58
+{
+"classname" "func_light"
+"origin" "888 3048 296"
+}
+// entity 59
+{
+"classname" "func_light"
+"origin" "888 2728 296"
+}
+// entity 60
+{
+"classname" "func_light"
+"origin" "904 3896 408"
+}
+// entity 61
+{
+"classname" "func_light"
+"origin" "-152 3976 376"
+"angle" "90"
+}
+// entity 62
+{
+"classname" "func_light"
+"origin" "616 3976 376"
+"angle" "90"
+}
+// entity 63
+{
+"classname" "func_light"
+"origin" "296 3976 376"
+"angle" "90"
+}
+// entity 64
+{
+"classname" "func_light"
+"origin" "-168 5256 408"
+}
+// entity 65
+{
+"classname" "func_light"
+"origin" "-216 4280 408"
+}
+// entity 66
+{
+"classname" "func_light"
+"origin" "8 4952 408"
+}
+// entity 67
+{
+"classname" "func_light"
+"origin" "-296 5544 408"
+}
+// entity 68
+{
+"classname" "func_light"
+"origin" "-264 6024 408"
+}
+// entity 69
+{
+"classname" "func_light"
+"origin" "-744 5336 408"
+}
+// entity 70
+{
+"classname" "func_light"
+"origin" "-744 5064 408"
+}
+// entity 71
+{
+"classname" "func_light"
+"origin" "-744 4728 408"
+}
+// entity 72
+{
+"classname" "func_light"
+"origin" "-760 4424 392"
+}
+// entity 73
+{
+"classname" "func_light"
+"origin" "488 4344 376"
+}
+// entity 74
+{
+"classname" "func_light"
+"origin" "504 4648 392"
+}
+// entity 75
+{
+"classname" "func_light"
+"origin" "504 4984 392"
+}
+// entity 76
+{
+"classname" "func_light"
+"origin" "504 5256 392"
 }
