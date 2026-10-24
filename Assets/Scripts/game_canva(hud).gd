@@ -2,11 +2,11 @@ extends CanvasLayer
 
 @onready var anim: AnimationPlayer = $AnimationPlayer
 @onready var prota: CharacterBody3D = $".." as CharacterBody3D
-@onready var prota_health: Health = $"../Health"
+@onready var prota_health: Health = $"../health"
 @onready var dash_icon: TextureRect = $dashIcon
 @onready var speed: Label = $speed
-@onready var estado_atual: Label = $EstadoAtual
-@onready var estados_player: Node = $EstadosPlayer
+@onready var estado_atual: Label = $isOn
+@onready var estados_player: Node = $playerStates
 var estados: Array[bool]
 
 func _ready() -> void:
@@ -20,7 +20,7 @@ func _process(_delta: float) -> void:
 		get_tree().reload_current_scene()
 		
 	var numero : int = 0
-	estados = [prota.idle, prota.walking, prota.running, prota.crouching, prota.sliding, prota.jumping]
+	estados = [prota.idle, prota.walking, prota.sprinting, prota.crouching, prota.sliding, prota.jumping]
 	for textos in estados_player.get_children():
 		if estados[numero] == true:
 			textos.text = textos.name + "= true"
