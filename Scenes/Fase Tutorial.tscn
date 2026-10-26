@@ -36,6 +36,9 @@ size = Vector3(250, 1, 250)
 
 [node name="World" type="Node3D" unique_id=317098201]
 
+[node name="prota" parent="." unique_id=570270767 instance=ExtResource("2_4bp3v")]
+transform = Transform3D(-0.9519531, 0, -0.30624366, 0, 1, 0, 0.30624366, 0, -0.9519531, 22.433853, 1.4842267, -83.322174)
+
 [node name="mundo" type="Node3D" parent="." unique_id=753640623]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="mundo" unique_id=239375994]
@@ -117,9 +120,6 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 4.6115284, 0, -83.624115)
 
 [node name="CSGBox3D3" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1846777092]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 24.87057, 0, -96.417206)
-
-[node name="prota" parent="." unique_id=570270767 instance=ExtResource("2_4bp3v")]
-transform = Transform3D(-0.9519531, 0, -0.30624366, 0, 1, 0, 0.30624366, 0, -0.9519531, 22.433853, 1.4842267, -83.322174)
 
 [node name="Prototipo_Sala" parent="." unique_id=1397097883 instance=ExtResource("4_4nxni")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.803555, 0.46679544, -82.46453)

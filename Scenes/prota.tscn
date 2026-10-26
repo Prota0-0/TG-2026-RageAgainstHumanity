@@ -245,7 +245,7 @@ _data = {
 [sub_resource type="LabelSettings" id="LabelSettings_6gp88"]
 font_size = 48
 
-[node name="prota" type="CharacterBody3D" unique_id=570270767]
+[node name="prota" type="CharacterBody3D" unique_id=570270767 groups=["player"]]
 script = ExtResource("1_r5tyx")
 
 [node name="health" type="Node" parent="." unique_id=289670452]
