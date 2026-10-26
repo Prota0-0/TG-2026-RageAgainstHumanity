@@ -12,12 +12,6 @@ func _ready():
 	tutorial_label = $CanvasLayer/Label
 	pass # Replace with function body.
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-
-
 func _on_tutorial_area_body_entered(body: Node3D) -> void:
 	if body == player:
 		tutorial_label.visible = true

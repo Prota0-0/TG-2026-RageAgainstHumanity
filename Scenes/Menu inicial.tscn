@@ -72,7 +72,7 @@ text = "OPCOES"
 [node name="Modelo jogo" parent="." unique_id=143425218 instance=ExtResource("2_gyya4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7489903, 0, -1.5079374)
 
-[node name="Skeleton3D" parent="Modelo jogo/rig" parent_id_path=PackedInt32Array(143425218, 1537706676) index="0" unique_id=1642786]
+[node name="Skeleton3D" parent="Modelo jogo/rig" parent_id_path=PackedInt32Array(143425218, 1374846398) index="0" unique_id=1973879524]
 bones/1/position = Vector3(3.5527137e-15, 0.34082732, 0.5097765)
 bones/2/rotation = Quaternion(-0.07667407, -1.18858374e-07, -9.14027e-09, 0.9970563)
 bones/2/scale = Vector3(1.0405185, 0.9236352, 1.0405185)
@@ -261,7 +261,7 @@ bones/210/rotation = Quaternion(0, -0.7244363, 0, 0.6893418)
 bones/216/rotation = Quaternion(0.96772015, -5.325667e-05, 0.00020449214, -0.25202703)
 bones/220/position = Vector3(-0.08534019, 0.15068749, 0.5037255)
 
-[node name="AnimationPlayer" parent="Modelo jogo" index="84" unique_id=2102029922]
+[node name="AnimationPlayer" parent="Modelo jogo" index="84" unique_id=1431879269]
 autoplay = &"Parado"
 speed_scale = -0.564
 

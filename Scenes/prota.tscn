@@ -4,7 +4,7 @@
 [ext_resource type="Script" uid="uid://c8x8vtmv00gew" path="res://Assets/Scripts/health.gd" id="2_s5lh2"]
 [ext_resource type="Texture2D" uid="uid://bx8i8wm7354ww" path="res://Assets/Modelos/arm_0.png" id="4_0p8cd"]
 [ext_resource type="Script" uid="uid://bpjbqtw5xhg2f" path="res://Assets/Scripts/hurtbox.gd" id="4_s5lh2"]
-[ext_resource type="Script" uid="uid://behx53tl0cqu3" path="res://Assets/Scripts/game_canva(hud).gd" id="5_6gp88"]
+[ext_resource type="Script" uid="uid://behx53tl0cqu3" path="res://Assets/Scripts/Player/game_canva(hud).gd" id="5_6gp88"]
 [ext_resource type="Texture2D" uid="uid://bi7kbihwxoqdv" path="res://Assets/Icons/dash_icon.png" id="6_1hu3k"]
 [ext_resource type="Script" uid="uid://c3hlxngxdyh0c" path="res://Assets/Scripts/pause_menu.gd" id="7_1hu3k"]
 
@@ -408,7 +408,7 @@ vertical_alignment = 1
 
 [node name="playerStates" type="Node" parent="GameCanva(HUD)" unique_id=766067315]
 
-[node name="Parado" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=494411320]
+[node name="idle" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=494411320]
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -419,7 +419,7 @@ offset_bottom = -45.0
 grow_vertical = 2
 text = "asd"
 
-[node name="Andando" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=656446318]
+[node name="walking" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=656446318]
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -430,7 +430,7 @@ offset_bottom = -25.0
 grow_vertical = 2
 text = "asd"
 
-[node name="Correndo" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=1601830733]
+[node name="sprinting" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=1601830733]
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -441,7 +441,7 @@ offset_bottom = -2.0
 grow_vertical = 2
 text = "asd"
 
-[node name="Agachado" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=532089506]
+[node name="crouching" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=532089506]
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -452,7 +452,7 @@ offset_bottom = 21.0
 grow_vertical = 2
 text = "asdAS"
 
-[node name="Deslizando" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=1701507453]
+[node name="sliding" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=1701507453]
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -463,7 +463,7 @@ offset_bottom = 44.0
 grow_vertical = 2
 text = "asdAS"
 
-[node name="Pulando" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=1340121673]
+[node name="jumping" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=1340121673]
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
