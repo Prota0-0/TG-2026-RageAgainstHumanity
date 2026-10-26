@@ -9,7 +9,7 @@ signal received_damage(damage: int)
 func _ready():
 	connect("area_entered", _on_area_entered)
 
-func _on_area_entered(hitbox: HitBox) -> void:
-	if hitbox != null:
-		health.health -= hitbox.damage
-		received_damage.emit(hitbox.damage)
+func _on_area_entered(area: Area3D) -> void:
+	if area is HitBox:
+		health.health -= area.damage
+		received_damage.emit(area.damage)

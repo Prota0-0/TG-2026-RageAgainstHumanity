@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c2n46glvpvvxp"]
 
-[ext_resource type="Script" uid="uid://clkxpb7o4qas" path="res://Scripts/bullet.gd" id="1_aolh2"]
-[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Scripts/hitbox.gd" id="2_i5veg"]
+[ext_resource type="Script" uid="uid://clkxpb7o4qas" path="res://Assets/Scripts/bullet.gd" id="1_aolh2"]
+[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Assets/Scripts/hitbox.gd" id="2_i5veg"]
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_aolh2"]
 
@@ -10,6 +10,21 @@ albedo_color = Color(0.93333334, 0, 0.101960786, 1)
 emission_enabled = true
 emission = Color(0.9647059, 0.105882354, 0.16078432, 1)
 emission_energy_multiplier = 1.6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i5veg"]
+albedo_color = Color(0.14509805, 0.73333335, 1, 1)
+emission_enabled = true
+emission = Color(0.065440506, 0.3032629, 1, 1)
+emission_energy_multiplier = 8.0
+
+[sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_701ao"]
+angle_min = -74.19999
+angle_max = 148.30002
+initial_velocity_min = 3.0
+initial_velocity_max = 5.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_xv6bn"]
+size = Vector3(0.04, 0.04, 0.04)
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_701ao"]
 height = 0.95410156
@@ -29,6 +44,15 @@ target_position = Vector3(0, 0, -1)
 collision_mask = 15
 collide_with_areas = true
 debug_shape_thickness = 5
+
+[node name="GPUParticles3D" type="GPUParticles3D" parent="." unique_id=1233223254]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 0, -0.73280287)
+material_override = SubResource("StandardMaterial3D_i5veg")
+emitting = false
+lifetime = 0.5
+explosiveness = 1.0
+process_material = SubResource("ParticleProcessMaterial_701ao")
+draw_pass_1 = SubResource("BoxMesh_xv6bn")
 
 [node name="Timer" type="Timer" parent="." unique_id=1784020134]
 wait_time = 10.0
