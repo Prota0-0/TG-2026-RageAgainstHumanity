@@ -23,6 +23,10 @@ enabled=PackedStringArray("res://addons/func_godot/plugin.cfg")
 
 model_point_class_save_path="trenchbroom/models"
 
+[global_group]
+
+player=""
+
 [input]
 
 sprint={

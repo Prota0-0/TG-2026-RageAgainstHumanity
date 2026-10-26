@@ -10,7 +10,6 @@ const SPEED = 4.0
 const ATTACK_RANGE = 15
 
 #Navegação
-@export var player_path : NodePath
 @onready var chaseTimer = $Timer
 @onready var nav_agent = $NavigationAgent3D
 var isOnLOS: bool
@@ -30,7 +29,7 @@ var instance
 var canShoot: bool = true
 
 func _ready():
-	player = get_node(player_path)
+	player = get_tree().get_first_node_in_group("player")
 	state_machine = anim_tree.get("parameters/playback")
 
 func _process(_delta: float) -> void:

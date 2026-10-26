@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://coqni5dpfsr3y" path="res://Scenes/prototipo_sala.tscn" id="4_4nxni"]
 [ext_resource type="PackedScene" uid="uid://2hxtntv6ygua" path="res://Scenes/Enemy.tscn" id="5_xg0fq"]
 [ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Assets/Scripts/hitbox.gd" id="6_g61rp"]
+[ext_resource type="PackedScene" uid="uid://ba5yvigt1c4rc" path="res://Scenes/tutorial_base.tscn" id="6_p7mpy"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mhw20"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -19,6 +20,12 @@ sky = SubResource("Sky_p7mpy")
 tonemap_mode = 2
 glow_enabled = true
 
+[sub_resource type="NavigationMesh" id="NavigationMesh_sn0t7"]
+resource_local_to_scene = true
+vertices = PackedVector3Array(-24.999992, 0.5, -89.5, -24.749992, 0.5, -87.75, -18.499992, 0.5, -88, -18.499992, 0.5, -96.25, -16.249992, 0.5, -96.5, -16.249992, 0.5, -143, -49.499992, 0.5, -89, -34.749992, 0.75, -89, -34.749992, 0.5, -89.5, -49.499992, 0.5, -143, -9.499992, 0.5, -96.5, -9.499992, 0.5, -143, -7.2499924, 0.5, -87.5, -0.9999924, 0.5, -87.25, -0.7499924, 0.5, -89.25, -7.2499924, 0.5, -96.25, 10.250008, 0.5, -88.75, 19.750008, 0.5, -90.75, 19.250008, 0.5, -91, 10.000008, 0.5, -89.25, 19.250008, 0.5, -101.75, 21.500008, 0.5, -102, 21.500008, 0.5, -143, 30.250008, 0.5, -102, 30.500008, 0.5, -99.75, 49.500008, 0.5, -99.75, 49.500008, 0.5, -143, 20.250008, 5.5, -101, 20.250008, 5.5, -91.75, 29.500008, 5.5, -91.75, 29.500008, 5.5, -101, 30.500008, 0.5, -93, 49.500008, 0.5, -93, -17.499992, 5.5, -95.5, -17.499992, 5.5, -86.25, -8.249992, 5.5, -86.25, -8.249992, 5.5, -95.5, 10.250008, 0.5, -78.25, 30.250008, 0.5, -90.75, 8.000008, 0.5, -44, 49.500008, 0.5, -44, 8.000008, 0.5, -78, -34.749992, 0.75, -79.25, -32.999992, 1.75, -79.25, -32.999992, 1.75, -88.5, -34.749992, 0.75, -88.5, -49.499992, 0.5, -78.75, -34.749992, 0.75, -78.75, -25.749992, 5.25, -79.25, -25.749992, 5.25, -88.5, 7.6293945e-06, 5.5, -88.25, 7.6293945e-06, 5.5, -79, 9.250008, 5.5, -79, 9.250008, 5.5, -88.25, -7.4999924, 0.5, -85.25, -0.9999924, 0.5, -78.25, -18.249992, 0.5, -85.25, -24.749992, 0.5, -78.5, -26.499992, 0.5, -78.25, -26.249992, 0.5, -44, 1.2500076, 0.5, -44, 1.2500076, 0.5, -78, -34.749992, 0.5, -78.25, -49.499992, 0.5, -44, -8.499992, 0.5, -14.25, -8.499992, 0.5, 14.5, 14.250008, 0.5, 14.5, 14.250008, 0.5, -14.25, -14.499992, 3, -14.25, -14.499992, 3, 14.5, -9.499992, 3, 14.5, -9.499992, 3, -14.25)
+polygons = [PackedInt32Array(1, 0, 2), PackedInt32Array(2, 0, 3), PackedInt32Array(5, 4, 3), PackedInt32Array(8, 7, 6), PackedInt32Array(3, 0, 8), PackedInt32Array(8, 6, 3), PackedInt32Array(3, 6, 9), PackedInt32Array(3, 9, 5), PackedInt32Array(5, 11, 4), PackedInt32Array(4, 11, 10), PackedInt32Array(13, 12, 14), PackedInt32Array(14, 12, 15), PackedInt32Array(19, 18, 16), PackedInt32Array(16, 18, 17), PackedInt32Array(22, 21, 20), PackedInt32Array(15, 10, 20), PackedInt32Array(20, 10, 11), PackedInt32Array(20, 11, 22), PackedInt32Array(18, 19, 20), PackedInt32Array(20, 19, 14), PackedInt32Array(20, 14, 15), PackedInt32Array(23, 25, 24), PackedInt32Array(23, 21, 22), PackedInt32Array(25, 23, 26), PackedInt32Array(26, 23, 22), PackedInt32Array(30, 29, 27), PackedInt32Array(27, 29, 28), PackedInt32Array(24, 25, 31), PackedInt32Array(31, 25, 32), PackedInt32Array(36, 35, 33), PackedInt32Array(33, 35, 34), PackedInt32Array(16, 17, 37), PackedInt32Array(37, 17, 38), PackedInt32Array(38, 31, 32), PackedInt32Array(38, 32, 37), PackedInt32Array(37, 32, 39), PackedInt32Array(39, 32, 40), PackedInt32Array(39, 41, 37), PackedInt32Array(45, 44, 42), PackedInt32Array(42, 44, 43), PackedInt32Array(42, 46, 45), PackedInt32Array(45, 46, 6), PackedInt32Array(42, 47, 46), PackedInt32Array(6, 7, 45), PackedInt32Array(44, 49, 43), PackedInt32Array(43, 49, 48), PackedInt32Array(53, 52, 50), PackedInt32Array(50, 52, 51), PackedInt32Array(12, 13, 54), PackedInt32Array(54, 13, 55), PackedInt32Array(2, 56, 1), PackedInt32Array(1, 56, 57), PackedInt32Array(57, 55, 58), PackedInt32Array(58, 55, 61), PackedInt32Array(58, 61, 59), PackedInt32Array(59, 61, 60), PackedInt32Array(56, 54, 57), PackedInt32Array(57, 54, 55), PackedInt32Array(46, 47, 62), PackedInt32Array(62, 58, 59), PackedInt32Array(46, 62, 63), PackedInt32Array(63, 62, 59), PackedInt32Array(61, 41, 60), PackedInt32Array(60, 41, 39), PackedInt32Array(67, 66, 64), PackedInt32Array(64, 66, 65), PackedInt32Array(71, 70, 68), PackedInt32Array(68, 70, 69)]
+geometry_parsed_geometry_type = 0
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a02cp"]
 albedo_color = Color(0, 0.4509804, 0, 1)
 
@@ -29,6 +36,9 @@ size = Vector3(250, 1, 250)
 
 [node name="World" type="Node3D" unique_id=317098201]
 
+[node name="prota" parent="." unique_id=570270767 instance=ExtResource("2_4bp3v")]
+transform = Transform3D(-0.9519531, 0, -0.30624366, 0, 1, 0, 0.30624366, 0, -0.9519531, 22.433853, 1.4842267, -83.322174)
+
 [node name="mundo" type="Node3D" parent="." unique_id=753640623]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="mundo" unique_id=239375994]
@@ -38,78 +48,78 @@ shadow_enabled = true
 [node name="WorldEnvironment" type="WorldEnvironment" parent="mundo" unique_id=1643543641]
 environment = SubResource("Environment_4bp3v")
 
-[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=971589864]
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=390329028]
+navigation_mesh = SubResource("NavigationMesh_sn0t7")
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="NavigationRegion3D" unique_id=971589864]
 material_override = ExtResource("1_p7mpy")
 use_collision = true
 
-[node name="Parede" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1404460761]
+[node name="Parede" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1404460761]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 15.250001)
 use_collision = true
 size = Vector3(30, 5, 0.5)
 
-[node name="Parede2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=141229610]
+[node name="Parede2" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=141229610]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.75, 2.5, -15.25)
 use_collision = true
 size = Vector3(12.5, 5, 0.5)
 
-[node name="Parede5" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1772409355]
+[node name="Parede5" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1772409355]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.75, 2.5, -15.25)
 use_collision = true
 size = Vector3(12.5, 5, 0.5)
 
-[node name="Parede3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1589750249]
+[node name="Parede3" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1589750249]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.25, 2.5, 0)
 use_collision = true
 size = Vector3(0.5, 5, 30)
 
-[node name="Parede4" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1820380308]
+[node name="Parede4" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1820380308]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.25, 2.5, 0)
 use_collision = true
 size = Vector3(0.5, 5, 30)
 
-[node name="Parede6" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1457048877]
+[node name="Parede6" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1457048877]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.75, 2.5, -29.5)
 use_collision = true
 size = Vector3(0.5, 5, 28)
 
-[node name="Parede7" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1301708049]
+[node name="Parede7" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1301708049]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.75, 2.5, -29.5)
 use_collision = true
 size = Vector3(0.5, 5, 28)
 
-[node name="Chao" type="CSGBox3D" parent="CSGCombiner3D" unique_id=405088530]
+[node name="Chao" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=405088530]
 transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 0, -0.5, 0)
 material_override = SubResource("StandardMaterial3D_a02cp")
 use_collision = true
 size = Vector3(30, 1, 30)
 
-[node name="Chao3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1038584135]
+[node name="Chao3" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1038584135]
 transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, -12, 2, 0)
 material_override = SubResource("StandardMaterial3D_a02cp")
 use_collision = true
 size = Vector3(6, 1, 30)
 
-[node name="Chao2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=278958266]
+[node name="Chao2" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=278958266]
 transform = Transform3D(0.9999999, 0, 0, 0, 0.9999999, 0, 0, 0, 1, 0, -0.5, -93.5)
 material_override = SubResource("StandardMaterial3D_a02cp")
 use_collision = true
 size = Vector3(100, 1, 100)
 
-[node name="CSGMesh3D" type="CSGMesh3D" parent="CSGCombiner3D" unique_id=1791207441]
+[node name="CSGMesh3D" type="CSGMesh3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1791207441]
 transform = Transform3D(-4.371139e-07, -10, 0, 10, -4.371139e-07, 0, 0, 0, 10, -30.277365, 0, -83.96356)
 mesh = SubResource("PrismMesh_5ukr8")
 
-[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=2048430239]
+[node name="CSGBox3D" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=2048430239]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -12.961735, 0, -90.75576)
 
-[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=517617625]
+[node name="CSGBox3D2" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=517617625]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 4.6115284, 0, -83.624115)
 
-[node name="CSGBox3D3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1846777092]
+[node name="CSGBox3D3" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1846777092]
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 24.87057, 0, -96.417206)
-
-[node name="prota" parent="." unique_id=570270767 instance=ExtResource("2_4bp3v")]
-transform = Transform3D(-0.9519531, 0, -0.30624366, 0, 1, 0, 0.30624366, 0, -0.9519531, 22.433853, 1.4842267, -83.322174)
 
 [node name="Prototipo_Sala" parent="." unique_id=1397097883 instance=ExtResource("4_4nxni")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.803555, 0.46679544, -82.46453)
@@ -125,3 +135,8 @@ script = ExtResource("6_g61rp")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -20.825, -80)
 shape = SubResource("BoxShape3D_k7acu")
 debug_color = Color(0.99607843, 0, 0, 0.41960785)
+
+[node name="Tutorial_Base" parent="." unique_id=1571511258 instance=ExtResource("6_p7mpy")]
+transform = Transform3D(2.3973079, 0, 0, 0, 0.1438132, 0, 0, 0, 2.3973079, 0.32318306, 0.48547792, -95.62964)
+player_path = NodePath("../prota")
+tempo_palavras = 0.5
