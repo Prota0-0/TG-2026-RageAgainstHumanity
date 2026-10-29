@@ -49,6 +49,7 @@ shadow_enabled = true
 environment = SubResource("Environment_4bp3v")
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=390329028]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5424347, 7.6293945e-06, 0.03219986)
 navigation_mesh = SubResource("NavigationMesh_sn0t7")
 
 [node name="CSGCombiner3D" type="CSGCombiner3D" parent="NavigationRegion3D" unique_id=971589864]
@@ -119,14 +120,18 @@ transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, -12.961735, 0, -90.75576)
 transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 4.6115284, 0, -83.624115)
 
 [node name="CSGBox3D3" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1846777092]
-transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 24.87057, 0, -96.417206)
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 24.87057, 17.82013, -96.417206)
+size = Vector3(1, 4.564026, 1)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="NavigationRegion3D/CSGCombiner3D" unique_id=1937032456]
+transform = Transform3D(10, 0, 0, 0, 10, 0, 0, 0, 10, 24.87057, 23.031769, -104.07022)
+size = Vector3(1, 5.6063538, 0.14111328)
 
 [node name="Prototipo_Sala" parent="." unique_id=1397097883 instance=ExtResource("4_4nxni")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.803555, 0.46679544, -82.46453)
 
 [node name="Enemy" parent="." unique_id=1258378918 instance=ExtResource("5_xg0fq")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.352528, -0.035369575, -51.146175)
-player_path = NodePath("../prota")
 
 [node name="KillBox" type="Area3D" parent="." unique_id=569575400]
 script = ExtResource("6_g61rp")

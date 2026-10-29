@@ -14,6 +14,16 @@ var crouching : bool
 var sliding : bool
 var jumping : bool
 
+@export_category("Jump")
+@export var jumpingOnWallSpeed : float = 9.0 # Increased from 3 for a noticeable push
+@export var wallJumpUpSpeed : float = 5.5
+@export var wallSlideGravity : float = 2.0
+@export var maxSameWallJumps : int = 3
+var lastWallNormal : Vector3 = Vector3.ZERO
+var sameWallJumpCount : int = 0
+var wallSliding : bool = false
+var currentWallNormal : Vector3 = Vector3.ZERO
+
 @export_category("speeds")
 var speed : float = 0
 @export var walkingSpeed : float = 5.0
@@ -22,7 +32,6 @@ var speed : float = 0
 @export var slideSpeed : float = 13.0
 @export var jumpingSpeed : float = 4.5
 @export var lerpSpeed : float = 7.0
-@export var jumpingOnWallSpeed : int = 3
 
 @export_category("Dashes")
 var slideTimerMax : float = 1
@@ -123,27 +132,55 @@ func _physics_process(delta: float) -> void:
 	else:
 		camera.rotation.z = lerp(camera.rotation.z, 0.0, delta * lerpSpeed)
 	
-	# Se não estiver no chão adiciona speed para baixo relativo a gravidade
-	if not is_on_floor():
-		velocity += get_gravity() * delta
-	else:
-		jumping = false
-
-	# Cuida do jumping
-	if Input.is_action_just_pressed("jump") && is_on_floor():
-		velocity.y = jumpingSpeed
-		sliding = false
-		jumping = true
-	# Cuida do jumping na wall
-	if Input.is_action_just_pressed("jump") && is_on_wall_only():
-		var normal_colision : Vector3 = get_last_slide_collision().get_normal()
-		velocity.y = jumpingSpeed
-		velocity += normal_colision * jumpingOnWallSpeed
-		
 	# Troca o Get_Vector de Vector2 para Vector3 e faz seguir a depth da cabeca do jogador
 	var direction = global_transform.basis * Vector3(input_dir.x, 0, input_dir.y)
 	if sliding:
 		direction = (transform.basis * Vector3(slideVector.x, 0, slideVector.y)).normalized()
+		
+	# Se não estiver no chão adiciona speed para baixo relativo a gravidade
+	if not is_on_floor():
+		if is_on_wall_only():
+			wallSliding = true
+			sliding = false
+			currentWallNormal = get_wall_normal()
+			# Desliza suavemente na parede mesmo sem apertar teclas
+			velocity.y = lerp(velocity.y, -wallSlideGravity, delta * lerpSpeed)
+		else:
+			wallSliding = false
+			velocity += get_gravity() * delta
+	else:
+		wallSliding = false
+		jumping = false
+		sameWallJumpCount = 0
+		lastWallNormal = Vector3.ZERO
+
+	# Jump normal e Wall Jump
+	if Input.is_action_just_pressed("jump"):
+		# Cuida do jumping
+		if is_on_floor():
+			velocity.y = jumpingSpeed
+			sliding = false
+			jumping = true
+		# Cuida do jumping na wall
+		elif wallSliding:
+			if lastWallNormal == Vector3.ZERO or currentWallNormal.dot(lastWallNormal) < 0.8:
+				sameWallJumpCount = 0
+				lastWallNormal = currentWallNormal
+			
+			if sameWallJumpCount < maxSameWallJumps:
+				sameWallJumpCount += 1
+				wallSliding = false
+				jumping = true
+				sliding = false
+					
+				var lookDir = -head.global_transform.basis.z
+				lookDir.y = 0.0
+				var jumpDir = (currentWallNormal + lookDir.normalized() * 0.5).normalized()
+					
+				velocity.x = jumpDir.x * jumpingOnWallSpeed
+				velocity.z = jumpDir.z * jumpingOnWallSpeed
+				velocity.y = wallJumpUpSpeed
+				
 	if direction:
 		if sliding:
 			velocity.x = direction.x * (slideTimer + 0.1) * slideSpeed
@@ -156,8 +193,9 @@ func _physics_process(delta: float) -> void:
 			velocity.z = lerp(velocity.z, direction.z * speed, delta * 3.0)
 	# Se for zero transforma a speed lentamente em zero
 	else:
-		velocity.x = lerp(velocity.x, direction.x * speed, delta * lerpSpeed)
-		velocity.z = lerp(velocity.z, direction.z * speed, delta * lerpSpeed)
+		var currentLerp = lerpSpeed if is_on_floor() else 1.5
+		velocity.x = lerp(velocity.x, direction.x * speed, delta * currentLerp)
+		velocity.z = lerp(velocity.z, direction.z * speed, delta * currentLerp)
 	
 
 	# Aumenta o Fov enquanto corre

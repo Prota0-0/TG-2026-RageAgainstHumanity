@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://bpjbqtw5xhg2f" path="res://Assets/Scripts/hurtbox.gd" id="4_s5lh2"]
 [ext_resource type="Script" uid="uid://behx53tl0cqu3" path="res://Assets/Scripts/Player/game_canva(hud).gd" id="5_6gp88"]
 [ext_resource type="Texture2D" uid="uid://bi7kbihwxoqdv" path="res://Assets/Icons/dash_icon.png" id="6_1hu3k"]
+[ext_resource type="Texture2D" uid="uid://em6lrgagxbx0" path="res://Assets/Icons/Crosshair.png" id="7_0p8cd"]
 [ext_resource type="Script" uid="uid://c3hlxngxdyh0c" path="res://Assets/Scripts/pause_menu.gd" id="7_1hu3k"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6gp88"]
@@ -264,7 +265,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
 [node name="Camera3D" type="Camera3D" parent="head" unique_id=427079181]
 
 [node name="Arm2" type="Node3D" parent="head/Camera3D" unique_id=1006885106]
-transform = Transform3D(0.915, 0, 0, 0, 0.915, 0, 0, 0, 0.915, -0.0015740395, 0.20638943, -0.13460767)
+transform = Transform3D(0.49999997, 0, 0, 0, 0.5, 0, 0, 0, 0.49999997, -0.11811137, 0.0321126, -0.3021146)
 
 [node name="arm pt1" type="Node3D" parent="head/Camera3D/Arm2" unique_id=1184353253]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.66117793, -0.4830116, 0.43229166)
@@ -334,6 +335,7 @@ process_mode = 3
 script = ExtResource("5_6gp88")
 
 [node name="speed" type="Label" parent="GameCanva(HUD)" unique_id=43973396]
+visible = false
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
@@ -397,6 +399,7 @@ process_mode = 3
 libraries/ = SubResource("AnimationLibrary_xqy31")
 
 [node name="isOn" type="Label" parent="GameCanva(HUD)" unique_id=340786468]
+visible = false
 offset_left = 20.0
 offset_top = 20.0
 offset_right = 81.0
@@ -409,6 +412,7 @@ vertical_alignment = 1
 [node name="playerStates" type="Node" parent="GameCanva(HUD)" unique_id=766067315]
 
 [node name="idle" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=494411320]
+visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -420,6 +424,7 @@ grow_vertical = 2
 text = "asd"
 
 [node name="walking" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=656446318]
+visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -431,6 +436,7 @@ grow_vertical = 2
 text = "asd"
 
 [node name="sprinting" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=1601830733]
+visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -442,6 +448,7 @@ grow_vertical = 2
 text = "asd"
 
 [node name="crouching" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=532089506]
+visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -453,6 +460,7 @@ grow_vertical = 2
 text = "asdAS"
 
 [node name="sliding" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=1701507453]
+visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -464,6 +472,7 @@ grow_vertical = 2
 text = "asdAS"
 
 [node name="jumping" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=1340121673]
+visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -474,9 +483,26 @@ offset_bottom = 67.0
 grow_vertical = 2
 text = "asdAS"
 
+[node name="TextureRect" type="TextureRect" parent="GameCanva(HUD)" unique_id=880000623]
+texture_filter = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -9.0
+offset_top = -9.0
+offset_right = 9.0
+offset_bottom = 9.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("7_0p8cd")
+expand_mode = 1
+
 [node name="PauseMenu" type="CanvasLayer" parent="." unique_id=1912172386]
 process_mode = 3
 layer = 2
+visible = false
 script = ExtResource("7_1hu3k")
 
 [node name="ColorRect" type="ColorRect" parent="PauseMenu" unique_id=913591123]
