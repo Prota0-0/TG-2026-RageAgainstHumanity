@@ -6,29 +6,29 @@ extends CanvasLayer
 var paused: bool
 
 func _ready() -> void:
-	unpause()
+	_unpause()
 
 func _on_button_pressed() -> void:
-	unpause()
+	_unpause()
 	
 func _unhandled_input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:
-		unpause()
+		_unpause()
 	elif event.is_action_pressed("pause"):
 		if get_tree().paused:
-			unpause()
+			_unpause()
 		else:
-			pause()
+			_pause()
 	if Input.is_action_just_pressed("restart") and paused:
 		get_tree().reload_current_scene()
 	
-func pause():
+func _pause():
 	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	visible = true
 	get_tree().paused = true
 	paused = true
 	
-func unpause():
+func _unpause():
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	visible = false
 	get_tree().paused = false

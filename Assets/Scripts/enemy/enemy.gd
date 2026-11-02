@@ -86,6 +86,8 @@ func _on_enemy_area_body_entered(body: Node3D) -> void:
 
 
 func _on_chase_area_body_exited(body: Node3D) -> void:
+	if not chaseTimer.is_inside_tree():
+		return
 	if body == player && chasing == true:
 		print("OutOfReach")
 		chaseTimer.start(chaseTime)

@@ -176,9 +176,6 @@ transitions = ["Start", "reset", SubResource("AnimationNodeStateMachineTransitio
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_r5tyx"]
 
-[sub_resource type="LabelSettings" id="LabelSettings_kme8d"]
-font_size = 48
-
 [sub_resource type="LabelSettings" id="LabelSettings_nc0jk"]
 font_size = 36
 
@@ -242,6 +239,9 @@ _data = {
 &"GameOver": SubResource("Animation_u52hg"),
 &"RESET": SubResource("Animation_o3507")
 }
+
+[sub_resource type="LabelSettings" id="LabelSettings_kme8d"]
+font_size = 48
 
 [sub_resource type="LabelSettings" id="LabelSettings_6gp88"]
 font_size = 48
@@ -334,24 +334,6 @@ debug_color = Color(0.63475454, 0.23610505, 0.26863152, 0.41960785)
 process_mode = 3
 script = ExtResource("5_6gp88")
 
-[node name="speed" type="Label" parent="GameCanva(HUD)" unique_id=43973396]
-visible = false
-anchors_preset = 7
-anchor_left = 0.5
-anchor_top = 1.0
-anchor_right = 0.5
-anchor_bottom = 1.0
-offset_left = -233.0
-offset_top = -142.0
-offset_right = 233.0
-offset_bottom = -41.0
-grow_horizontal = 2
-grow_vertical = 0
-text = "Velocidade"
-label_settings = SubResource("LabelSettings_kme8d")
-horizontal_alignment = 1
-vertical_alignment = 1
-
 [node name="dashIcon" type="TextureRect" parent="GameCanva(HUD)" unique_id=1165015862]
 texture_filter = 1
 texture_repeat = 1
@@ -397,6 +379,24 @@ visible_ratio = 0.0
 [node name="AnimationPlayer" type="AnimationPlayer" parent="GameCanva(HUD)" unique_id=1678104079]
 process_mode = 3
 libraries/ = SubResource("AnimationLibrary_xqy31")
+
+[node name="speed" type="Label" parent="GameCanva(HUD)" unique_id=43973396]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -233.0
+offset_top = -142.0
+offset_right = 233.0
+offset_bottom = -41.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Velocidade"
+label_settings = SubResource("LabelSettings_kme8d")
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="isOn" type="Label" parent="GameCanva(HUD)" unique_id=340786468]
 visible = false
