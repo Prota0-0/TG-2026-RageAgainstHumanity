@@ -16,6 +16,7 @@ var isOnLOS: bool
 var outOfReach: bool
 var chaseTime = 5
 var chasing: bool
+var inFovArea: bool = false
 
 #Animação
 var state_machine
@@ -35,7 +36,7 @@ func _ready():
 func _process(_delta: float) -> void:
 	velocity = Vector3.ZERO
 	
-	#death
+	#Death
 	if enemyHealth.isDead:
 		collider.process_mode = PROCESS_MODE_DISABLED
 		hitBox.process_mode = PROCESS_MODE_DISABLED
@@ -44,6 +45,8 @@ func _process(_delta: float) -> void:
 
 	match state_machine.get_current_node():
 		"Idle":
+			if inFovArea and not chasing:
+				_check_fov()
 			anim_tree.set("parameters/conditions/idle", !isOnLOS)
 			anim_tree.set("parameters/conditions/run", isOnLOS)
 		"Run":
@@ -54,8 +57,6 @@ func _process(_delta: float) -> void:
 			look_at(Vector3(next_nav_point.x + velocity.x, global_position.y, next_nav_point.z + velocity.z), Vector3.UP)
 			
 			anim_tree.set("parameters/conditions/attack", _target_in_range())
-			
-			
 			move_and_slide()
 		"Attack":
 			look_at(Vector3(player.global_position.x, global_position.y, player.global_position.z), Vector3.UP)
@@ -63,49 +64,49 @@ func _process(_delta: float) -> void:
 		"Death":
 			pass
 
-func _target_in_range():
+func _target_in_range() -> bool:
 	return global_position.distance_to(player.global_position) < ATTACK_RANGE
 
+func _check_fov() -> void:
+	if player == null:
+		return
+	var direction = global_position.direction_to(player.global_position)
+	var facing = global_transform.basis.tdotz(direction)
+	const fov = cos(deg_to_rad(110))
+	if facing < fov:
+		isOnLOS = true
+		chasing = true
+		print("Vê")
+	else:
+		isOnLOS = false
+		print("Não vê")
 
 func _on_enemy_area_body_entered(body: Node3D) -> void:
 	if body == player:
-		print(body)
-		var direction = global_position.direction_to(body.global_position)
-		
-		var facing = global_transform.basis.tdotz(direction)
-		const fov = cos(deg_to_rad(110))
-		if facing < fov:
-			isOnLOS = true
-			print("Vê")
-			chasing = true
-		else:
-			isOnLOS = false
-			print("Não vê")
-		
-		print(facing)
+		inFovArea = true
+		_check_fov()
 
+func _on_enemy_area_body_exited(body: Node3D) -> void:
+	if body == player:
+		inFovArea = false
 
 func _on_chase_area_body_exited(body: Node3D) -> void:
-	if not chaseTimer.is_inside_tree():
+	if not is_inside_tree() or not chaseTimer.is_inside_tree():
 		return
-	if body == player && chasing == true:
+	if body == player and chasing:
 		print("OutOfReach")
 		chaseTimer.start(chaseTime)
-		
-		
 
 func _on_chase_area_body_entered(body: Node3D) -> void:
-	if body == player && chasing:
+	if body == player and chasing:
 		print("NotOutOfReach")
 		chaseTimer.stop()
-		
 
 func _on_timer_timeout() -> void:
 	anim_tree.set("parameters/conditions/idle", true)
 	print("Chase Ended")
 	chasing = false
 	isOnLOS = false
-	pass # Replace with function body.
 
 func _shoot():
 	if canShoot:
