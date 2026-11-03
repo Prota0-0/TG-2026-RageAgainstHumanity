@@ -7,15 +7,15 @@ var player = null
 @export var hitBox: Node3D
 
 const SPEED = 4.0
-const ATTACK_RANGE = 15
+const ATTACK_RANGE = 15.0
 
 #Navegação
 @onready var chaseTimer = $Timer
 @onready var nav_agent = $NavigationAgent3D
-var isOnLOS: bool
-var outOfReach: bool
+var isOnLOS: bool = false
+var outOfReach: bool = false
 var chaseTime = 5
-var chasing: bool
+var chasing: bool = false
 var inFovArea: bool = false
 
 #Animação
@@ -43,25 +43,42 @@ func _process(_delta: float) -> void:
 		anim_tree.set("parameters/conditions/die", true)
 		return
 
+	if player == null:
+		player = get_tree().get_first_node_in_group("player")
+		if player == null:
+			return
+
+	var inRange 	= _target_in_range()
+
 	match state_machine.get_current_node():
 		"Idle":
 			if inFovArea and not chasing:
 				_check_fov()
-			anim_tree.set("parameters/conditions/idle", !isOnLOS)
-			anim_tree.set("parameters/conditions/run", isOnLOS)
+			anim_tree.set("parameters/conditions/idle", not isOnLOS)
+			anim_tree.set("parameters/conditions/run", isOnLOS and not inRange)
+			anim_tree.set("parameters/conditions/attack", isOnLOS and inRange)
 		"Run":
-			#Navigation
 			nav_agent.set_target_position(player.global_transform.origin)
 			var next_nav_point = nav_agent.get_next_path_position()
 			velocity = (next_nav_point - global_transform.origin).normalized() * SPEED
-			look_at(Vector3(next_nav_point.x + velocity.x, global_position.y, next_nav_point.z + velocity.z), Vector3.UP)
+			var look_target = Vector3(next_nav_point.x + velocity.x, global_position.y, next_nav_point.z + velocity.z)
+			if global_position.distance_squared_to(look_target) > 0.001:
+				look_at(look_target, Vector3.UP)
 			
-			anim_tree.set("parameters/conditions/attack", _target_in_range())
+			anim_tree.set("parameters/conditions/idle", not isOnLOS)
+			anim_tree.set("parameters/conditions/run", isOnLOS and not inRange)
+			anim_tree.set("parameters/conditions/attack", isOnLOS and inRange)
 			move_and_slide()
 		"Attack":
-			look_at(Vector3(player.global_position.x, global_position.y, player.global_position.z), Vector3.UP)
-			anim_tree.set("parameters/conditions/run", !_target_in_range())
-		"Death":
+			var look_target = Vector3(player.global_position.x, global_position.y, player.global_position.z)
+			if global_position.distance_squared_to(look_target) > 0.001:
+				look_at(look_target, Vector3.UP)
+			
+			anim_tree.set("parameters/conditions/idle", not isOnLOS)
+			anim_tree.set("parameters/conditions/run", isOnLOS and not inRange)
+			anim_tree.set("parameters/conditions/attack", isOnLOS and inRange)
+			_shoot()
+		"playing dead", "Death":
 			pass
 
 func _target_in_range() -> bool:
@@ -104,16 +121,18 @@ func _on_chase_area_body_entered(body: Node3D) -> void:
 
 func _on_timer_timeout() -> void:
 	anim_tree.set("parameters/conditions/idle", true)
+	anim_tree.set("parameters/conditions/run", false)
+	anim_tree.set("parameters/conditions/attack", false)
 	print("Chase Ended")
 	chasing = false
 	isOnLOS = false
 
 func _shoot():
 	if canShoot:
-		instance = bullet.instantiate()
-		instance.position = barrel.global_position
-		instance.transform.basis = barrel.global_transform.basis
-		get_parent().add_child(instance)
 		canShoot = false
+		instance = bullet.instantiate()
+		get_tree().current_scene.add_child(instance)
+		instance.global_transform = barrel.global_transform
 		await get_tree().create_timer(1.0).timeout
-		canShoot = true
+		if is_inside_tree():
+			canShoot = true
