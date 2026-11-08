@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cloemo4acafa8"
+path="res://.godot/imported/SOM DE PASSOS NO METAL.wav-f357c2db647f2fe27cf16cbcb23782ea.sample"
+
+[deps]
+
+source_file="res://Assets/SFX/SOM DE PASSOS NO METAL.wav"
+dest_files=["res://.godot/imported/SOM DE PASSOS NO METAL.wav-f357c2db647f2fe27cf16cbcb23782ea.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

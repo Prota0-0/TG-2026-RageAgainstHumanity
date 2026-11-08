@@ -25,6 +25,7 @@ var isDead: bool = false
 
 #Tiro
 @onready var barrel = $Canon/RayCast3D
+@export var shootSound = preload("res://Assets/SFX/inimigo/Laser inimigo.wav")
 var bullet = load("res://Scenes/EnemyBullet.tscn")
 var instance
 var canShoot: bool = true
@@ -132,7 +133,9 @@ func _shoot():
 		canShoot = false
 		instance = bullet.instantiate()
 		get_tree().current_scene.add_child(instance)
+		$AudioStreamPlayer3D.stream = shootSound
+		$AudioStreamPlayer3D.play()
 		instance.global_transform = barrel.global_transform
-		await get_tree().create_timer(1.0).timeout
+		await get_tree().create_timer(0.6).timeout
 		if is_inside_tree():
 			canShoot = true

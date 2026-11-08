@@ -19,3 +19,5 @@ metadata/_custom_type_script = "uid://dedaal1rid746"
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 2.9934425, 0, 0, 0)
 shape = SubResource("BoxShape3D_oe0od")
 debug_color = Color(1, 0, 0, 0.41960785)
+
+[connection signal="area_entered" from="HitBox" to="." method="_on_hit_box_area_entered"]

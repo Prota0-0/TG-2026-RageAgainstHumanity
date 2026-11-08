@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://cuf1kmqg0mmql" path="res://Assets/Modelos/rob(1)_0.png" id="3_afpow"]
 [ext_resource type="Script" uid="uid://bpjbqtw5xhg2f" path="res://Assets/Scripts/hurtbox.gd" id="4_oqe0u"]
 [ext_resource type="Script" uid="uid://c8x8vtmv00gew" path="res://Assets/Scripts/health.gd" id="5_driln"]
+[ext_resource type="AudioStream" uid="uid://cloemo4acafa8" path="res://Assets/SFX/SOM DE PASSOS NO METAL.wav" id="5_mo1ky"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_driln"]
 size = Vector3(1, 2.4394531, 1)
@@ -1031,7 +1032,7 @@ resource_name = "reset"
 
 [sub_resource type="Animation" id="Animation_mddqq"]
 resource_name = "shooting"
-length = 0.26666668
+length = 0.3
 loop_mode = 2
 tracks/0/type = "position_3d"
 tracks/0/imported = true
@@ -1275,6 +1276,21 @@ tracks/15/path = NodePath("corpo/corpo2/torso1")
 tracks/15/interp = 1
 tracks/15/loop_wrap = true
 tracks/15/keys = PackedFloat32Array(0, 1, 0, 0, 0.065403126, 0.99785894)
+tracks/16/type = "audio"
+tracks/16/imported = false
+tracks/16/enabled = true
+tracks/16/path = NodePath("AudioStreamPlayer3D")
+tracks/16/interp = 1
+tracks/16/loop_wrap = true
+tracks/16/keys = {
+"clips": [{
+"end_offset": 0.71415514,
+"start_offset": 0.016101599,
+"stream": ExtResource("5_mo1ky")
+}],
+"times": PackedFloat32Array(0.033333335)
+}
+tracks/16/use_blend = true
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_qqxsh"]
 _data = {
@@ -1472,7 +1488,6 @@ mesh = SubResource("ArrayMesh_hgeoe")
 mesh = SubResource("ArrayMesh_tk7xo")
 
 [node name="torso1" type="Node3D" parent="corpo/corpo2" unique_id=694019480]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0035570993, 0, 0.010671298)
 
 [node name="mesh9" type="MeshInstance3D" parent="corpo/corpo2/torso1" unique_id=1686818872]
 mesh = SubResource("ArrayMesh_scl1n")
@@ -1492,7 +1507,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1875, -0.0625)
 mesh = SubResource("ArrayMesh_5xdhn")
 
 [node name="Arm1" type="Node3D" parent="corpo/corpo2/torso1" unique_id=629704057]
-transform = Transform3D(0.04361945, -0.60818195, 0.7925982, 0.99904823, 0.026553856, -0.034605622, -2.2351742e-08, 0.79335326, 0.6087614, 0.5447145, 0.4375, 0.017785495)
+transform = Transform3D(0.04361945, -0.60818195, 0.7925982, 0.99904823, 0.026553854, -0.034605622, -2.2351742e-08, 0.7933532, 0.6087614, 0.5625, 0.4375, 0)
 
 [node name="sphere7" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm1" unique_id=202902366]
 mesh = SubResource("ArrayMesh_4jyny")
@@ -1505,7 +1520,6 @@ mesh = SubResource("ArrayMesh_vh8xy")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.6875, 0)
 
 [node name="group" type="Node3D" parent="corpo/corpo2/torso1/Arm1/pt2 arm1" unique_id=497668053]
-transform = Transform3D(0.9849291, -0.17295854, 0, 0.17295854, 0.9849291, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="mesh13" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm1/pt2 arm1/group" unique_id=637908222]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
@@ -1581,6 +1595,8 @@ visible = false
 [node name="RayCast3D" type="RayCast3D" parent="Canon" unique_id=1159149891]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.004871726, -0.053592682, -0.107185125)
 target_position = Vector3(0, 0, -1)
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=1338862237]
 
 [connection signal="body_entered" from="EnemyArea" to="." method="_on_enemy_area_body_entered"]
 [connection signal="body_exited" from="EnemyArea" to="." method="_on_enemy_area_body_exited"]
