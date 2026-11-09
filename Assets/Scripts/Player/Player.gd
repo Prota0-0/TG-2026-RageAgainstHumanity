@@ -169,6 +169,7 @@ func _handle_horizontal_movement(direction: Vector3, delta: float) -> void:
 		elif is_on_floor():
 			velocity.x = direction.x * speed
 			velocity.z = direction.z * speed
+			
 		else:
 			velocity.x = lerp(velocity.x, direction.x * speed, delta * 3.0)
 			velocity.z = lerp(velocity.z, direction.z * speed, delta * 3.0)
@@ -299,7 +300,6 @@ func _attack() -> void:
 	var attack_instance = ATTACK_HITBOX_SCENE.instantiate()
 	get_parent().add_child(attack_instance)
 	attack_instance.global_transform = attackSpawn.global_transform
-	
 	await get_tree().create_timer(0.75).timeout
 	canAttack = true
 

@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://c8x8vtmv00gew" path="res://Assets/Scripts/health.gd" id="2_s5lh2"]
 [ext_resource type="Texture2D" uid="uid://bx8i8wm7354ww" path="res://Assets/Modelos/arm_0.png" id="4_0p8cd"]
 [ext_resource type="Script" uid="uid://bpjbqtw5xhg2f" path="res://Assets/Scripts/hurtbox.gd" id="4_s5lh2"]
+[ext_resource type="AudioStream" uid="uid://dx574pab54f1l" path="res://Assets/SFX/Prota/Laser.wav" id="4_syh46"]
 [ext_resource type="Script" uid="uid://behx53tl0cqu3" path="res://Assets/Scripts/Player/game_canva(hud).gd" id="5_6gp88"]
 [ext_resource type="Texture2D" uid="uid://bi7kbihwxoqdv" path="res://Assets/Icons/dash_icon.png" id="6_1hu3k"]
 [ext_resource type="Texture2D" uid="uid://em6lrgagxbx0" path="res://Assets/Icons/Crosshair.png" id="7_0p8cd"]
@@ -59,7 +60,7 @@ bind/2/pose = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0065104165, 0.004543374,
 
 [sub_resource type="Animation" id="Animation_66akh"]
 resource_name = "atirar"
-length = 0.375
+length = 0.4
 tracks/0/type = "rotation_3d"
 tracks/0/imported = true
 tracks/0/enabled = true
@@ -88,10 +89,25 @@ tracks/2/keys = {
 "method": &"_on_animation_finished"
 }]
 }
+tracks/3/type = "audio"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../../../AudioStreamPlayer3D")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"clips": [{
+"end_offset": 0.0,
+"start_offset": 0.039058115,
+"stream": ExtResource("4_syh46")
+}],
+"times": PackedFloat32Array(0.033333335)
+}
+tracks/3/use_blend = true
 
 [sub_resource type="Animation" id="Animation_5101v"]
 resource_name = "bater"
-length = 0.25
+length = 1.9
 tracks/0/type = "rotation_3d"
 tracks/0/imported = true
 tracks/0/enabled = true
@@ -131,14 +147,14 @@ _data = {
 &"reset": SubResource("Animation_6gp88")
 }
 
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_syh46"]
+animation = &"reset"
+
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_1hu3k"]
 animation = &"atirar"
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_0p8cd"]
 animation = &"bater"
-
-[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_syh46"]
-animation = &"reset"
 
 [sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_scn0y"]
 advance_mode = 2
@@ -166,13 +182,13 @@ switch_mode = 2
 advance_mode = 2
 
 [sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_ob0jp"]
+states/RESET/node = SubResource("AnimationNodeAnimation_syh46")
+states/RESET/position = Vector2(325.2, 37.6)
 states/atirar/node = SubResource("AnimationNodeAnimation_1hu3k")
 states/atirar/position = Vector2(405.2, 144.8)
 states/bater/node = SubResource("AnimationNodeAnimation_0p8cd")
 states/bater/position = Vector2(662, 57.6)
-states/reset/node = SubResource("AnimationNodeAnimation_syh46")
-states/reset/position = Vector2(325.2, 37.6)
-transitions = ["Start", "reset", SubResource("AnimationNodeStateMachineTransition_scn0y"), "reset", "atirar", SubResource("AnimationNodeStateMachineTransition_7qqhx"), "atirar", "bater", SubResource("AnimationNodeStateMachineTransition_tu4er"), "reset", "bater", SubResource("AnimationNodeStateMachineTransition_8u4so"), "bater", "reset", SubResource("AnimationNodeStateMachineTransition_6gp88"), "atirar", "reset", SubResource("AnimationNodeStateMachineTransition_1hu3k")]
+transitions = ["Start", "RESET", SubResource("AnimationNodeStateMachineTransition_scn0y"), "RESET", "atirar", SubResource("AnimationNodeStateMachineTransition_7qqhx"), "atirar", "bater", SubResource("AnimationNodeStateMachineTransition_tu4er"), "RESET", "bater", SubResource("AnimationNodeStateMachineTransition_8u4so"), "bater", "RESET", SubResource("AnimationNodeStateMachineTransition_6gp88"), "atirar", "RESET", SubResource("AnimationNodeStateMachineTransition_1hu3k")]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_r5tyx"]
 
@@ -249,6 +265,8 @@ font_size = 48
 [node name="prota" type="CharacterBody3D" unique_id=570270767 groups=["player"]]
 script = ExtResource("1_r5tyx")
 
+[node name="AudioListener3D" type="AudioListener3D" parent="." unique_id=1885727189]
+
 [node name="health" type="Node" parent="." unique_id=289670452]
 script = ExtResource("2_s5lh2")
 
@@ -276,14 +294,14 @@ bones/0/parent = -1
 bones/0/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 bones/0/enabled = true
 bones/0/position = Vector3(0, 0, 0)
-bones/0/rotation = Quaternion(0, 0, 0, 1)
+bones/0/rotation = Quaternion(0, 0.6087614, 0, 0.7933533)
 bones/0/scale = Vector3(1, 1, 1)
 bones/1/name = "arm pt2"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.4375)
 bones/1/enabled = true
 bones/1/position = Vector3(0, 0, -0.4375)
-bones/1/rotation = Quaternion(0, 0, 0, 1)
+bones/1/rotation = Quaternion(0, 0.46174863, 0, 0.8870109)
 bones/1/scale = Vector3(1, 1, 1)
 bones/2/name = "gun"
 bones/2/parent = 1
@@ -527,6 +545,9 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/font_size = 100
 text = "Resume"
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=112746249]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.95291364, 0)
 
 [connection signal="dashing" from="." to="GameCanva(HUD)" method="_on_prota_dashing"]
 [connection signal="pressed" from="PauseMenu/Button" to="PauseMenu" method="_on_button_pressed"]
