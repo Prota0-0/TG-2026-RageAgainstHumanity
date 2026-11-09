@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://yxvdwixwblpo"]
+
+[ext_resource type="Script" uid="uid://3lob43omrhmw" path="res://scene_transition.gd" id="1_crfs3"]
+
+[node name="SceneTransition" type="CanvasLayer" unique_id=831511124]
+layer = 100
+script = ExtResource("1_crfs3")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=753914404]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)

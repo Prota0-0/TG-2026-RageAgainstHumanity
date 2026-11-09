@@ -5,10 +5,11 @@
 [ext_resource type="Resource" uid="uid://bqfu18dfssdxr" path="res://trenchbroom/FGD/solid/abrir_porta.tres" id="2_kg2if"]
 [ext_resource type="Resource" uid="uid://bksn0u6yfpcg4" path="res://trenchbroom/FGD/point/func_light.tres" id="3_oso42"]
 [ext_resource type="Resource" uid="uid://u67t26a5bkrh" path="res://trenchbroom/FGD/model_point/Inimigo.tres" id="4_o51p7"]
+[ext_resource type="Resource" uid="uid://ki3rixwm41uo" path="res://trenchbroom/FGD/model_point/prota.tres" id="5_dog4q"]
 
 [resource]
 script = ExtResource("1_vlgaa")
 fgd_name = "RAH"
 base_fgd_files = Array[Resource]([ExtResource("1_c6yxv")])
-entity_definitions = Array[Resource]([ExtResource("2_kg2if"), ExtResource("3_oso42"), ExtResource("4_o51p7")])
+entity_definitions = Array[Resource]([ExtResource("2_kg2if"), ExtResource("3_oso42"), ExtResource("4_o51p7"), ExtResource("5_dog4q")])
 metadata/_custom_type_script = "uid://drlmgulwbjwqu"

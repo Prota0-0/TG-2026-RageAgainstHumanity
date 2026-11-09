@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dffo3wv5oa07a"]
+
+[ext_resource type="Texture2D" uid="uid://bkrw8kisgbu2p" path="res://trenchbroom/textures/Level Eleven Games Sci-Fi Texture Pack v1/MetalPanel-01V_64.png" id="1_4v7st"]
+
+[resource]
+albedo_texture = ExtResource("1_4v7st")
+metallic_specular = 0.0
+texture_filter = 2

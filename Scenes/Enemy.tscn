@@ -1396,7 +1396,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.025726318, 1.2387966, -0.0
 shape = SubResource("BoxShape3D_afpow")
 
 [node name="corpo" type="Node3D" parent="." unique_id=232476141]
-transform = Transform3D(0.51609415, 0, 0.47291315, 0, 0.7, 0, -0.47291315, 0, 0.51609415, 0, 0, 0)
+transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
 
 [node name="corpo2" type="Node3D" parent="corpo" unique_id=1983512227]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.375, 0)
@@ -1472,7 +1472,7 @@ mesh = SubResource("ArrayMesh_hgeoe")
 mesh = SubResource("ArrayMesh_tk7xo")
 
 [node name="torso1" type="Node3D" parent="corpo/corpo2" unique_id=694019480]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0035570993, 0, 0.010671298)
+transform = Transform3D(0.95371693, -0.3007058, 0, 0.3007058, 0.95371693, 0, 0, 0, 1, 0, 0.022281907, 0)
 
 [node name="mesh9" type="MeshInstance3D" parent="corpo/corpo2/torso1" unique_id=1686818872]
 mesh = SubResource("ArrayMesh_scl1n")
@@ -1485,14 +1485,14 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1875, 0)
 mesh = SubResource("ArrayMesh_dhkrs")
 
 [node name="pt2 head" type="Node3D" parent="corpo/corpo2/torso1/head" unique_id=1801895042]
-transform = Transform3D(0.7372773, 0, -0.6755902, 0, 1, 0, 0.6755902, 0, 0.7372773, 0, 0.375, -0.0625)
+transform = Transform3D(0.95371693, 0.3007058, 0, -0.3007058, 0.95371693, 0, 0, 0, 1, 0, 0.375, -0.0625)
 
 [node name="mesh11" type="MeshInstance3D" parent="corpo/corpo2/torso1/head/pt2 head" unique_id=1625822301]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1875, -0.0625)
 mesh = SubResource("ArrayMesh_5xdhn")
 
 [node name="Arm1" type="Node3D" parent="corpo/corpo2/torso1" unique_id=629704057]
-transform = Transform3D(0.04361945, -0.60818195, 0.7925982, 0.99904823, 0.026553856, -0.034605622, -2.2351742e-08, 0.79335326, 0.6087614, 0.5447145, 0.4375, 0.017785495)
+transform = Transform3D(0.9961947, 0.08715574, 0, -0.087155744, 0.9961946, 0, 0, 0, 1, 0.5625, 0.38812006, 0)
 
 [node name="sphere7" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm1" unique_id=202902366]
 mesh = SubResource("ArrayMesh_4jyny")
@@ -1505,7 +1505,7 @@ mesh = SubResource("ArrayMesh_vh8xy")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.6875, 0)
 
 [node name="group" type="Node3D" parent="corpo/corpo2/torso1/Arm1/pt2 arm1" unique_id=497668053]
-transform = Transform3D(0.9849291, -0.17295854, 0, 0.17295854, 0.9849291, 0, 0, 0, 1, 0, 0, 0)
+transform = Transform3D(0.976296, 0.21643962, 0, -0.21643962, 0.976296, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="mesh13" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm1/pt2 arm1/group" unique_id=637908222]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
@@ -1516,7 +1516,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.625, 0)
 mesh = SubResource("ArrayMesh_4ycey")
 
 [node name="Arm2" type="Node3D" parent="corpo/corpo2/torso1" unique_id=934818409]
-transform = Transform3D(0.86794806, 0.49296698, 0.06041328, -0.4952275, 0.8682428, 0.030071484, -0.037629142, -0.0560188, 0.9977204, -0.5625, 0.4375, 0)
+transform = Transform3D(0.95371693, 0.3007058, 0, -0.3007058, 0.95371693, 0, 0, 0, 1, -0.5625, 0.38812006, 0)
 
 [node name="sphere9" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm2" unique_id=1106981549]
 mesh = SubResource("ArrayMesh_8cim4")
@@ -1526,7 +1526,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 mesh = SubResource("ArrayMesh_7x82w")
 
 [node name="pt2 arm2" type="Node3D" parent="corpo/corpo2/torso1/Arm2" unique_id=1904539038]
-transform = Transform3D(0.976296, -0.21643962, 0, 0.21643962, 0.976296, 0, 0, 0, 1, 0, -0.6875, 0)
+transform = Transform3D(0.9961947, -0.087155744, 0, 0.087155744, 0.9961947, 0, 0, 0, 1, 0, -0.6875, 0)
 
 [node name="sphere10" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm2/pt2 arm2" unique_id=843982654]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3125, 0)

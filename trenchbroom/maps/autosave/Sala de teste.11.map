@@ -1,0 +1,1153 @@
+// Game: RAH
+// Format: Valve
+// Generator: TrenchBroom 2026.2 (Build v2026.2 Release Linux)
+// entity 0
+{
+"mapversion" "220"
+"wad" ""
+"classname" "worldspawn"
+"_tb_mod" "trenchbroom"
+// brush 0
+{
+( 704 3104 -384 ) ( 704 3392 -448 ) ( 704 3392 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 992 3200 -384 ) ( 704 3200 -448 ) ( 704 3200 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 992 3392 -448 ) ( 704 3104 -448 ) ( 992 3104 -448 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 992 3392 -384 ) ( 704 3104 -384 ) ( 704 3392 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 992 3328 -384 ) ( 704 3328 -448 ) ( 992 3328 -448 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 1216 3392 -384 ) ( 1216 3104 -448 ) ( 1216 3104 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 1
+{
+( 1984 3328 -704 ) ( 1984 3520 -768 ) ( 1984 3520 -704 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 3008 2688 -704 ) ( 2816 2688 -768 ) ( 2816 2688 -704 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 3008 3520 -768 ) ( 2816 3328 -768 ) ( 3008 3328 -768 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 3008 3520 -704 ) ( 2816 3328 -704 ) ( 2816 3520 -704 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 3008 3840 -704 ) ( 2816 3840 -768 ) ( 3008 3840 -768 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 3264 3520 -704 ) ( 3264 3328 -768 ) ( 3264 3328 -704 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 2
+{
+( 3264 3200 -384 ) ( 3264 3328 -448 ) ( 3264 3328 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 3328 2688 -384 ) ( 3264 2688 -448 ) ( 3264 2688 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 3328 3328 -960 ) ( 3264 3200 -960 ) ( 3328 3200 -960 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 3328 3328 -384 ) ( 3264 3200 -384 ) ( 3264 3328 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 3328 3840 -384 ) ( 3264 3840 -448 ) ( 3328 3840 -448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 4032 3328 -384 ) ( 4032 3200 -448 ) ( 4032 3200 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 3
+{
+( 2816 3328 -384 ) ( 2816 3520 -448 ) ( 2816 3520 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 3008 3328 -384 ) ( 2816 3328 -448 ) ( 2816 3328 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 3008 3520 -960 ) ( 2816 3328 -960 ) ( 3008 3328 -960 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 3008 3520 -384 ) ( 2816 3328 -384 ) ( 2816 3520 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 3008 3520 -384 ) ( 2816 3520 -448 ) ( 3008 3520 -448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 3008 3520 -384 ) ( 3008 3328 -448 ) ( 3008 3328 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 4
+{
+( 2304 2944 -384 ) ( 2304 3136 -448 ) ( 2304 3136 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 2496 2944 -384 ) ( 2304 2944 -448 ) ( 2304 2944 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 2496 3136 -960 ) ( 2304 2944 -960 ) ( 2496 2944 -960 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 2496 3136 -384 ) ( 2304 2944 -384 ) ( 2304 3136 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 2496 3136 -384 ) ( 2304 3136 -448 ) ( 2496 3136 -448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 2496 3136 -384 ) ( 2496 2944 -448 ) ( 2496 2944 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 5
+{
+( 1216 3200 192 ) ( 1216 3328 128 ) ( 1216 3328 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 1280 2688 192 ) ( 1216 2688 128 ) ( 1216 2688 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1280 3328 128 ) ( 1216 3200 128 ) ( 1280 3200 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 1280 3328 192 ) ( 1216 3200 192 ) ( 1216 3328 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 1280 3840 192 ) ( 1216 3840 128 ) ( 1280 3840 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 4032 3328 192 ) ( 4032 3200 128 ) ( 4032 3200 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 6
+{
+( 1216 3200 -384 ) ( 1216 3328 -448 ) ( 1216 3328 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 1280 2688 -384 ) ( 1216 2688 -448 ) ( 1216 2688 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 1280 3328 -960 ) ( 1216 3200 -960 ) ( 1280 3200 -960 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 1280 3328 -384 ) ( 1216 3200 -384 ) ( 1216 3328 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 1280 3840 -384 ) ( 1216 3840 -448 ) ( 1280 3840 -448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 1984 3328 -384 ) ( 1984 3200 -448 ) ( 1984 3200 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 7
+{
+( 1216 3840 128 ) ( 1216 3904 -384 ) ( 1216 3904 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 1280 3840 128 ) ( 1216 3840 -384 ) ( 1216 3840 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 1280 3904 -960 ) ( 1216 3840 -960 ) ( 1280 3840 -960 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1280 3904 128 ) ( 1216 3840 128 ) ( 1216 3904 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 1280 3904 128 ) ( 1216 3904 -384 ) ( 1280 3904 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 4032 3904 128 ) ( 4032 3840 -384 ) ( 4032 3840 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 8
+{
+( 1216 2624 128 ) ( 1216 2688 -384 ) ( 1216 2688 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 1280 2624 128 ) ( 1216 2624 -384 ) ( 1216 2624 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 1280 2688 -960 ) ( 1216 2624 -960 ) ( 1280 2624 -960 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 1280 2688 128 ) ( 1216 2624 128 ) ( 1216 2688 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 1280 2688 128 ) ( 1216 2688 -384 ) ( 1280 2688 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 4032 2688 128 ) ( 4032 2624 -384 ) ( 4032 2624 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 9
+{
+( 1152 3456 -192 ) ( 1152 3520 -384 ) ( 1152 3520 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 1472 3200 -192 ) ( 1152 3200 -384 ) ( 1152 3200 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 1472 3520 -192 ) ( 1152 3456 -192 ) ( 1472 3456 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 1472 3520 128 ) ( 1152 3456 128 ) ( 1152 3520 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1472 3328 -192 ) ( 1152 3328 -384 ) ( 1472 3328 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1216 3520 -192 ) ( 1216 3456 -384 ) ( 1216 3456 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 10
+{
+( 1152 3776 -192 ) ( 1152 3840 -384 ) ( 1152 3840 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1472 3328 -192 ) ( 1152 3328 -384 ) ( 1152 3328 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 1472 3840 -384 ) ( 1152 3776 -384 ) ( 1472 3776 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1472 3840 128 ) ( 1152 3776 128 ) ( 1152 3840 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 1472 3840 -192 ) ( 1152 3840 -384 ) ( 1472 3840 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1216 3840 -192 ) ( 1216 3776 -384 ) ( 1216 3776 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 11
+{
+( 1152 3136 -192 ) ( 1152 3200 -384 ) ( 1152 3200 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1472 2688 -192 ) ( 1152 2688 -384 ) ( 1152 2688 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 1472 3200 -384 ) ( 1152 3136 -384 ) ( 1472 3136 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1472 3200 128 ) ( 1152 3136 128 ) ( 1152 3200 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 1472 3200 -192 ) ( 1152 3200 -384 ) ( 1472 3200 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1216 3200 -192 ) ( 1216 3136 -384 ) ( 1216 3136 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 12
+{
+( 896 3104 -128 ) ( 896 3392 -192 ) ( 896 3392 -128 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 992 3200 -128 ) ( 704 3200 -192 ) ( 704 3200 -128 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 992 3392 -192 ) ( 704 3104 -192 ) ( 992 3104 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 992 3392 -128 ) ( 704 3104 -128 ) ( 704 3392 -128 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 992 3328 -128 ) ( 704 3328 -192 ) ( 992 3328 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 1152 3392 -128 ) ( 1152 3104 -192 ) ( 1152 3104 -128 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 13
+{
+( 832 3136 -192 ) ( 832 3200 -384 ) ( 832 3200 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 1152 3136 -192 ) ( 832 3136 -384 ) ( 832 3136 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 1152 3200 -384 ) ( 832 3136 -384 ) ( 1152 3136 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 1152 3200 -192 ) ( 832 3136 -192 ) ( 832 3200 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 1152 3200 -192 ) ( 832 3200 -384 ) ( 1152 3200 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 1152 3200 -192 ) ( 1152 3136 -384 ) ( 1152 3136 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 14
+{
+( 832 3328 -192 ) ( 832 3392 -384 ) ( 832 3392 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1152 3328 -192 ) ( 832 3328 -384 ) ( 832 3328 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1152 3392 -384 ) ( 832 3328 -384 ) ( 1152 3328 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1152 3392 -192 ) ( 832 3328 -192 ) ( 832 3392 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1152 3392 -192 ) ( 832 3392 -384 ) ( 1152 3392 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1152 3392 -192 ) ( 1152 3328 -384 ) ( 1152 3328 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 15
+{
+( 640 3200 128 ) ( 640 3328 -256 ) ( 640 3328 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 704 3200 128 ) ( 640 3200 -256 ) ( 640 3200 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 704 3328 -384 ) ( 640 3200 -384 ) ( 704 3200 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 704 3328 128 ) ( 640 3200 128 ) ( 640 3328 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 704 3328 128 ) ( 640 3328 -256 ) ( 704 3328 -256 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 704 3328 128 ) ( 704 3200 -256 ) ( 704 3200 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 16
+{
+( 832 3200 512 ) ( 832 3328 448 ) ( 832 3328 512 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 1024 3200 512 ) ( 832 3200 448 ) ( 832 3200 512 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 1024 3328 -192 ) ( 832 3200 -192 ) ( 1024 3200 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 1024 3328 448 ) ( 832 3200 448 ) ( 832 3328 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 1024 3328 512 ) ( 832 3328 448 ) ( 1024 3328 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 896 3328 512 ) ( 896 3200 448 ) ( 896 3200 512 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 17
+{
+( 704 3200 512 ) ( 704 3328 448 ) ( 704 3328 512 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 896 3200 512 ) ( 704 3200 448 ) ( 704 3200 512 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 896 3328 448 ) ( 704 3200 448 ) ( 896 3200 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 896 3328 512 ) ( 704 3200 512 ) ( 704 3328 512 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 896 3328 512 ) ( 704 3328 448 ) ( 896 3328 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 832 3328 512 ) ( 832 3200 448 ) ( 832 3200 512 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 18
+{
+( 704 3328 192 ) ( 704 3329 192 ) ( 704 3328 193 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 960 3328 192 ) ( 960 3328 193 ) ( 961 3328 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 960 3328 -384 ) ( 961 3328 -384 ) ( 960 3329 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1088 3392 448 ) ( 1088 3393 448 ) ( 1089 3392 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 1088 3392 256 ) ( 1089 3392 256 ) ( 1088 3392 257 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 832 3392 256 ) ( 832 3392 257 ) ( 832 3393 256 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 19
+{
+( 704 3136 192 ) ( 704 3137 192 ) ( 704 3136 193 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 960 3136 192 ) ( 960 3136 193 ) ( 961 3136 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 960 3136 -384 ) ( 961 3136 -384 ) ( 960 3137 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 1088 3200 448 ) ( 1088 3201 448 ) ( 1089 3200 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 1088 3200 256 ) ( 1089 3200 256 ) ( 1088 3200 257 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 832 3200 256 ) ( 832 3200 257 ) ( 832 3201 256 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 20
+{
+( 256 3104 512 ) ( 256 3392 448 ) ( 256 3392 512 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 544 3136 512 ) ( 256 3136 448 ) ( 256 3136 512 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 544 3392 448 ) ( 256 3104 448 ) ( 544 3104 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 544 3392 512 ) ( 256 3104 512 ) ( 256 3392 512 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 544 3392 512 ) ( 256 3392 448 ) ( 544 3392 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 704 3392 512 ) ( 704 3104 448 ) ( 704 3104 512 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 21
+{
+( 256 3392 192 ) ( 256 3393 192 ) ( 256 3392 193 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 512 3392 192 ) ( 512 3392 193 ) ( 513 3392 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 512 3392 192 ) ( 513 3392 192 ) ( 512 3393 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 640 3456 448 ) ( 640 3457 448 ) ( 641 3456 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 640 3456 256 ) ( 641 3456 256 ) ( 640 3456 257 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 704 3456 256 ) ( 704 3456 257 ) ( 704 3457 256 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 22
+{
+( 256 3072 192 ) ( 256 3073 192 ) ( 256 3072 193 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 512 3072 192 ) ( 512 3072 193 ) ( 513 3072 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 512 3072 192 ) ( 513 3072 192 ) ( 512 3073 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 640 3136 448 ) ( 640 3137 448 ) ( 641 3136 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 640 3136 256 ) ( 641 3136 256 ) ( 640 3136 257 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 704 3136 256 ) ( 704 3136 257 ) ( 704 3137 256 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 23
+{
+( 256 3104 192 ) ( 256 3392 128 ) ( 256 3392 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 544 3136 192 ) ( 256 3136 128 ) ( 256 3136 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 544 3392 128 ) ( 256 3104 128 ) ( 544 3104 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 544 3392 192 ) ( 256 3104 192 ) ( 256 3392 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 544 3392 192 ) ( 256 3392 128 ) ( 544 3392 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 704 3392 192 ) ( 704 3104 128 ) ( 704 3104 192 ) "Level Eleven Games Sci-Fi Texture Pack v1/Grid-001-16_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 24
+{
+( 192 3184 416 ) ( 192 3168 384 ) ( 192 3232 416 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+( 256 3184 416 ) ( 256 3168 384 ) ( 192 3184 416 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -0.447213595499958 -0.894427190999916 -28.621704 ] 90 1 1
+( 192 3184 416 ) ( 192 3232 416 ) ( 256 3184 416 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 256 3168 384 ) ( 256 3232 416 ) ( 192 3168 384 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -0.894427190999916 -0.447213595499958 -14.310791 ] 90 1 1
+( 256 3184 416 ) ( 256 3232 416 ) ( 256 3168 384 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+}
+// brush 25
+{
+( 192 3270.4000000000005 198.39999999999998 ) ( 192 3296 224 ) ( 192 3232 224 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+( 192 3270.4000000000005 198.39999999999998 ) ( 192 3232 224 ) ( 256 3270.4000000000005 198.39999999999998 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -0.8320502943378437 0.5547001962252291 0.7504883 ] 90 1 1
+( 256 3296 224 ) ( 256 3232 224 ) ( 192 3296 224 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 256 3270.4000000000005 198.39999999999998 ) ( 256 3296 224 ) ( 192 3270.4000000000005 198.39999999999998 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 -0.6274414 ] 90 1 1
+( 256 3270.4000000000005 198.39999999999998 ) ( 256 3232 224 ) ( 256 3296 224 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+}
+// brush 26
+{
+( 192 3200 448 ) ( 192 3184 416 ) ( 192 3232 448 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+( 256 3200 448 ) ( 256 3184 416 ) ( 192 3200 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -0.447213595499958 -0.894427190999916 -28.621704 ] 90 1 1
+( 256 3184 416 ) ( 256 3296 416 ) ( 192 3184 416 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 192 3200 448 ) ( 192 3232 448 ) ( 256 3200 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 0 1 1
+( 192 3232 448 ) ( 192 3296 416 ) ( 256 3232 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -0.894427190999916 0.447213595499958 14.310791 ] 90 1 1
+( 256 3232 448 ) ( 256 3296 416 ) ( 256 3200 448 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+}
+// brush 27
+{
+( 192 3328 448 ) ( 192 3232 448 ) ( 192 3360 384 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+( 256 3232 448 ) ( 256 3360 384 ) ( 192 3232 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -0.894427190999916 0.447213595499958 14.310791 ] 90 1 1
+( 256 3328 448 ) ( 256 3232 448 ) ( 192 3328 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 0 1 1
+( 192 3328 448 ) ( 192 3360 384 ) ( 256 3328 448 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0.447213595499958 -0.894427190999916 -28.621704 ] 90 1 1
+( 256 3328 448 ) ( 256 3360 384 ) ( 256 3232 448 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+}
+// brush 28
+{
+( 192 3264 192 ) ( 192 3270.4000000000005 198.39999999999998 ) ( 192 3136 192 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+( 192 3136 192 ) ( 192 3136 288 ) ( 256 3136 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+( 256 3136 192 ) ( 256 3264 192 ) ( 192 3136 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 270 1 1
+( 256 3270.4000000000005 198.39999999999998 ) ( 256 3136 288 ) ( 192 3270.4000000000005 198.39999999999998 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -0.8320502943378437 0.5547001962252291 17.750488 ] 90 1 1
+( 256 3264 192 ) ( 256 3270.4000000000005 198.39999999999998 ) ( 192 3264 192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 -0.6274414 ] 90 1 1
+( 256 3136 192 ) ( 256 3136 288 ) ( 256 3264 192 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+}
+// brush 29
+{
+( 192 3456 192 ) ( 192 3392 320 ) ( 192 3264 192 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+( 192 3392 320 ) ( 256 3392 320 ) ( 192 3264 192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 -22.627441 ] 90 1 1
+( 192 3456 192 ) ( 192 3264 192 ) ( 256 3456 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 270 1 1
+( 256 3456 192 ) ( 256 3392 320 ) ( 192 3456 192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0.447213595499958 -0.894427190999916 -28.621704 ] 90 1 1
+( 256 3456 192 ) ( 256 3264 192 ) ( 256 3392 320 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+}
+// brush 30
+{
+( 64 2240 0 ) ( 64 2241 0 ) ( 64 2240 1 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 64 1920 0 ) ( 64 1920 1 ) ( 65 1920 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 64 2240 0 ) ( 65 2240 0 ) ( 64 2241 0 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 -64 ] 180 1 1
+( 128 2496 384 ) ( 128 2497 384 ) ( 129 2496 384 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 270 1 1
+( 128 2304 64 ) ( 129 2304 64 ) ( 128 2304 65 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 128 2496 64 ) ( 128 2496 65 ) ( 128 2497 64 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 31
+{
+( 64 -128 128 ) ( 64 0 192 ) ( 64 -128 192 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 128 -96 0 ) ( 128 -96 1 ) ( 129 -96 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 128 -128 0 ) ( 129 -128 0 ) ( 128 -127 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 90 1 1
+( 320 -64 256 ) ( 320 -63 256 ) ( 321 -64 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 90 1 1
+( 320 -64 64 ) ( 321 -64 64 ) ( 320 -64 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 192 -64 64 ) ( 192 -64 65 ) ( 192 -63 64 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 32
+{
+( -64 -128 192 ) ( -64 -128 128 ) ( -64 0 128 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 128 -96 0 ) ( 128 -96 1 ) ( 129 -96 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -32 -128 0 ) ( 32 -128 0 ) ( 32 0 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 90 1 1
+( 320 -64 256 ) ( 320 -63 256 ) ( 321 -64 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 270 1 1
+( 320 -64 64 ) ( 321 -64 64 ) ( 320 -64 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 64 -128 128 ) ( 64 -128 192 ) ( 64 0 192 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 33
+{
+( -192 -128 0 ) ( -192 -127 0 ) ( -192 -128 1 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 128 -96 0 ) ( 128 -96 1 ) ( 129 -96 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 128 -128 0 ) ( 129 -128 0 ) ( 128 -127 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 90 1 1
+( 320 -64 256 ) ( 320 -63 256 ) ( 321 -64 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 90 1 1
+( 320 -64 64 ) ( 321 -64 64 ) ( 320 -64 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -64 -128 192 ) ( -64 0 128 ) ( -64 -128 128 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 34
+{
+( 1984 3648 -384 ) ( 1984 3840 -704 ) ( 1984 3840 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 2304 3648 -384 ) ( 1984 3648 -704 ) ( 1984 3648 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 2304 3840 -704 ) ( 1984 3648 -704 ) ( 2304 3648 -704 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 2304 3840 -384 ) ( 1984 3840 -704 ) ( 2304 3840 -704 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1984 3648 -384 ) ( 2496 3776 -704 ) ( 2496 3648 -704 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0.847998304005088 0 -0.52999894000318 0 ] [ 0 -1 0 0 ] 0 1 1
+}
+// brush 35
+{
+( -192 1152 0 ) ( -192 1344 -192 ) ( -192 1344 0 ) "Do jogo/Chao 5 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -128 1152 0 ) ( -192 1152 -192 ) ( -192 1152 0 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -128 1344 -192 ) ( -192 1152 -192 ) ( -128 1152 -192 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( -128 1152 0 ) ( -128 1472 -192 ) ( 0 1472 -192 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 -0.8574929257125442 0.5144957554275266 0 ] 0 1 1
+( -128 1344 0 ) ( -128 1152 -192 ) ( -128 1152 0 ) "Do jogo/Chao 5 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 36
+{
+( 192 64 0 ) ( 192 65 0 ) ( 192 64 1 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 192 -64 0 ) ( 192 -64 1 ) ( 193 -64 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 192 64 0 ) ( 193 64 0 ) ( 192 65 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 320 256 256 ) ( 320 257 256 ) ( 321 256 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 320 320 64 ) ( 321 320 64 ) ( 320 320 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 224 256 64 ) ( 224 256 65 ) ( 224 257 64 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 37
+{
+( -128 2240 0 ) ( -128 2241 0 ) ( -128 2240 1 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -128 1920 0 ) ( -128 1920 1 ) ( -127 1920 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -128 2240 0 ) ( -127 2240 0 ) ( -128 2241 0 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 -64 ] 90 1 1
+( -64 2496 384 ) ( -64 2497 384 ) ( -63 2496 384 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 180 1 1
+( -64 2304 64 ) ( -63 2304 64 ) ( -64 2304 65 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -64 2496 64 ) ( -64 2496 65 ) ( -64 2497 64 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 38
+{
+( -192 2560 192 ) ( -192 2561 192 ) ( -192 2560 193 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+( 128 2560 192 ) ( 128 2560 193 ) ( 129 2560 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+( 128 2560 192 ) ( 129 2560 192 ) ( 128 2561 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 180 1 1
+( 320 2624 448 ) ( 320 2625 448 ) ( 321 2624 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 270 1 1
+( 320 2624 256 ) ( 321 2624 256 ) ( 320 2624 257 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+( -64 2560 384 ) ( -64 2688 320 ) ( -64 2560 320 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+}
+// brush 39
+{
+( -64 2560 320 ) ( -64 2560 256 ) ( -64 2688 256 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 128 2560 128 ) ( 128 2560 129 ) ( 129 2560 128 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -32 2560 320 ) ( 32 2560 320 ) ( 32 2688 320 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 -64 ] 180 1 1
+( 320 2624 448 ) ( 320 2625 448 ) ( 321 2624 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 90 1 1
+( 320 2624 192 ) ( 321 2624 192 ) ( 320 2624 193 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 64 2560 256 ) ( 64 2560 320 ) ( 64 2688 320 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 40
+{
+( 64 2560 320 ) ( 64 2688 384 ) ( 64 2560 384 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+( 128 2560 192 ) ( 128 2560 193 ) ( 129 2560 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+( 128 2560 192 ) ( 129 2560 192 ) ( 128 2561 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 180 1 1
+( 320 2624 448 ) ( 320 2625 448 ) ( 321 2624 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 270 1 1
+( 320 2624 256 ) ( 321 2624 256 ) ( 320 2624 257 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+( 192 2624 256 ) ( 192 2624 257 ) ( 192 2625 256 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+}
+// brush 41
+{
+( -192 1856 0 ) ( -192 1857 0 ) ( -192 1856 1 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 128 1856 0 ) ( 128 1856 1 ) ( 129 1856 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 128 1856 0 ) ( 129 1856 0 ) ( 128 1857 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 320 1920 256 ) ( 320 1921 256 ) ( 321 1920 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 320 1920 64 ) ( 321 1920 64 ) ( 320 1920 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( -64 1856 192 ) ( -64 1984 128 ) ( -64 1856 128 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 42
+{
+( -224 1152 0 ) ( -224 1600 -192 ) ( -224 1600 0 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( -192 1152 0 ) ( -256 1152 -192 ) ( -256 1152 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -192 1600 -192 ) ( -256 1152 -192 ) ( -192 1152 -192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( -192 1600 0 ) ( -256 1152 0 ) ( -256 1600 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( -192 1600 0 ) ( -256 1600 -192 ) ( -192 1600 -192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -192 1600 0 ) ( -192 1152 -192 ) ( -192 1152 0 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 43
+{
+( 192 1152 0 ) ( 192 1600 -192 ) ( 192 1600 0 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 256 1152 0 ) ( 192 1152 -192 ) ( 192 1152 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 256 1600 -192 ) ( 192 1152 -192 ) ( 256 1152 -192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 256 1600 0 ) ( 192 1152 0 ) ( 192 1600 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 256 1600 0 ) ( 192 1600 -192 ) ( 256 1600 -192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 224 1600 0 ) ( 224 1152 -192 ) ( 224 1152 0 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 44
+{
+( -192 1152 -192 ) ( -192 1216 -256 ) ( -192 1216 -192 ) "Do jogo/Chao 5 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 320 1152 -192 ) ( -320 1152 -256 ) ( -320 1152 -192 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 320 1216 -256 ) ( -320 1152 -256 ) ( 320 1152 -256 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 320 1216 -192 ) ( -320 1152 -192 ) ( -320 1216 -192 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 320 1600 -192 ) ( -320 1600 -256 ) ( 320 1600 -256 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 192 1216 -192 ) ( 192 1152 -256 ) ( 192 1152 -192 ) "Do jogo/Chao 5 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 45
+{
+( -192 1600 -64 ) ( -192 1664 -128 ) ( -192 1664 -64 ) "Do jogo/Parede 2 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 320 1600 -64 ) ( -320 1600 -128 ) ( -320 1600 -64 ) "Do jogo/Parede 2 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 320 1664 -192 ) ( -320 1600 -192 ) ( 320 1600 -192 ) "Do jogo/Parede 2 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 320 1664 -64 ) ( -320 1600 -64 ) ( -320 1664 -64 ) "Do jogo/Parede 2 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 320 1664 -64 ) ( -320 1664 -128 ) ( 320 1664 -128 ) "Do jogo/Parede 2 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 192 1664 -64 ) ( 192 1600 -128 ) ( 192 1600 -64 ) "Do jogo/Parede 2 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 46
+{
+( -192 1088 -64 ) ( -192 1152 -128 ) ( -192 1152 -64 ) "Do jogo/Parede 2 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 320 1120 -64 ) ( -320 1120 -128 ) ( -320 1120 -64 ) "Do jogo/Parede 2 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 320 1152 -192 ) ( -320 1088 -192 ) ( 320 1088 -192 ) "Do jogo/Parede 2 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 320 1152 -32 ) ( -320 1088 -32 ) ( -320 1152 -32 ) "Do jogo/Parede 2 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 320 1152 -64 ) ( -320 1152 -128 ) ( 320 1152 -128 ) "Do jogo/Parede 2 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 192 1152 -64 ) ( 192 1088 -128 ) ( 192 1088 -64 ) "Do jogo/Parede 2 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 47
+{
+( -224 704 0 ) ( -224 705 0 ) ( -224 704 1 ) "Do jogo/Parede 3" [ 0 -1 0 64 ] [ 0 0 -1 0 ] 180 1 1
+( -256 384 0 ) ( -256 384 1 ) ( -255 384 0 ) "Do jogo/Parede 3" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -256 704 0 ) ( -255 704 0 ) ( -256 705 0 ) "Do jogo/Parede 3" [ -1 0 0 0 ] [ 0 -1 0 192 ] 270 1 1
+( -192 960 256 ) ( -192 961 256 ) ( -191 960 256 ) "Do jogo/Parede 3" [ 1 0 0 0 ] [ 0 -1 0 192 ] 0 1 1
+( -192 768 64 ) ( -191 768 64 ) ( -192 768 65 ) "Do jogo/Parede 3" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -192 960 64 ) ( -192 960 65 ) ( -192 961 64 ) "Do jogo/Parede 3" [ 0 1 0 -64 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 48
+{
+( 192 704 0 ) ( 192 705 0 ) ( 192 704 1 ) "Do jogo/Parede 3" [ 0 -1 0 64 ] [ 0 0 -1 0 ] 0 1 1
+( 192 384 0 ) ( 192 384 1 ) ( 193 384 0 ) "Do jogo/Parede 3" [ 1 0 0 64 ] [ 0 0 -1 0 ] 180 1 1
+( 192 704 0 ) ( 193 704 0 ) ( 192 705 0 ) "Do jogo/Parede 3" [ -1 0 0 -64 ] [ 0 -1 0 192 ] 0 1 1
+( 256 960 256 ) ( 256 961 256 ) ( 257 960 256 ) "Do jogo/Parede 3" [ 1 0 0 64 ] [ 0 -1 0 192 ] 90 1 1
+( 256 768 64 ) ( 257 768 64 ) ( 256 768 65 ) "Do jogo/Parede 3" [ -1 0 0 -64 ] [ 0 0 -1 0 ] 90 1 1
+( 224 960 64 ) ( 224 960 65 ) ( 224 961 64 ) "Do jogo/Parede 3" [ 0 1 0 -64 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 49
+{
+( -192 -128 192 ) ( -192 -127 192 ) ( -192 -128 193 ) "Do jogo/Chao 4 menor" [ 0 -1 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+( -128 -64 192 ) ( -128 -64 193 ) ( -127 -64 192 ) "Do jogo/Chao 4 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+( -128 -128 256 ) ( -127 -128 256 ) ( -128 -127 256 ) "Do jogo/Chao 4 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 0 0 288 ) ( 0 1 288 ) ( 1 0 288 ) "Do jogo/Chao 4 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 0 320 320 ) ( 1 320 320 ) ( 0 320 321 ) "Do jogo/Chao 4 menor" [ -1 0 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+( 192 0 320 ) ( 192 0 321 ) ( 192 1 320 ) "Do jogo/Chao 4 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+}
+// brush 50
+{
+( -224 0 0 ) ( -224 1 0 ) ( -224 0 1 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -256 -64 0 ) ( -256 -64 1 ) ( -255 -64 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -256 0 0 ) ( -255 0 0 ) ( -256 1 0 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( -192 256 256 ) ( -192 257 256 ) ( -191 256 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( -192 320 64 ) ( -191 320 64 ) ( -192 320 65 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -192 256 64 ) ( -192 256 65 ) ( -192 257 64 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 51
+{
+( -64 2624 64 ) ( -64 2625 64 ) ( -64 2624 65 ) "Do jogo/Chao 5 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -128 2304 64 ) ( -128 2304 65 ) ( -127 2304 64 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -128 2624 128 ) ( -127 2624 128 ) ( -128 2625 128 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 0 2752 192 ) ( 0 2753 192 ) ( 1 2752 192 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 0 2624 192 ) ( 1 2624 192 ) ( 0 2624 193 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 64 2752 192 ) ( 64 2752 193 ) ( 64 2753 192 ) "Do jogo/Chao 5 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 52
+{
+( -192 544 320 ) ( -192 545 320 ) ( -192 544 321 ) "Do jogo/Chao 5 menor" [ 0 -1 0 32 ] [ 0 0 -1 0 ] 180 1 1
+( -320 560 320 ) ( -320 560 321 ) ( -319 560 320 ) "Do jogo/Chao 5 menor" [ 1 0 0 -64 ] [ 0 0 -1 0 ] 270 1 1
+( -320 544 48 ) ( -319 544 48 ) ( -320 545 48 ) "Do jogo/Chao 5 menor" [ -1 0 0 64 ] [ 0 -1 0 32 ] 180 1 1
+( -256 672 256 ) ( -256 673 256 ) ( -255 672 256 ) "Do jogo/Chao 5 menor" [ 1 0 0 -64 ] [ 0 -1 0 32 ] 180 1 1
+( -256 592 384 ) ( -255 592 384 ) ( -256 592 385 ) "Do jogo/Chao 5 menor" [ -1 0 0 64 ] [ 0 0 -1 0 ] 90 1 1
+( 192 672 384 ) ( 192 672 385 ) ( 192 673 384 ) "Do jogo/Chao 5 menor" [ 0 1 0 -32 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 53
+{
+( -192 1280 192 ) ( -192 1281 192 ) ( -192 1280 193 ) "Do jogo/Chao 4 menor" [ 0 -1 0 0 ] [ 0 0 -1 -64 ] 0 1 1
+( -128 832 192 ) ( -128 832 193 ) ( -127 832 192 ) "Do jogo/Chao 4 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 0 1 1
+( -128 1280 256 ) ( -127 1280 256 ) ( -128 1281 256 ) "Do jogo/Chao 4 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 0 1408 288 ) ( 0 1409 288 ) ( 1 1408 288 ) "Do jogo/Chao 4 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 0 1856 320 ) ( 1 1856 320 ) ( 0 1856 321 ) "Do jogo/Chao 4 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 192 1408 320 ) ( 192 1408 321 ) ( 192 1409 320 ) "Do jogo/Chao 4 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+}
+// brush 54
+{
+( -192 576 192 ) ( -192 577 192 ) ( -192 576 193 ) "Do jogo/Chao 4 menor" [ 0 -1 0 -64 ] [ 0 0 -1 -64 ] 90 1 1
+( -128 384 192 ) ( -128 384 193 ) ( -127 384 192 ) "Do jogo/Chao 4 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+( -128 576 256 ) ( -127 576 256 ) ( -128 577 256 ) "Do jogo/Chao 4 menor" [ -1 0 0 0 ] [ 0 -1 0 -64 ] 180 1 1
+( 0 704 288 ) ( 0 705 288 ) ( 1 704 288 ) "Do jogo/Chao 4 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 0 768 320 ) ( 1 768 320 ) ( 0 768 321 ) "Do jogo/Chao 4 menor" [ -1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 192 704 320 ) ( 192 704 321 ) ( 192 705 320 ) "Do jogo/Chao 4 menor" [ 0 1 0 64 ] [ 0 0 -1 -64 ] 0 1 1
+}
+// brush 55
+{
+( -64 1856 192 ) ( -64 1856 128 ) ( -64 1984 128 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 128 1856 0 ) ( 128 1856 1 ) ( 129 1856 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -32 1856 128 ) ( 32 1856 128 ) ( 32 1984 128 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 320 1920 384 ) ( 320 1921 384 ) ( 321 1920 384 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 320 1920 64 ) ( 321 1920 64 ) ( 320 1920 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 64 1856 128 ) ( 64 1856 192 ) ( 64 1984 192 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 56
+{
+( 64 1856 128 ) ( 64 1984 192 ) ( 64 1856 192 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 128 1856 0 ) ( 128 1856 1 ) ( 129 1856 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 128 1856 0 ) ( 129 1856 0 ) ( 128 1857 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 320 1920 256 ) ( 320 1921 256 ) ( 321 1920 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 320 1920 64 ) ( 321 1920 64 ) ( 320 1920 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 192 1920 64 ) ( 192 1920 65 ) ( 192 1921 64 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 57
+{
+( -224 1408 0 ) ( -224 1409 0 ) ( -224 1408 1 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -256 832 0 ) ( -256 832 1 ) ( -255 832 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -256 1408 0 ) ( -255 1408 0 ) ( -256 1409 0 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 128 ] 0 1 1
+( -192 1664 256 ) ( -192 1665 256 ) ( -191 1664 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 128 ] 90 1 1
+( -192 1856 64 ) ( -191 1856 64 ) ( -192 1856 65 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -192 1664 64 ) ( -192 1664 65 ) ( -192 1665 64 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 58
+{
+( -64 768 192 ) ( -64 768 128 ) ( -64 896 128 ) "Do jogo/Parede 3 menor" [ 0 -1 0 -64 ] [ 0 0 -1 0 ] 270 1 1
+( 128 768 0 ) ( 128 768 1 ) ( 129 768 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -32 768 128 ) ( 32 768 128 ) ( 32 896 128 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 -64 ] 90 1 1
+( 320 832 256 ) ( 320 833 256 ) ( 321 832 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 180 1 1
+( 320 832 64 ) ( 321 832 64 ) ( 320 832 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 64 768 128 ) ( 64 768 192 ) ( 64 896 192 ) "Do jogo/Parede 3 menor" [ 0 1 0 64 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 59
+{
+( 64 768 128 ) ( 64 896 192 ) ( 64 768 192 ) "Do jogo/Parede 3 menor" [ 0 -1 0 -64 ] [ 0 0 -1 0 ] 90 1 1
+( 128 768 0 ) ( 128 768 1 ) ( 129 768 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 128 768 0 ) ( 129 768 0 ) ( 128 769 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 270 1 1
+( 320 832 256 ) ( 320 833 256 ) ( 321 832 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 0 1 1
+( 320 832 64 ) ( 321 832 64 ) ( 320 832 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 192 832 64 ) ( 192 832 65 ) ( 192 833 64 ) "Do jogo/Parede 3 menor" [ 0 1 0 64 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 60
+{
+( -192 768 0 ) ( -192 769 0 ) ( -192 768 1 ) "Do jogo/Parede 3 menor" [ 0 1 0 64 ] [ 0 0 -1 0 ] 0 1 1
+( 128 768 0 ) ( 128 768 1 ) ( 129 768 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 128 768 0 ) ( 129 768 0 ) ( 128 769 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 270 1 1
+( 320 832 256 ) ( 320 833 256 ) ( 321 832 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 0 1 1
+( 320 832 64 ) ( 321 832 64 ) ( 320 832 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -64 768 192 ) ( -64 896 128 ) ( -64 768 128 ) "Do jogo/Parede 3 menor" [ 0 1 0 64 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 61
+{
+( 192 1408 0 ) ( 192 1409 0 ) ( 192 1408 1 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 192 832 0 ) ( 192 832 1 ) ( 193 832 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 64 ] [ 0 0 -1 0 ] 0 1 1
+( 192 1408 0 ) ( 193 1408 0 ) ( 192 1409 0 ) "Do jogo/Parede 3 menor" [ -1 0 0 -64 ] [ 0 -1 0 128 ] 270 1 1
+( 256 1664 256 ) ( 256 1665 256 ) ( 257 1664 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 64 ] [ 0 -1 0 128 ] 0 1 1
+( 256 1856 64 ) ( 257 1856 64 ) ( 256 1856 65 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 224 1664 64 ) ( 224 1664 65 ) ( 224 1665 64 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 62
+{
+( -64 320 192 ) ( -64 320 128 ) ( -64 448 128 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 128 320 0 ) ( 128 320 1 ) ( 129 320 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -32 320 128 ) ( 32 320 128 ) ( 32 448 128 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 320 384 256 ) ( 320 385 256 ) ( 321 384 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 320 384 64 ) ( 321 384 64 ) ( 320 384 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 64 320 128 ) ( 64 320 192 ) ( 64 448 192 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 63
+{
+( 64 320 128 ) ( 64 448 192 ) ( 64 320 192 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 128 320 0 ) ( 128 320 1 ) ( 129 320 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 128 320 0 ) ( 129 320 0 ) ( 128 321 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 320 384 256 ) ( 320 385 256 ) ( 321 384 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 320 384 64 ) ( 321 384 64 ) ( 320 384 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 192 384 64 ) ( 192 384 65 ) ( 192 385 64 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 64
+{
+( -192 320 0 ) ( -192 321 0 ) ( -192 320 1 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 128 320 0 ) ( 128 320 1 ) ( 129 320 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 128 320 0 ) ( 129 320 0 ) ( 128 321 0 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 320 384 256 ) ( 320 385 256 ) ( 321 384 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 320 384 64 ) ( 321 384 64 ) ( 320 384 65 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( -64 320 192 ) ( -64 448 128 ) ( -64 320 128 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 65
+{
+( -192 1792 -128 ) ( -192 1793 -128 ) ( -192 1792 -127 ) "Do jogo/Chao 5 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -128 1600 -128 ) ( -128 1600 -127 ) ( -127 1600 -128 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( -128 1792 -64 ) ( -127 1792 -64 ) ( -128 1793 -64 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 0 1920 0 ) ( 0 1921 0 ) ( 1 1920 0 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 128 1856 0 ) ( -128 1856 128 ) ( -128 1856 0 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 192 1920 0 ) ( 192 1920 1 ) ( 192 1921 0 ) "Do jogo/Chao 5 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 66
+{
+( 192 3136 448 ) ( 192 3136 320 ) ( 192 3200 448 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+( 256 3136 448 ) ( 256 3136 320 ) ( 192 3136 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+( 192 3136 448 ) ( 192 3200 448 ) ( 256 3136 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 0 1 1
+( 256 3136 320 ) ( 256 3200 448 ) ( 192 3136 320 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -0.447213595499958 -0.894427190999916 -28.621704 ] 90 1 1
+( 256 3136 448 ) ( 256 3200 448 ) ( 256 3136 320 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+}
+// brush 67
+{
+( 192 3456 448 ) ( 192 3328 448 ) ( 192 3456 192 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+( 192 3456 192 ) ( 192 3328 448 ) ( 256 3456 192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0.447213595499958 -0.894427190999916 -28.621704 ] 90 1 1
+( 256 3456 448 ) ( 256 3328 448 ) ( 192 3456 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 0 1 1
+( 192 3456 192 ) ( 256 3456 192 ) ( 192 3456 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 0 1 1
+( 256 3456 448 ) ( 256 3456 192 ) ( 256 3328 448 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+}
+// brush 68
+{
+( 192 3072 192 ) ( 192 3136 192 ) ( 192 3072 448 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+( 192 3072 448 ) ( 256 3072 448 ) ( 192 3072 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 256 3072 192 ) ( 256 3136 192 ) ( 192 3072 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 270 1 1
+( 192 3072 448 ) ( 192 3136 448 ) ( 256 3072 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 0 1 1
+( 256 3136 192 ) ( 256 3136 448 ) ( 192 3136 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+( 256 3072 448 ) ( 256 3136 448 ) ( 256 3072 192 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -32 ] 90 1 1
+}
+// brush 69
+{
+( 0 3472 384 ) ( 0 3472 256 ) ( 0 3600 256 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 -1 1
+( -64 3472 384 ) ( -64 3472 385 ) ( -63 3472 384 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 -1 1
+( -64 3456 192 ) ( -63 3456 192 ) ( -64 3457 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 90 -1 1
+( 64 3584 320 ) ( 64 3585 320 ) ( 65 3584 320 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 270 -1 1
+( 64 3504 448 ) ( 65 3504 448 ) ( 64 3504 449 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 -1 1
+( 64 3584 448 ) ( 64 3584 449 ) ( 64 3585 448 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 -1 1
+}
+// brush 70
+{
+( -64 3456 384 ) ( -64 3457 384 ) ( -64 3456 385 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( -64 3472 384 ) ( -64 3472 385 ) ( -63 3472 384 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( -64 3456 192 ) ( -63 3456 192 ) ( -64 3457 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 90 1 1
+( 64 3584 320 ) ( 64 3585 320 ) ( 65 3584 320 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 270 1 1
+( 64 3504 448 ) ( 65 3504 448 ) ( 64 3504 449 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 0 3472 384 ) ( 0 3600 256 ) ( 0 3472 256 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+}
+// brush 71
+{
+( 64 3456 320 ) ( 64 3584 384 ) ( 64 3456 384 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 128 3456 192 ) ( 128 3456 193 ) ( 129 3456 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 128 3456 192 ) ( 129 3456 192 ) ( 128 3457 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 90 1 1
+( 320 3520 448 ) ( 320 3521 448 ) ( 321 3520 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 180 1 1
+( 320 3520 256 ) ( 321 3520 256 ) ( 320 3520 257 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 192 3520 256 ) ( 192 3520 257 ) ( 192 3521 256 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+}
+// brush 72
+{
+( 64 3456 320 ) ( 64 3584 384 ) ( 64 3456 384 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 128 3456 192 ) ( 128 3456 193 ) ( 129 3456 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 128 3456 192 ) ( 129 3456 192 ) ( 128 3457 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 90 1 1
+( 320 3520 448 ) ( 320 3521 448 ) ( 321 3520 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 180 1 1
+( 320 3520 256 ) ( 321 3520 256 ) ( 320 3520 257 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 192 3520 256 ) ( 192 3520 257 ) ( 192 3521 256 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+}
+// brush 73
+{
+( -64 3456 384 ) ( -64 3457 384 ) ( -64 3456 385 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( -64 3472 384 ) ( -64 3472 385 ) ( -63 3472 384 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( -64 3456 192 ) ( -63 3456 192 ) ( -64 3457 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 90 1 1
+( 64 3584 320 ) ( 64 3585 320 ) ( 65 3584 320 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 270 1 1
+( 64 3504 448 ) ( 65 3504 448 ) ( 64 3504 449 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 0 3472 384 ) ( 0 3600 256 ) ( 0 3472 256 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+}
+// brush 74
+{
+( 0 3472 384 ) ( 0 3472 256 ) ( 0 3600 256 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 -1 1
+( -64 3472 384 ) ( -64 3472 385 ) ( -63 3472 384 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 -1 1
+( -64 3456 192 ) ( -63 3456 192 ) ( -64 3457 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 90 -1 1
+( 64 3584 320 ) ( 64 3585 320 ) ( 65 3584 320 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 270 -1 1
+( 64 3504 448 ) ( 65 3504 448 ) ( 64 3504 449 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 -1 1
+( 64 3584 448 ) ( 64 3584 449 ) ( 64 3585 448 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 -1 1
+}
+// brush 75
+{
+( 64 3456 320 ) ( 64 3584 384 ) ( 64 3456 384 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 128 3456 192 ) ( 128 3456 193 ) ( 129 3456 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 128 3456 192 ) ( 129 3456 192 ) ( 128 3457 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 90 1 1
+( 320 3520 448 ) ( 320 3521 448 ) ( 321 3520 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 180 1 1
+( 320 3520 256 ) ( 321 3520 256 ) ( 320 3520 257 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 192 3520 256 ) ( 192 3520 257 ) ( 192 3521 256 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+}
+// brush 76
+{
+( -64 3456 384 ) ( -64 3456 320 ) ( -64 3584 320 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 128 3456 192 ) ( 128 3456 193 ) ( 129 3456 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( -32 3456 320 ) ( 32 3456 320 ) ( 32 3584 320 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 180 1 1
+( 320 3520 448 ) ( 320 3521 448 ) ( 321 3520 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 180 1 1
+( 320 3520 256 ) ( 321 3520 256 ) ( 320 3520 257 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 64 3456 320 ) ( 64 3456 384 ) ( 64 3584 384 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+}
+// brush 77
+{
+( -192 3456 192 ) ( -192 3457 192 ) ( -192 3456 193 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 128 3456 192 ) ( 128 3456 193 ) ( 129 3456 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 128 3456 192 ) ( 129 3456 192 ) ( 128 3457 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 90 1 1
+( 320 3520 448 ) ( 320 3521 448 ) ( 321 3520 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 180 1 1
+( 320 3520 256 ) ( 321 3520 256 ) ( 320 3520 257 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( -64 3456 384 ) ( -64 3584 320 ) ( -64 3456 320 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+}
+// brush 78
+{
+( -192 3264 384 ) ( -192 3265 384 ) ( -192 3264 385 ) "Do jogo/Chao 4 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -128 3072 384 ) ( -128 3072 385 ) ( -127 3072 384 ) "Do jogo/Chao 4 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( -128 3264 448 ) ( -127 3264 448 ) ( -128 3265 448 ) "Do jogo/Chao 4 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 0 3392 512 ) ( 0 3393 512 ) ( 1 3392 512 ) "Do jogo/Chao 4 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 0 3456 512 ) ( 1 3456 512 ) ( 0 3456 513 ) "Do jogo/Chao 4 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 192 3392 512 ) ( 192 3392 513 ) ( 192 3393 512 ) "Do jogo/Chao 4 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 79
+{
+( -256 3392 192 ) ( -256 3393 192 ) ( -256 3392 193 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( -256 3072 192 ) ( -256 3072 193 ) ( -255 3072 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( -256 3392 192 ) ( -255 3392 192 ) ( -256 3393 192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 64 ] 270 1 1
+( -192 3648 448 ) ( -192 3649 448 ) ( -191 3648 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 64 ] 0 1 1
+( -192 3456 256 ) ( -191 3456 256 ) ( -192 3456 257 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( -192 3648 256 ) ( -192 3648 257 ) ( -192 3649 256 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+}
+// brush 80
+{
+( -192 -128 -128 ) ( -192 -127 -128 ) ( -192 -128 -127 ) "Do jogo/Chao 5 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -128 -64 -128 ) ( -128 -64 -127 ) ( -127 -64 -128 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -128 -128 -32 ) ( -127 -128 -32 ) ( -128 -127 -32 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 0 0 0 ) ( 0 1 0 ) ( 1 0 0 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 0 1152 0 ) ( 1 1152 0 ) ( 0 1152 1 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 192 0 0 ) ( 192 0 1 ) ( 192 1 0 ) "Do jogo/Chao 5 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 81
+{
+( -64 1792 -128 ) ( -64 1793 -128 ) ( -64 1792 -127 ) "Do jogo/Chao 5 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 128 1856 0 ) ( -128 1856 0 ) ( -128 1856 128 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( -128 1792 -64 ) ( -127 1792 -64 ) ( -128 1793 -64 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 0 1920 0 ) ( 0 1921 0 ) ( 1 1920 0 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 0 2304 0 ) ( 1 2304 0 ) ( 0 2304 1 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 64 1920 0 ) ( 64 1920 1 ) ( 64 1921 0 ) "Do jogo/Chao 5 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 82
+{
+( -64 768 192 ) ( -64 768 128 ) ( -64 896 128 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ -0 -0 -1 0 ] 0 1 1
+( 128 768 0 ) ( 128 768 1 ) ( 129 768 0 ) "Do jogo/Parede 3 menor" [ 1 0 -0 0 ] [ 0 -0 -1 0 ] 0 1 1
+( -32 768 128 ) ( 32 768 128 ) ( 32 896 128 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ -0 -1 -0 0 ] 0 1 1
+( 320 832 256 ) ( 320 833 256 ) ( 321 832 256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 320 832 64 ) ( 321 832 64 ) ( 320 832 65 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 64 768 128 ) ( 64 768 192 ) ( 64 896 192 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 83
+{
+( -128 2304 448 ) ( -128 2496 192 ) ( -128 2496 448 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 64 ] 0 1 1
+( -64 2304 448 ) ( -128 2304 192 ) ( -128 2304 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 64 ] 0 1 1
+( -64 2496 192 ) ( -128 2304 192 ) ( -64 2304 192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( -64 2496 384 ) ( -128 2304 384 ) ( -128 2496 384 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( -64 2560 448 ) ( -128 2560 192 ) ( -64 2560 192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 64 ] 90 1 1
+( -64 2496 448 ) ( -64 2304 192 ) ( -64 2304 448 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 64 ] 0 1 1
+}
+// brush 84
+{
+( 64 2304 448 ) ( 64 2496 192 ) ( 64 2496 448 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 128 2304 448 ) ( 64 2304 192 ) ( 64 2304 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 128 2496 192 ) ( 64 2304 192 ) ( 128 2304 192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 128 2496 384 ) ( 64 2304 384 ) ( 64 2496 384 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 128 2560 448 ) ( 64 2560 192 ) ( 128 2560 192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+( 128 2496 448 ) ( 128 2304 192 ) ( 128 2304 448 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+}
+// brush 85
+{
+( -64 2304 -64 ) ( -64 2368 -128 ) ( -64 2368 -64 ) "Do jogo/Parede 2 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 320 2304 -64 ) ( -320 2304 -128 ) ( -320 2304 -64 ) "Do jogo/Parede 2 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 320 2368 0 ) ( -320 2304 0 ) ( 320 2304 0 ) "Do jogo/Parede 2 menor" [ -1 0 0 0 ] [ 0 -1 0 -64 ] 270 1 1
+( 320 2368 128 ) ( -320 2304 128 ) ( -320 2368 128 ) "Do jogo/Parede 2 menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 270 1 1
+( 320 2368 -64 ) ( -320 2368 -128 ) ( 320 2368 -128 ) "Do jogo/Parede 2 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 64 2368 -64 ) ( 64 2304 -128 ) ( 64 2304 -64 ) "Do jogo/Parede 2 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 86
+{
+( -192 2624 192 ) ( -192 2688 128 ) ( -192 2688 192 ) "Do jogo/Chao 5 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 192 2624 192 ) ( -192 2624 128 ) ( -192 2624 192 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 192 2688 128 ) ( -192 2624 128 ) ( 192 2624 128 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 192 2688 192 ) ( -192 2624 192 ) ( -192 2688 192 ) "Do jogo/Chao 5 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 192 3488 192 ) ( -192 3488 128 ) ( 192 3488 128 ) "Do jogo/Chao 5 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 192 2688 192 ) ( 192 2624 128 ) ( 192 2624 192 ) "Do jogo/Chao 5 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 87
+{
+( -64 3008 384 ) ( -64 3008 320 ) ( -64 3136 320 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 128 3008 192 ) ( 128 3008 193 ) ( 129 3008 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( -32 3008 320 ) ( 32 3008 320 ) ( 32 3136 320 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 320 3072 448 ) ( 320 3073 448 ) ( 321 3072 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 320 3072 256 ) ( 321 3072 256 ) ( 320 3072 257 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 64 3008 320 ) ( 64 3008 384 ) ( 64 3136 384 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+}
+// brush 88
+{
+( -192 3008 192 ) ( -192 3009 192 ) ( -192 3008 193 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 128 3008 192 ) ( 128 3008 193 ) ( 129 3008 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 128 3008 192 ) ( 129 3008 192 ) ( 128 3009 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 320 3072 448 ) ( 320 3073 448 ) ( 321 3072 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 320 3072 256 ) ( 321 3072 256 ) ( 320 3072 257 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( -64 3008 384 ) ( -64 3136 320 ) ( -64 3008 320 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+}
+// brush 89
+{
+( 64 3008 320 ) ( 64 3136 384 ) ( 64 3008 384 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 128 3008 192 ) ( 128 3008 193 ) ( 129 3008 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 128 3008 192 ) ( 129 3008 192 ) ( 128 3009 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 320 3072 448 ) ( 320 3073 448 ) ( 321 3072 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 320 3072 256 ) ( 321 3072 256 ) ( 320 3072 257 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 192 3072 256 ) ( 192 3072 257 ) ( 192 3073 256 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+}
+// brush 90
+{
+( -192 2816 384 ) ( -192 2817 384 ) ( -192 2816 385 ) "Do jogo/Chao 4 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -128 2624 384 ) ( -128 2624 385 ) ( -127 2624 384 ) "Do jogo/Chao 4 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( -128 2816 448 ) ( -127 2816 448 ) ( -128 2817 448 ) "Do jogo/Chao 4 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 0 2944 512 ) ( 0 2945 512 ) ( 1 2944 512 ) "Do jogo/Chao 4 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 0 3008 512 ) ( 1 3008 512 ) ( 0 3008 513 ) "Do jogo/Chao 4 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 192 2944 512 ) ( 192 2944 513 ) ( 192 2945 512 ) "Do jogo/Chao 4 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 91
+{
+( 192 3008 192 ) ( 192 3009 192 ) ( 192 3008 193 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( 192 2624 192 ) ( 192 2624 193 ) ( 193 2624 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 192 3008 192 ) ( 193 3008 192 ) ( 192 3009 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 320 3200 448 ) ( 320 3201 448 ) ( 321 3200 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 320 3008 256 ) ( 321 3008 256 ) ( 320 3008 257 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 180 1 1
+( 256 3200 256 ) ( 256 3200 257 ) ( 256 3201 256 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+}
+// brush 92
+{
+( -256 2944 192 ) ( -256 2945 192 ) ( -256 2944 193 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( -256 2624 192 ) ( -256 2624 193 ) ( -255 2624 192 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( -256 2944 192 ) ( -255 2944 192 ) ( -256 2945 192 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( -192 3200 448 ) ( -192 3201 448 ) ( -191 3200 448 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( -192 3008 256 ) ( -191 3008 256 ) ( -192 3008 257 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( -192 3200 256 ) ( -192 3200 257 ) ( -192 3201 256 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+}
+// brush 93
+{
+( -64 2112 320 ) ( -64 2113 320 ) ( -64 2112 321 ) "Do jogo/Chao 4 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -128 1920 320 ) ( -128 1920 321 ) ( -127 1920 320 ) "Do jogo/Chao 4 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( -128 2112 384 ) ( -127 2112 384 ) ( -128 2113 384 ) "Do jogo/Chao 4 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 0 2240 448 ) ( 0 2241 448 ) ( 1 2240 448 ) "Do jogo/Chao 4 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 0 2560 448 ) ( 1 2560 448 ) ( 0 2560 449 ) "Do jogo/Chao 4 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 64 2240 448 ) ( 64 2240 449 ) ( 64 2241 448 ) "Do jogo/Chao 4 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 94
+{
+( 4032 3776 -192 ) ( 4032 3840 -384 ) ( 4032 3840 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 4032 3360 -384 ) ( 4032 3360 -176 ) ( 4160 3360 -176 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 4352 3840 -384 ) ( 4032 3776 -384 ) ( 4352 3776 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 4352 3840 128 ) ( 4032 3776 128 ) ( 4032 3840 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 4352 3840 -192 ) ( 4032 3840 -384 ) ( 4352 3840 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 4096 3840 -192 ) ( 4096 3776 -384 ) ( 4096 3776 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 95
+{
+( 4032 3776 -192 ) ( 4032 3840 -384 ) ( 4032 3840 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 4352 2688 -192 ) ( 4032 2688 -384 ) ( 4032 2688 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4352 3840 -384 ) ( 4032 3776 -384 ) ( 4352 3776 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 4352 3840 128 ) ( 4032 3776 128 ) ( 4032 3840 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 4032 3104 -384 ) ( 4160 3104 -224 ) ( 4032 3104 -224 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 4096 3840 -192 ) ( 4096 3776 -384 ) ( 4096 3776 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 96
+{
+( 4032 3776 -192 ) ( 4032 3840 -384 ) ( 4032 3840 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 4032 3136 -384 ) ( 4032 3136 -224 ) ( 4160 3136 -224 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4032 3328 -224 ) ( 4032 3200 -224 ) ( 4160 3200 -224 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 4352 3840 128 ) ( 4032 3776 128 ) ( 4032 3840 128 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 4032 3328 -384 ) ( 4160 3328 -176 ) ( 4032 3328 -176 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 4096 3840 -192 ) ( 4096 3776 -384 ) ( 4096 3776 -192 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 97
+{
+( 4032 3136 -384 ) ( 4032 3328 -448 ) ( 4032 3328 -384 ) "Do jogo/Parede teste" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4272 3136 -384 ) ( 4032 3136 -448 ) ( 4032 3136 -384 ) "Do jogo/Parede teste" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4272 3328 -416 ) ( 4032 3136 -416 ) ( 4272 3136 -416 ) "Do jogo/Parede teste" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 4272 3328 -384 ) ( 4032 3136 -384 ) ( 4032 3328 -384 ) "Do jogo/Parede teste" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 4272 3328 -384 ) ( 4032 3328 -448 ) ( 4272 3328 -448 ) "Do jogo/Parede teste" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4272 3328 -384 ) ( 4272 3136 -448 ) ( 4272 3136 -384 ) "Do jogo/Parede teste" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 98
+{
+( 4032 3328 -256 ) ( 4032 3392 -384 ) ( 4032 3392 -256 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 4272 3328 -256 ) ( 4096 3328 -384 ) ( 4096 3328 -256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4272 3392 -384 ) ( 4096 3328 -384 ) ( 4272 3328 -384 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 4272 3392 -256 ) ( 4096 3328 -256 ) ( 4096 3392 -256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 4272 3360 -256 ) ( 4096 3360 -384 ) ( 4272 3360 -384 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 4272 3392 -256 ) ( 4272 3328 -384 ) ( 4272 3328 -256 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 99
+{
+( 4032 3104 -256 ) ( 4032 3136 -384 ) ( 4032 3136 -256 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 4256 3104 -256 ) ( 4096 3104 -384 ) ( 4096 3104 -256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4256 3136 -384 ) ( 4096 3104 -384 ) ( 4256 3104 -384 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 4256 3136 -256 ) ( 4096 3104 -256 ) ( 4096 3136 -256 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 4256 3136 -256 ) ( 4096 3136 -384 ) ( 4256 3136 -384 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4272 3136 -256 ) ( 4272 3104 -384 ) ( 4272 3104 -256 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 100
+{
+( 4032 3136 -224 ) ( 4032 3328 -288 ) ( 4032 3328 -224 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 32 ] 0 1 1
+( 4272 3136 -224 ) ( 4032 3136 -288 ) ( 4032 3136 -224 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 0 -1 32 ] 0 1 1
+( 4272 3328 -256 ) ( 4032 3136 -256 ) ( 4272 3136 -256 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 4272 3328 -224 ) ( 4032 3136 -224 ) ( 4032 3328 -224 ) "Do jogo/Parede 3 menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 4272 3328 -224 ) ( 4032 3328 -288 ) ( 4272 3328 -288 ) "Do jogo/Parede 3 menor" [ -1 0 0 0 ] [ 0 0 -1 32 ] 0 1 1
+( 4272 3328 -224 ) ( 4272 3136 -288 ) ( 4272 3136 -224 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 32 ] 0 1 1
+}
+// brush 101
+{
+( 4272 3136 -384 ) ( 4272 3328 -448 ) ( 4272 3328 -384 ) "Do jogo/Parede 3 menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 4512 3136 -384 ) ( 4272 3136 -448 ) ( 4272 3136 -384 ) "Do jogo/Parede 3 menor" [ 1 0 0 16 ] [ 0 0 -1 0 ] 90 1 1
+( 4512 3328 -384 ) ( 4272 3136 -384 ) ( 4512 3136 -384 ) "Do jogo/Parede 3 menor" [ -1 0 0 -16 ] [ 0 -1 0 0 ] 90 1 1
+( 4512 3328 -256 ) ( 4272 3136 -256 ) ( 4272 3328 -256 ) "Do jogo/Parede 3 menor" [ 1 0 0 16 ] [ 0 -1 0 0 ] 180 1 1
+( 4512 3328 -384 ) ( 4272 3328 -448 ) ( 4512 3328 -448 ) "Do jogo/Parede 3 menor" [ -1 0 0 -16 ] [ 0 0 -1 0 ] 90 1 1
+( 4304 3328 -384 ) ( 4304 3136 -448 ) ( 4304 3136 -384 ) "Do jogo/Parede 3 menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+// brush 102
+{
+( 4032 3104 128 ) ( 4032 3136 -224 ) ( 4032 3136 128 ) "Do jogo/Parede teste 2" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4096 3104 128 ) ( 4032 3104 -224 ) ( 4032 3104 128 ) "Do jogo/Parede teste 2" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4096 3136 -256 ) ( 4032 3104 -256 ) ( 4096 3104 -256 ) "Do jogo/Parede teste 2" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 4096 3136 128 ) ( 4032 3104 128 ) ( 4032 3136 128 ) "Do jogo/Parede teste 2" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 4096 3136 128 ) ( 4032 3136 -224 ) ( 4096 3136 -224 ) "Do jogo/Parede teste 2" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4096 3136 128 ) ( 4096 3104 -224 ) ( 4096 3104 128 ) "Do jogo/Parede teste 2" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 103
+{
+( 4032 3328 128 ) ( 4032 3360 -224 ) ( 4032 3360 128 ) "Do jogo/Parede teste 2" [ 0 -1 0 32 ] [ 0 0 -1 0 ] 180 1 1
+( 4096 3328 128 ) ( 4032 3328 -224 ) ( 4032 3328 128 ) "Do jogo/Parede teste 2" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 4096 3360 -256 ) ( 4032 3328 -256 ) ( 4096 3328 -256 ) "Do jogo/Parede teste 2" [ -1 0 0 0 ] [ 0 -1 0 96 ] 90 1 1
+( 4096 3360 128 ) ( 4032 3328 128 ) ( 4032 3360 128 ) "Do jogo/Parede teste 2" [ 1 0 0 0 ] [ 0 -1 0 96 ] 180 1 1
+( 4096 3360 128 ) ( 4032 3360 -224 ) ( 4096 3360 -224 ) "Do jogo/Parede teste 2" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 4096 3360 128 ) ( 4096 3328 -224 ) ( 4096 3328 128 ) "Do jogo/Parede teste 2" [ 0 1 0 -32 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 104
+{
+( 4240 3200 -320 ) ( 4240 3264 -384 ) ( 4240 3264 -320 ) "Level Eleven Games Sci-Fi Texture Pack v1/Vent-001_Base-004" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 4272 3200 -320 ) ( 4256 3200 -384 ) ( 4256 3200 -320 ) "Level Eleven Games Sci-Fi Texture Pack v1/Vent-001_Base-004" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4272 3264 -384 ) ( 4256 3200 -384 ) ( 4272 3200 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Vent-001_Base-004" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 4272 3264 -320 ) ( 4256 3200 -320 ) ( 4256 3264 -320 ) "Level Eleven Games Sci-Fi Texture Pack v1/Vent-001_Base-004" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 4272 3264 -320 ) ( 4256 3264 -384 ) ( 4272 3264 -384 ) "Level Eleven Games Sci-Fi Texture Pack v1/Vent-001_Base-004" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 4272 3264 -320 ) ( 4272 3200 -384 ) ( 4272 3200 -320 ) "Level Eleven Games Sci-Fi Texture Pack v1/Vent-001_Base-004" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+}
+// entity 1
+{
+"classname" "func_porta"
+"direita" "1"
+// brush 0
+{
+( 0 336 192 ) ( 0 336 64 ) ( 0 464 64 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 -1 1
+( -64 336 192 ) ( -64 336 193 ) ( -63 336 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 -1 1
+( -64 320 0 ) ( -63 320 0 ) ( -64 321 0 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 -1 1
+( 64 448 128 ) ( 64 449 128 ) ( 65 448 128 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 -1 1
+( 64 368 256 ) ( 65 368 256 ) ( 64 368 257 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 -1 1
+( 64 448 256 ) ( 64 448 257 ) ( 64 449 256 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 -1 1
+}
+}
+// entity 2
+{
+"classname" "func_porta"
+"direita" "0"
+// brush 0
+{
+( -64 320 192 ) ( -64 321 192 ) ( -64 320 193 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -64 336 192 ) ( -64 336 193 ) ( -63 336 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -64 320 0 ) ( -63 320 0 ) ( -64 321 0 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 64 448 128 ) ( 64 449 128 ) ( 65 448 128 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 64 368 256 ) ( 65 368 256 ) ( 64 368 257 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 0 336 192 ) ( 0 464 64 ) ( 0 336 64 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+}
+// entity 3
+{
+"classname" "func_porta"
+"direita" "0"
+// brush 0
+{
+( -64 768 192 ) ( -64 769 192 ) ( -64 768 193 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -64 784 192 ) ( -64 784 193 ) ( -63 784 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( -64 768 0 ) ( -63 768 0 ) ( -64 769 0 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 -128 ] 270 1 1
+( 64 896 128 ) ( 64 897 128 ) ( 65 896 128 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 -128 ] 270 1 1
+( 64 816 256 ) ( 65 816 256 ) ( 64 816 257 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 0 784 192 ) ( 0 912 64 ) ( 0 784 64 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 90 1 1
+}
+}
+// entity 4
+{
+"classname" "func_porta"
+"direita" "1"
+// brush 0
+{
+( 0 784 192 ) ( 0 784 64 ) ( 0 912 64 ) "Do jogo/Porta menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 -1 1
+( -64 784 192 ) ( -64 784 193 ) ( -63 784 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 270 -1 1
+( -64 768 0 ) ( -63 768 0 ) ( -64 769 0 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 -128 ] 90 -1 1
+( 64 896 128 ) ( 64 897 128 ) ( 65 896 128 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 -128 ] 90 -1 1
+( 64 816 256 ) ( 65 816 256 ) ( 64 816 257 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 -1 1
+( 64 896 256 ) ( 64 896 257 ) ( 64 897 256 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 -1 1
+}
+}
+// entity 5
+{
+"classname" "func_porta"
+"direita" "1"
+// brush 0
+{
+( 0 1872 192 ) ( 0 1872 64 ) ( 0 2000 64 ) "Do jogo/Porta menor" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 -1 1
+( -64 1872 192 ) ( -64 1872 193 ) ( -63 1872 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 -1 1
+( -64 1856 0 ) ( -63 1856 0 ) ( -64 1857 0 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 180 -1 1
+( 64 1984 128 ) ( 64 1985 128 ) ( 65 1984 128 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 270 -1 1
+( 64 1904 256 ) ( 65 1904 256 ) ( 64 1904 257 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 -1 1
+( 64 1984 256 ) ( 64 1984 257 ) ( 64 1985 256 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 -1 1
+}
+}
+// entity 6
+{
+"classname" "func_porta"
+// brush 0
+{
+( -64 1856 192 ) ( -64 1857 192 ) ( -64 1856 193 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -64 1872 192 ) ( -64 1872 193 ) ( -63 1872 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -64 1856 0 ) ( -63 1856 0 ) ( -64 1857 0 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 0 1 1
+( 64 1984 128 ) ( 64 1985 128 ) ( 65 1984 128 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 -64 ] 90 1 1
+( 64 1904 256 ) ( 65 1904 256 ) ( 64 1904 257 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 0 1872 192 ) ( 0 2000 64 ) ( 0 1872 64 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+}
+// entity 7
+{
+"classname" "func_porta"
+"direita" "1"
+// brush 0
+{
+( 0 2576 384 ) ( 0 2576 256 ) ( 0 2704 256 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 -1 1
+( -64 2576 384 ) ( -64 2576 385 ) ( -63 2576 384 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 -1 1
+( -64 2560 192 ) ( -63 2560 192 ) ( -64 2561 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 -1 1
+( 64 2688 320 ) ( 64 2689 320 ) ( 65 2688 320 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 -1 1
+( 64 2608 448 ) ( 65 2608 448 ) ( 64 2608 449 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 -1 1
+( 64 2688 448 ) ( 64 2688 449 ) ( 64 2689 448 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 -1 1
+}
+}
+// entity 8
+{
+"classname" "func_porta"
+// brush 0
+{
+( -64 2560 384 ) ( -64 2561 384 ) ( -64 2560 385 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( -64 2576 384 ) ( -64 2576 385 ) ( -63 2576 384 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( -64 2560 192 ) ( -63 2560 192 ) ( -64 2561 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 64 2688 320 ) ( 64 2689 320 ) ( 65 2688 320 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 64 2608 448 ) ( 65 2608 448 ) ( 64 2608 449 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 0 2576 384 ) ( 0 2704 256 ) ( 0 2576 256 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+}
+}
+// entity 9
+{
+"classname" "func_porta"
+"direita" "1"
+// brush 0
+{
+( 0 3024 384 ) ( 0 3024 256 ) ( 0 3152 256 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 -1 1
+( -64 3024 384 ) ( -64 3024 385 ) ( -63 3024 384 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 -1 1
+( -64 3008 192 ) ( -63 3008 192 ) ( -64 3009 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 -1 1
+( 64 3136 320 ) ( 64 3137 320 ) ( 65 3136 320 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 -1 1
+( 64 3056 448 ) ( 65 3056 448 ) ( 64 3056 449 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 -1 1
+( 64 3136 448 ) ( 64 3136 449 ) ( 64 3137 448 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 -1 1
+}
+}
+// entity 10
+{
+"classname" "func_porta"
+// brush 0
+{
+( -64 3008 384 ) ( -64 3009 384 ) ( -64 3008 385 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( -64 3024 384 ) ( -64 3024 385 ) ( -63 3024 384 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+( -64 3008 192 ) ( -63 3008 192 ) ( -64 3009 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 64 3136 320 ) ( 64 3137 320 ) ( 65 3136 320 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 64 3056 448 ) ( 65 3056 448 ) ( 64 3056 449 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 1 1
+( 0 3024 384 ) ( 0 3152 256 ) ( 0 3024 256 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 1 1
+}
+}
+// entity 11
+{
+"classname" "func_porta"
+"direita" "1"
+// brush 0
+{
+( 0 3024 384 ) ( 0 3024 256 ) ( 0 3152 256 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 270 -1 1
+( -64 3024 384 ) ( -64 3024 385 ) ( -63 3024 384 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 90 -1 1
+( -64 3008 192 ) ( -63 3008 192 ) ( -64 3009 192 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 -1 1
+( 64 3136 320 ) ( 64 3137 320 ) ( 65 3136 320 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 -1 0 0 ] 90 -1 1
+( 64 3056 448 ) ( 65 3056 448 ) ( 64 3056 449 ) "Do jogo/Porta menor" [ 1 0 0 0 ] [ 0 0 -1 -64 ] 270 -1 1
+( 64 3136 448 ) ( 64 3136 449 ) ( 64 3137 448 ) "Do jogo/Porta menor" [ 0 1 0 0 ] [ 0 0 -1 -64 ] 90 -1 1
+}
+}
+// entity 12
+{
+"classname" "func_inimigo"
+"origin" "3678 3451 -358"
+}
+// entity 13
+{
+"classname" "func_inimigo"
+"origin" "3710 2963 -358"
+}
+// entity 14
+{
+"classname" "func_player"
+"origin" "55.7883 96.1822 13"
+}
+// entity 15
+{
+"classname" "func_light"
+"origin" "-8 648 136"
+}
+// entity 16
+{
+"classname" "func_light"
+"origin" "-56 440 152"
+}
+// entity 17
+{
+"classname" "func_light"
+"origin" "8 120 136"
+}
+// entity 18
+{
+"classname" "func_light"
+"origin" "776 3256 296"
+}
+// entity 19
+{
+"classname" "func_light"
+"origin" "2568 3128 -232"
+}
+// entity 20
+{
+"classname" "func_light"
+"origin" "8 1288 88"
+}
+// entity 21
+{
+"classname" "func_light"
+"origin" "-8 2792 296"
+}
+// entity 22
+{
+"classname" "func_light"
+"origin" "-8 2248 232"
+}

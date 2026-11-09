@@ -6,13 +6,14 @@
 
 [resource]
 script = ExtResource("2_q0jlq")
+target_map_editor = 1
 generate_size_property = true
 scene_file = ExtResource("2_xlt7a")
-classname = "func_"
+classname = "func_inimigo"
 meta_properties = Dictionary[String, Variant]({
 "color": Color(0.8, 0.8, 0.8, 1),
 "model": "{\"path\": \"trenchbroom/models/func_inimigo.glb\", \"scale\": 32.0 }",
-"size": AABB(0, 0, -1, 0, 0, 1),
+"size": AABB(-14, -11, -26, 4, 13, 40),
 "studio": "\"trenchbroom/models/func_.glb\""
 })
 metadata/_custom_type_script = "uid://ldfqjtq0br35"

@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://eigorv4s2faf"]
+
+[ext_resource type="Texture2D" uid="uid://gey08hxie7h8" path="res://trenchbroom/textures/Do jogo/Parede teste 2.png" id="1_bhrrm"]
+
+[resource]
+albedo_texture = ExtResource("1_bhrrm")
+metallic_specular = 0.0
+texture_filter = 2
