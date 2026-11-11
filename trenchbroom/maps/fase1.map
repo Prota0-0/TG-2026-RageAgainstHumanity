@@ -1,6 +1,6 @@
 // Game: RAH
 // Format: Valve
-// Generator: TrenchBroom 2026.2 (Build v2026.2 Release Win64)
+// Generator: TrenchBroom 2026.2 (Build v2026.2 Release Linux)
 // entity 0
 {
 "mapversion" "220"
@@ -1627,6 +1627,25 @@
 ( 832 3840 272 ) ( 833 3840 272 ) ( 832 3840 273 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
 ( 832 3840 272 ) ( 832 3840 273 ) ( 832 3841 272 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
 }
+// brush 180
+{
+( -512 5824 272 ) ( -512 6208 256 ) ( -512 6208 272 ) "Do jogo/Parede teste" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -96 5824 272 ) ( -512 5824 256 ) ( -512 5824 272 ) "Do jogo/Parede teste" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -64 6208 256 ) ( -96 5824 256 ) ( -64 5840 256 ) "Do jogo/Parede teste" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( -64 6208 272 ) ( -512 5824 272 ) ( -512 6208 272 ) "Do jogo/Parede teste" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( -64 6208 272 ) ( -512 6208 256 ) ( -64 6208 256 ) "Do jogo/Parede teste" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -64 5840 272 ) ( -96 5824 256 ) ( -96 5824 272 ) "Do jogo/Parede teste" [ 0.894427190999916 0.447213595499958 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -64 6208 272 ) ( -64 5840 256 ) ( -64 5840 272 ) "Do jogo/Parede teste" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 181
+{
+( -304 6000 320 ) ( -304 6032 288 ) ( -304 6032 320 ) "Level Eleven Games Sci-Fi Texture Pack v1/Metal-Panel-002_Section-001-2" [ 0 -1 0 32 ] [ 0 0 -1 16 ] 90 1 1
+( -272 6000 320 ) ( -304 6000 288 ) ( -304 6000 320 ) "Level Eleven Games Sci-Fi Texture Pack v1/Metal-Panel-002_Section-001-2" [ 1 0 0 0 ] [ 0 0 -1 16 ] 90 1 1
+( -272 6032 272 ) ( -304 6000 272 ) ( -272 6000 272 ) "Level Eleven Games Sci-Fi Texture Pack v1/Metal-Panel-002_Section-001-2" [ -1 0 0 0 ] [ 0 -1 0 32 ] 0 1 1
+( -272 6032 352 ) ( -304 6000 352 ) ( -304 6032 352 ) "Level Eleven Games Sci-Fi Texture Pack v1/Metal-Panel-002_Section-001-2" [ 1 0 0 0 ] [ 0 -1 0 32 ] 180 1 1
+( -272 6032 320 ) ( -304 6032 288 ) ( -272 6032 288 ) "Level Eleven Games Sci-Fi Texture Pack v1/Metal-Panel-002_Section-001-2" [ -1 0 0 0 ] [ 0 0 -1 16 ] 90 1 1
+( -272 6032 320 ) ( -272 6000 288 ) ( -272 6000 320 ) "Level Eleven Games Sci-Fi Texture Pack v1/Metal-Panel-002_Section-001-2" [ 0 1 0 -32 ] [ 0 0 -1 16 ] 90 1 1
+}
 }
 // entity 1
 {
@@ -1636,393 +1655,256 @@
 // entity 2
 {
 "classname" "func_"
-"origin" "16 432 1"
-}
-// entity 3
-{
-"classname" "func_"
-"origin" "-800 2112 193"
-}
-// entity 4
-{
-"classname" "func_"
-"origin" "-800 2256 193"
-}
-// entity 5
-{
-"classname" "func_"
-"origin" "-800 2400 193"
-}
-// entity 6
-{
-"classname" "func_"
-"origin" "-624 3136 193"
-}
-// entity 7
-{
-"classname" "func_"
-"origin" "-832 3136 193"
-}
-// entity 8
-{
-"classname" "func_"
-"origin" "-432 3136 193"
-}
-// entity 9
-{
-"classname" "func_"
-"origin" "-736 2880 193"
-}
-// entity 10
-{
-"classname" "func_"
-"origin" "-512 2912 193"
-}
-// entity 11
-{
-"classname" "func_"
 "origin" "448 3120 225"
 }
-// entity 12
-{
-"classname" "func_"
-"origin" "736 3488 241"
-}
-// entity 13
-{
-"classname" "func_"
-"origin" "880 3488 241"
-}
-// entity 14
-{
-"classname" "func_"
-"origin" "1008 3488 241"
-}
-// entity 15
-{
-"classname" "func_"
-"origin" "736 3232 241"
-}
-// entity 16
-{
-"classname" "func_"
-"origin" "912 3232 241"
-}
-// entity 17
-{
-"classname" "func_"
-"origin" "1040 3232 241"
-}
-// entity 18
-{
-"classname" "func_"
-"origin" "800 3120 241"
-}
-// entity 19
-{
-"classname" "func_"
-"origin" "976 3120 241"
-}
-// entity 20
-{
-"classname" "func_"
-"origin" "672 3872 241"
-}
-// entity 21
-{
-"classname" "func_"
-"origin" "608 3872 241"
-}
-// entity 22
-{
-"classname" "func_"
-"origin" "496 3872 241"
-}
-// entity 23
-{
-"classname" "func_"
-"origin" "560 3872 241"
-}
-// entity 24
-{
-"classname" "func_"
-"origin" "336 3872 241"
-}
-// entity 25
-{
-"classname" "func_"
-"origin" "400 3872 241"
-}
-// entity 26
-{
-"classname" "func_"
-"origin" "336 4112 241"
-}
-// entity 27
-{
-"classname" "func_"
-"origin" "400 4112 241"
-}
-// entity 28
-{
-"classname" "func_"
-"origin" "496 4112 241"
-}
-// entity 29
-{
-"classname" "func_"
-"origin" "560 4112 241"
-}
-// entity 30
-{
-"classname" "func_"
-"origin" "608 4112 241"
-}
-// entity 31
-{
-"classname" "func_"
-"origin" "672 4112 241"
-}
-// entity 32
-{
-"classname" "func_"
-"origin" "512 4832 289"
-"angle" "270"
-}
-// entity 33
-{
-"classname" "func_"
-"origin" "512 4768 289"
-"angle" "270"
-}
-// entity 34
-{
-"classname" "func_"
-"origin" "512 4672 289"
-"angle" "270"
-}
-// entity 35
-{
-"classname" "func_"
-"origin" "512 4608 289"
-"angle" "270"
-}
-// entity 36
-{
-"classname" "func_"
-"origin" "512 4560 289"
-"angle" "270"
-}
-// entity 37
-{
-"classname" "func_"
-"origin" "512 4496 289"
-"angle" "270"
-}
-// entity 38
-{
-"classname" "func_"
-"origin" "-752 5104 289"
-"angle" "270"
-}
-// entity 39
-{
-"classname" "func_"
-"origin" "-752 5040 289"
-"angle" "270"
-}
-// entity 40
-{
-"classname" "func_"
-"origin" "-752 4944 289"
-"angle" "270"
-}
-// entity 41
-{
-"classname" "func_"
-"origin" "-752 4880 289"
-"angle" "270"
-}
-// entity 42
-{
-"classname" "func_"
-"origin" "-752 4832 289"
-"angle" "270"
-}
-// entity 43
-{
-"classname" "func_"
-"origin" "-752 4768 289"
-"angle" "270"
-}
-// entity 44
+// entity 3
 {
 "classname" "func_light"
 "origin" "-200 1144 376"
 }
-// entity 45
+// entity 4
 {
 "classname" "func_light"
 "origin" "328 1144 360"
 }
-// entity 46
+// entity 5
 {
 "classname" "func_light"
 "origin" "648 1288 376"
 }
-// entity 47
+// entity 6
 {
 "classname" "func_light"
 "origin" "648 1608 376"
 }
-// entity 48
+// entity 7
 {
 "classname" "func_light"
 "origin" "648 2056 376"
 }
-// entity 49
+// entity 8
 {
 "classname" "func_light"
 "origin" "296 2088 200"
 }
-// entity 50
+// entity 9
 {
 "classname" "func_light"
 "origin" "-232 2088 216"
 }
-// entity 51
+// entity 10
 {
 "classname" "func_light"
 "origin" "-632 3032 328"
 }
-// entity 52
+// entity 11
 {
 "classname" "func_light"
 "origin" "-632 2584 328"
 }
-// entity 53
+// entity 12
 {
 "classname" "func_light"
 "origin" "-632 2264 328"
 }
-// entity 54
+// entity 13
 {
 "classname" "func_light"
 "origin" "632 2840 360"
 "angle" "270"
 }
-// entity 55
+// entity 14
 {
 "classname" "func_light"
 "origin" "296 2936 360"
 "angle" "270"
 }
-// entity 56
+// entity 15
 {
 "classname" "func_light"
 "origin" "-136 3032 360"
 "angle" "270"
 }
-// entity 57
+// entity 16
 {
 "classname" "func_light"
 "origin" "888 3496 296"
 }
-// entity 58
+// entity 17
 {
 "classname" "func_light"
 "origin" "888 3048 296"
 }
-// entity 59
+// entity 18
 {
 "classname" "func_light"
 "origin" "888 2728 296"
 }
-// entity 60
+// entity 19
 {
 "classname" "func_light"
 "origin" "904 3896 408"
 }
-// entity 61
+// entity 20
 {
 "classname" "func_light"
 "origin" "-152 3976 376"
 "angle" "90"
 }
-// entity 62
+// entity 21
 {
 "classname" "func_light"
 "origin" "616 3976 376"
 "angle" "90"
 }
-// entity 63
+// entity 22
 {
 "classname" "func_light"
 "origin" "296 3976 376"
 "angle" "90"
 }
-// entity 64
+// entity 23
 {
 "classname" "func_light"
 "origin" "-168 5256 408"
 }
-// entity 65
+// entity 24
 {
 "classname" "func_light"
 "origin" "-216 4280 408"
 }
-// entity 66
+// entity 25
 {
 "classname" "func_light"
 "origin" "8 4952 408"
 }
-// entity 67
+// entity 26
 {
 "classname" "func_light"
 "origin" "-296 5544 408"
 }
-// entity 68
+// entity 27
 {
 "classname" "func_light"
 "origin" "-264 6024 408"
 }
-// entity 69
+// entity 28
 {
 "classname" "func_light"
 "origin" "-744 5336 408"
 }
-// entity 70
+// entity 29
 {
 "classname" "func_light"
 "origin" "-744 5064 408"
 }
-// entity 71
+// entity 30
 {
 "classname" "func_light"
 "origin" "-744 4728 408"
 }
-// entity 72
+// entity 31
 {
 "classname" "func_light"
 "origin" "-760 4424 392"
 }
-// entity 73
+// entity 32
 {
 "classname" "func_light"
 "origin" "488 4344 376"
 }
-// entity 74
+// entity 33
 {
 "classname" "func_light"
 "origin" "504 4648 392"
 }
-// entity 75
+// entity 34
 {
 "classname" "func_light"
 "origin" "504 4984 392"
 }
-// entity 76
+// entity 35
 {
 "classname" "func_light"
 "origin" "504 5256 392"
+}
+// entity 36
+{
+"classname" "func_inimigo"
+"origin" "46 459 26"
+}
+// entity 37
+{
+"classname" "func_inimigo"
+"origin" "494 4915 314"
+}
+// entity 38
+{
+"classname" "func_inimigo"
+"origin" "-724 4923 314"
+}
+// entity 39
+{
+"classname" "func_inimigo"
+"origin" "670 4107 266"
+}
+// entity 40
+{
+"classname" "func_inimigo"
+"origin" "670 3907 266"
+}
+// entity 41
+{
+"classname" "func_inimigo"
+"origin" "396 3923 266"
+}
+// entity 42
+{
+"classname" "func_inimigo"
+"origin" "380 4091 266"
+}
+// entity 43
+{
+"classname" "func_inimigo"
+"origin" "878 3371 266"
+}
+// entity 44
+{
+"classname" "func_inimigo"
+"origin" "1022 3483 266"
+}
+// entity 45
+{
+"classname" "func_inimigo"
+"origin" "780 3499 266"
+}
+// entity 46
+{
+"classname" "func_inimigo"
+"origin" "-434 3115 218"
+}
+// entity 47
+{
+"classname" "func_inimigo"
+"origin" "-612 3147 218"
+}
+// entity 48
+{
+"classname" "func_inimigo"
+"origin" "-740 3067 218"
+}
+// entity 49
+{
+"classname" "func_inimigo"
+"origin" "-740 2179 218"
+}
+// entity 50
+{
+"classname" "func_inimigo"
+"origin" "-804 2395 218"
+}
+// entity 51
+{
+"classname" "func_inimigo"
+"origin" "638 1619 218"
 }

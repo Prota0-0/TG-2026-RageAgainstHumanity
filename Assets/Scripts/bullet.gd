@@ -1,6 +1,6 @@
 extends Node3D
 
-var SPEED = 30.0
+var SPEED = 100.0
 
 @onready var mesh = $MeshInstance3D
 @onready var rayCast = $RayCast3D

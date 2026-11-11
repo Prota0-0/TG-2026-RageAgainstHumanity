@@ -1,0 +1,34 @@
+OS:	Linux Mint 22.3
+Qt:	6.10.3
+GL_VENDOR:	NVIDIA Corporation
+GL_RENDERER:	NVIDIA GeForce RTX 4060/PCIe/SSE2
+GL_VERSION:	4.6.0 NVIDIA 595.99.02
+TrenchBroom Version:	2026.2
+TrenchBroom Build:	v2026.2 Release Linux
+Reason:	SIGSEGV
+Stack trace (most recent call first):
+#0  0x000061b6f3851d0a in tb::ui::(anonymous namespace)::CrashHandler(int) at /tmp/.mount_TrenchmhPkiO/usr/bin/trenchbroom
+#1  0x0000724b7f24532f at /lib/x86_64-linux-gnu/libc.so.6
+#2  0x000061b6f3da0e17 in tb::mdl::Issue::lineNumber() const at /tmp/.mount_TrenchmhPkiO/usr/bin/trenchbroom
+#3  0x000061b6f39dfd80 in tb::ui::IssueBrowserModel::data(QModelIndex const&, int) const at /tmp/.mount_TrenchmhPkiO/usr/bin/trenchbroom
+#4  0x0000724b7fdfa98e in QAbstractItemModel::multiData(QModelIndex const&, QModelRoleDataSpan) const at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Core.so.6
+#5  0x0000724b816be13c in QStyledItemDelegate::initStyleOption(QStyleOptionViewItem*, QModelIndex const&) const at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Widgets.so.6
+#6  0x0000724b816bddae in QStyledItemDelegate::sizeHint(QStyleOptionViewItem const&, QModelIndex const&) const at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Widgets.so.6
+#7  0x0000724b816ed222 at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Widgets.so.6
+#8  0x0000724b816f69ce in QTableView::sizeHintForRow(int) const at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Widgets.so.6
+#9  0x0000724b816a5cd0 at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Widgets.so.6
+#10 0x0000724b816ae74c in QHeaderView::event(QEvent*) at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Widgets.so.6
+#11 0x0000724b81392dca in QApplicationPrivate::notify_helper(QObject*, QEvent*) at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Widgets.so.6
+#12 0x0000724b7fb8535f in QCoreApplication::notifyInternal2(QObject*, QEvent*) at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Core.so.6
+#13 0x0000724b7fd43969 in QTimerInfoList::activateTimers() at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Core.so.6
+#14 0x0000724b7fe7e833 at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Core.so.6
+#15 0x0000724b7ebd6634 at /lib/x86_64-linux-gnu/libglib-2.0.so.0
+#16 0x0000724b7ec35bf6 at /lib/x86_64-linux-gnu/libglib-2.0.so.0
+#17 0x0000724b7ebd5ad2 in g_main_context_iteration at /lib/x86_64-linux-gnu/libglib-2.0.so.0
+#18 0x0000724b7fe7e9ed in QEventDispatcherGlib::processEvents(QFlags<QEventLoop::ProcessEventsFlag>) at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Core.so.6
+#19 0x0000724b7fb914da in QEventLoop::exec(QFlags<QEventLoop::ProcessEventsFlag>) at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Core.so.6
+#20 0x0000724b7fb8d049 in QCoreApplication::exec() at /tmp/.mount_TrenchmhPkiO/usr/bin/../lib/libQt6Core.so.6
+#21 0x000061b6f3619654 in main at /tmp/.mount_TrenchmhPkiO/usr/bin/trenchbroom
+#22 0x0000724b7f22a1c9 in __libc_start_call_main at ./csu/../sysdeps/nptl/libc_start_call_main.h:58:16
+#23 0x0000724b7f22a28a in __libc_start_main_impl at ./csu/../csu/libc-start.c:360:3
+#24 0x000061b6f38189e4 in _start at /tmp/.mount_TrenchmhPkiO/usr/bin/trenchbroom

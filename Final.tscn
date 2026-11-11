@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dsgitdi4couoc"]
+
+[ext_resource type="Script" uid="uid://dyi47nla15ybg" path="res://Final.gd" id="1_m3gqu"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1744111041]
+script = ExtResource("1_m3gqu")
+tutorial_txt = "Obrigado por jogar nosso jogo"
+tempo_palavras = 2.0
+nextScenePath = "uid://cqsxehdcbovh5"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1230126667]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1269660015]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -364.0
+offset_top = -11.5
+offset_right = 364.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+text = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+horizontal_alignment = 1
+autowrap_mode = 3
+visible_characters = 0
+visible_ratio = 0.0
+
+[node name="Button" type="Button" parent="." unique_id=2069372837]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -91.5
+offset_top = -187.0
+offset_right = 91.5
+offset_bottom = -114.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Voltar ao menu"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

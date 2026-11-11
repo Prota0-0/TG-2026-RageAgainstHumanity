@@ -9,7 +9,7 @@ var player = null
 const SPEED = 4.0
 const ATTACK_RANGE = 15.0
 
-#Navegação
+#Nawgação
 @onready var chaseTimer = $Timer
 @onready var nav_agent = $NavigationAgent3D
 var isOnLOS: bool = false
@@ -25,6 +25,7 @@ var isDead: bool = false
 
 #Tiro
 @onready var barrel = $Canon/RayCast3D
+@onready var audio_player: AudioStreamPlayer3D = $AudioStreamPlayer3D
 @export var shootSound = preload("res://Assets/SFX/inimigo/Laser inimigo.wav")
 var bullet = load("res://Scenes/EnemyBullet.tscn")
 var instance
@@ -94,10 +95,8 @@ func _check_fov() -> void:
 	if facing < fov:
 		isOnLOS = true
 		chasing = true
-		print("Vê")
 	else:
 		isOnLOS = false
-		print("Não vê")
 
 func _on_enemy_area_body_entered(body: Node3D) -> void:
 	if body == player:
@@ -130,12 +129,16 @@ func _on_timer_timeout() -> void:
 
 func _shoot():
 	if canShoot:
-		canShoot = false
-		instance = bullet.instantiate()
-		get_tree().current_scene.add_child(instance)
-		$AudioStreamPlayer3D.stream = shootSound
-		$AudioStreamPlayer3D.play()
-		instance.global_transform = barrel.global_transform
-		await get_tree().create_timer(0.6).timeout
-		if is_inside_tree():
-			canShoot = true
+			canShoot = false
+			instance = bullet.instantiate()
+			get_tree().current_scene.add_child(instance)
+			
+			if audio_player:
+				audio_player.stream = shootSound
+				audio_player.play()
+				print("tocou")
+				
+			instance.global_transform = barrel.global_transform
+			await get_tree().create_timer(1).timeout
+			if is_inside_tree():
+				canShoot = true

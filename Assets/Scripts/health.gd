@@ -7,14 +7,16 @@ signal health_depleted
 
 @export var max_health: int = 1: set = set_max_health, get = get_max_health
 @export var invulnerability: bool = false: set = set_invulnerability, get = get_invulnerabilty
+@export var ifBoss: bool = false
+@export_file("*.tscn") var boss_defeat_scene: String
 
 var isDead: bool = false
 var invulnerabilty_timer: Timer = null
 
-@onready var health: int = max_health : set = set_health, get = get_health
+@onready var health: int = max_health: set = set_health, get = get_health
 
 func set_max_health(value: int):
-	var clamped_value =  1 if value <= 0 else value
+	var clamped_value = 1 if value <= 0 else value
 	
 	if not clamped_value == max_health:
 		var difference = clamped_value - max_health
@@ -46,7 +48,6 @@ func set_speedrary_invulnerability(time: float):
 	invulnerabilty_timer.timeout.connect(set_invulnerability.bind(false))
 	invulnerability = true
 	invulnerabilty_timer.start()
-	
 
 func set_health(value: int):
 	var clamped_value = clampi(value, 0, max_health)
@@ -62,6 +63,9 @@ func set_health(value: int):
 		if health <= 0:
 			health_depleted.emit()
 			isDead = true
+			
+			if ifBoss and boss_defeat_scene != "":
+				SceneTransition.change_scene(boss_defeat_scene, 1)
 	print(health)
 
 func get_health() -> int:

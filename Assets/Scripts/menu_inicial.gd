@@ -5,11 +5,7 @@ extends Node
 var isTransitioning
 
 func _on_comecar_pressed() -> void:
-	if isTransitioning:
-		return
-		
 	if not nextScenePath.is_empty():
-		isTransitioning = true
 		SceneTransition.change_scene(nextScenePath, fadeDuration)
 
 func _on_opcoes_pressed() -> void:

@@ -273,6 +273,8 @@ func _do_dash(dir: Vector3) -> void:
 # ==============================================================================
 # COMBATE (TIRO E ATAQUE CORPO A CORPO)
 # ==============================================================================
+var attacking : bool
+var shooting : bool
 func _handle_combat() -> void:
 	if Input.is_action_just_pressed("Shoot") and canShoot:
 		_shoot()
@@ -282,26 +284,37 @@ func _handle_combat() -> void:
 
 
 func _shoot() -> void:
-	canShoot = false
-	gunAnimTree.set("parameters/conditions/shoot", true)
-	
-	var bullet_instance = BULLET_SCENE.instantiate()
-	get_parent().add_child(bullet_instance)
-	bullet_instance.global_transform = gunBarrel.global_transform
-	
-	await get_tree().create_timer(3.0).timeout
-	canShoot = true
+	if attacking == false:
+		canShoot = false
+		shooting = true
+		gunAnimTree.set("parameters/conditions/shoot", true)
+		
+		var bullet_instance = BULLET_SCENE.instantiate()
+		get_parent().add_child(bullet_instance)
+		bullet_instance.global_transform = gunBarrel.global_transform
+		
+		await get_tree().create_timer(1.5).timeout
+		canShoot = true
+		shooting = false
+	else:
+		return	
 
 
 func _attack() -> void:
-	canAttack = false
-	gunAnimTree.set("parameters/conditions/attack", true)
 	
-	var attack_instance = ATTACK_HITBOX_SCENE.instantiate()
-	get_parent().add_child(attack_instance)
-	attack_instance.global_transform = attackSpawn.global_transform
-	await get_tree().create_timer(0.75).timeout
-	canAttack = true
+	if shooting == false:
+		canAttack = false
+		attacking = true
+		gunAnimTree.set("parameters/conditions/attack", true)
+		
+		var attack_instance = ATTACK_HITBOX_SCENE.instantiate()
+		get_parent().add_child(attack_instance)
+		attack_instance.global_transform = attackSpawn.global_transform
+		await get_tree().create_timer(0.5).timeout
+		canAttack = true
+		attacking = false
+	else:
+		return	
 
 
 func _on_animation_finished() -> void:

@@ -1,0 +1,163 @@
+// Game: RAH
+// Format: Valve
+// Generator: TrenchBroom 2026.2 (Build v2026.2 Release Linux)
+// entity 0
+{
+"mapversion" "220"
+"wad" ""
+"classname" "worldspawn"
+"_tb_mod" "trenchbroom"
+// brush 0
+{
+( -608 -544 0 ) ( -608 -543 0 ) ( -608 -544 1 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 32 ] [ 0 0 -1 16 ] 270 1 1
+( 416 -672 0 ) ( 416 -672 1 ) ( 417 -672 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 32 ] [ 0 0 -1 16 ] 0 1 1
+( 416 -544 0 ) ( 417 -544 0 ) ( 416 -543 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 -32 ] [ 0 -1 0 32 ] 90 1 1
+( 544 -416 32 ) ( 544 -415 32 ) ( 545 -416 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 32 ] [ 0 -1 0 32 ] 90 1 1
+( 544 608 32 ) ( 545 608 32 ) ( 544 608 33 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 -32 ] [ 0 0 -1 16 ] 180 1 1
+( 672 -416 32 ) ( 672 -416 33 ) ( 672 -415 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 -32 ] [ 0 0 -1 16 ] 0 1 1
+}
+// brush 1
+{
+( -608 608 32 ) ( -608 609 32 ) ( -608 608 33 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 32 ] 90 1 1
+( -608 608 32 ) ( -608 608 33 ) ( -607 608 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 32 ] 90 1 1
+( -608 608 32 ) ( -607 608 32 ) ( -608 609 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 90 1 1
+( 672 672 640 ) ( 672 673 640 ) ( 673 672 640 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 672 640 64 ) ( 673 640 64 ) ( 672 640 65 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 32 ] 0 1 1
+( 672 672 64 ) ( 672 672 65 ) ( 672 673 64 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 32 ] 90 1 1
+}
+// brush 2
+{
+( -608 -736 32 ) ( -608 -735 32 ) ( -608 -736 33 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 32 ] 270 1 1
+( -608 -704 32 ) ( -608 -704 33 ) ( -607 -704 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 32 ] 180 1 1
+( -608 -736 32 ) ( -607 -736 32 ) ( -608 -735 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 672 -672 640 ) ( 672 -671 640 ) ( 673 -672 640 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 180 1 1
+( 672 -672 64 ) ( 673 -672 64 ) ( 672 -672 65 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 32 ] 270 1 1
+( 672 -672 64 ) ( 672 -672 65 ) ( 672 -671 64 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 32 ] 270 1 1
+}
+// brush 3
+{
+( -640 -672 0 ) ( -640 -671 0 ) ( -640 -672 1 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( -640 -672 0 ) ( -640 -672 1 ) ( -639 -672 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 32 ] [ 0 0 -1 0 ] 270 1 1
+( -640 -672 0 ) ( -639 -672 0 ) ( -640 -671 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 -32 ] [ 0 -1 0 0 ] 270 1 1
+( -608 608 640 ) ( -608 609 640 ) ( -607 608 640 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 32 ] [ 0 -1 0 0 ] 180 1 1
+( -608 608 32 ) ( -607 608 32 ) ( -608 608 33 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 -32 ] [ 0 0 -1 0 ] 270 1 1
+( -608 608 32 ) ( -608 608 33 ) ( -608 609 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 4
+{
+( 672 -672 0 ) ( 672 -671 0 ) ( 672 -672 1 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 704 64 0 ) ( 704 64 384 ) ( 832 64 384 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 672 -672 0 ) ( 673 -672 0 ) ( 672 -671 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 704 608 640 ) ( 704 609 640 ) ( 705 608 640 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 704 608 32 ) ( 705 608 32 ) ( 704 608 33 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 704 608 32 ) ( 704 608 33 ) ( 704 609 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 5
+{
+( 672 -672 0 ) ( 672 -671 0 ) ( 672 -672 1 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 672 -672 0 ) ( 672 -672 1 ) ( 673 -672 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 672 -672 0 ) ( 673 -672 0 ) ( 672 -671 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 704 608 640 ) ( 704 609 640 ) ( 705 608 640 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 270 1 1
+( 704 -128 0 ) ( 832 -128 352 ) ( 704 -128 352 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 704 608 32 ) ( 704 608 33 ) ( 704 609 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 6
+{
+( 672 -672 64 ) ( 672 -671 64 ) ( 672 -672 65 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 704 64 320 ) ( 704 -32 416 ) ( 832 -32 416 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -0.7071067811865476 0.7071067811865476 -45.25482 ] 180 1 1
+( 704 -128 320 ) ( 704 -32 416 ) ( 832 -32 416 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 45.25482 ] 180 1 1
+( 704 64 64 ) ( 832 64 448 ) ( 704 64 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 704 608 96 ) ( 704 608 97 ) ( 704 609 96 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 7
+{
+( 672 -672 64 ) ( 672 -671 64 ) ( 672 -672 65 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 704 -128 64 ) ( 704 -128 416 ) ( 832 -128 416 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 704 64 320 ) ( 704 -32 416 ) ( 832 -32 416 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -0.7071067811865476 0.7071067811865476 -45.25482 ] 180 1 1
+( 704 608 640 ) ( 704 609 640 ) ( 705 608 640 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 704 -128 320 ) ( 832 -32 416 ) ( 704 -32 416 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 45.25482 ] 180 1 1
+( 704 64 64 ) ( 832 64 448 ) ( 704 64 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 704 608 96 ) ( 704 608 97 ) ( 704 609 96 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 8
+{
+( 672 -672 64 ) ( 672 -671 64 ) ( 672 -672 65 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 704 -128 64 ) ( 704 -128 416 ) ( 832 -128 416 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 180 1 1
+( 704 -128 320 ) ( 832 -32 416 ) ( 704 -32 416 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -0.7071067811865476 -0.7071067811865476 45.254837 ] 180 1 1
+( 704 64 320 ) ( 832 -32 416 ) ( 704 -32 416 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -0.7071067811865476 0.7071067811865476 -45.25482 ] 90 1 1
+( 704 608 96 ) ( 704 608 97 ) ( 704 609 96 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 9
+{
+( 704 -224 448 ) ( 704 -192 0 ) ( 704 -192 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1248 -224 448 ) ( 704 -224 0 ) ( 704 -224 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1248 -192 0 ) ( 704 -224 0 ) ( 1248 -224 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1248 -192 448 ) ( 704 -224 448 ) ( 704 -192 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1248 -192 448 ) ( 704 -192 0 ) ( 1248 -192 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1664 -192 448 ) ( 1664 -224 0 ) ( 1664 -224 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 10
+{
+( 704 128 448 ) ( 704 160 0 ) ( 704 160 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 32 ] [ 0 0 -1 0 ] 90 1 1
+( 1248 128 448 ) ( 704 128 0 ) ( 704 128 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 1248 160 0 ) ( 704 128 0 ) ( 1248 128 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 32 ] 90 1 1
+( 1248 160 448 ) ( 704 128 448 ) ( 704 160 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 32 ] 90 1 1
+( 1248 160 448 ) ( 704 160 0 ) ( 1248 160 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 90 1 1
+( 1664 160 448 ) ( 1664 128 0 ) ( 1664 128 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 -32 ] [ 0 0 -1 0 ] 0 1 1
+}
+// brush 11
+{
+( 672 -192 32 ) ( 672 128 0 ) ( 672 128 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+( 1472 -192 32 ) ( 704 -192 0 ) ( 704 -192 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1472 128 0 ) ( 704 -192 0 ) ( 1472 -192 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1472 128 32 ) ( 704 -192 32 ) ( 704 128 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1472 128 32 ) ( 704 128 0 ) ( 1472 128 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1664 128 32 ) ( 1664 -192 0 ) ( 1664 -192 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 12
+{
+( 1664 -320 0 ) ( 1664 -319 0 ) ( 1664 -320 1 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 32 ] [ 0 0 -1 0 ] 180 1 1
+( 1664 -192 0 ) ( 1664 -192 1 ) ( 1665 -192 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 -32 ] [ 0 0 -1 0 ] 90 1 1
+( 1664 -320 0 ) ( 1665 -320 0 ) ( 1664 -319 0 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 32 ] [ 0 -1 0 32 ] 180 1 1
+( 1696 960 448 ) ( 1696 961 448 ) ( 1697 960 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 -32 ] [ 0 -1 0 32 ] 0 1 1
+( 1696 128 0 ) ( 1824 128 352 ) ( 1696 128 352 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 32 ] [ 0 0 -1 0 ] 0 1 1
+( 1696 960 32 ) ( 1696 960 33 ) ( 1696 961 32 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 -32 ] [ 0 0 -1 0 ] 180 1 1
+}
+// brush 13
+{
+( 704 -192 480 ) ( 704 128 448 ) ( 704 128 480 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1472 -192 480 ) ( 704 -192 448 ) ( 704 -192 480 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1472 128 448 ) ( 704 -192 448 ) ( 1472 -192 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1472 128 480 ) ( 704 -192 480 ) ( 704 128 480 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 0 ] [ 0 -1 0 0 ] 0 1 1
+( 1472 128 480 ) ( 704 128 448 ) ( 1472 128 448 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 1664 128 480 ) ( 1664 -192 448 ) ( 1664 -192 480 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 0 ] [ 0 0 -1 0 ] 270 1 1
+}
+// brush 14
+{
+( -608 -544 640 ) ( -608 -543 640 ) ( -608 -544 641 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 32 ] [ 0 0 -1 -48 ] 270 1 1
+( -64 0 672 ) ( -224 0 672 ) ( -224 0 800 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 32 ] [ 0 0 -1 -48 ] 0 1 1
+( 416 -544 640 ) ( 417 -544 640 ) ( 416 -543 640 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 -32 ] [ 0 -1 0 32 ] 90 1 1
+( 544 -416 672 ) ( 544 -415 672 ) ( 545 -416 672 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 32 ] [ 0 -1 0 32 ] 90 1 1
+( 544 608 672 ) ( 545 608 672 ) ( 544 608 673 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 -32 ] [ 0 0 -1 -48 ] 180 1 1
+( 672 -416 672 ) ( 672 -416 673 ) ( 672 -415 672 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 -32 ] [ 0 0 -1 -48 ] 0 1 1
+}
+// brush 15
+{
+( -608 -544 640 ) ( -608 -543 640 ) ( -608 -544 641 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 -1 0 32 ] [ 0 0 -1 -48 ] 270 1 1
+( 416 -672 640 ) ( 416 -672 641 ) ( 417 -672 640 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 32 ] [ 0 0 -1 -48 ] 0 1 1
+( 416 -544 640 ) ( 417 -544 640 ) ( 416 -543 640 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 -32 ] [ 0 -1 0 32 ] 90 1 1
+( 544 -416 672 ) ( 544 -415 672 ) ( 545 -416 672 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 1 0 0 32 ] [ 0 -1 0 32 ] 90 1 1
+( -64 0 672 ) ( -224 0 800 ) ( -224 0 672 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ -1 0 0 -32 ] [ 0 0 -1 -48 ] 180 1 1
+( 672 -416 672 ) ( 672 -416 673 ) ( 672 -415 672 ) "Level Eleven Games Sci-Fi Texture Pack v1/ConcreteFloor-01_64" [ 0 1 0 -32 ] [ 0 0 -1 -48 ] 0 1 1
+}
+}
+// entity 1
+{
+"classname" "func_inimigo"
+"origin" "142 155 58"
+}
+// entity 2
+{
+"classname" "func_player"
+"origin" "1542 -41 45"
+}

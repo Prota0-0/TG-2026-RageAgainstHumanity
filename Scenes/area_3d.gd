@@ -13,7 +13,11 @@ func _on_body_entered(body: Node3D) -> void:
 	# Prevent triggering multiple times if the player re-enters while fading
 	if isTransitioning:
 		return
+		print("AAAAAAAH")
 		
 	if body.is_in_group("player") and not nextScenePath.is_empty():
+		print(isTransitioning)
 		isTransitioning = true
 		SceneTransition.change_scene(nextScenePath, fadeDuration)
+		await get_tree().create_timer(fadeDuration+0.2).timeout 
+		isTransitioning = false

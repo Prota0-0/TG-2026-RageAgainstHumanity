@@ -1,0 +1,14 @@
+[remap]
+
+importer="func_godot.map"
+type="Resource"
+uid="uid://dlbrk6l53sl8x"
+path="res://.godot/imported/fase1-crash.map-e1a5fe70497179d3a746a6f8dc255107.tres"
+
+[deps]
+
+source_file="res://trenchbroom/maps/fase1-crash.map"
+dest_files=["res://.godot/imported/fase1-crash.map-e1a5fe70497179d3a746a6f8dc255107.tres"]
+
+[params]
+

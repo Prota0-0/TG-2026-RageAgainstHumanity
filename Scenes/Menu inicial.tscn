@@ -6,8 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://1utfh0oub0i2" path="res://Assets/Modelos/zeromeia.gltf" id="4_3os3v"]
 [ext_resource type="Texture2D" uid="uid://cufgke0nbq2j1" path="res://Assets/Modelos/menu city_0.png" id="4_a7ovw"]
 [ext_resource type="Texture2D" uid="uid://4vpra4igmhsw" path="res://Assets/Modelos/menu city_1.png" id="5_tw0ij"]
-[ext_resource type="Animation" uid="uid://b04woqt0eb017" path="res://Assets/Modelos/animacao/corre.res" id="6_4iabt"]
-[ext_resource type="Animation" uid="uid://cbvka2yvcys60" path="res://Assets/Modelos/animacao/idle.res" id="7_a7ovw"]
+[ext_resource type="Animation" uid="uid://by3caxef2eyoi" path="res://Assets/Modelos/animacao/corre.res" id="6_4iabt"]
+[ext_resource type="Animation" uid="uid://7gei7nlgci8r" path="res://Assets/Modelos/animacao/idle.res" id="7_a7ovw"]
 [ext_resource type="Texture2D" uid="uid://cvyfp5ou0pvws" path="res://Assets/Modelos/menu city_light.png" id="8_tw0ij"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_w61v6"]
@@ -468,7 +468,7 @@ script = ExtResource("1_egxew")
 nextScenePath = "uid://coqni5dpfsr3y"
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=734472405]
-transform = Transform3D(0.9861585, 0.018181993, 0.16480564, 0, 0.9939693, -0.109658524, -0.16580556, 0.108140685, 0.98021126, -1.5267301, 4.9995623, 21.103823)
+transform = Transform3D(-0.9993637, -0.0049921055, -0.035316553, 0, 0.9901569, -0.1399618, 0.03566763, -0.13987274, -0.98952687, 2.684063, 5.27034, 11.1397705)
 
 [node name="Titulo" type="Label" parent="." unique_id=119116543]
 custom_minimum_size = Vector2(0, 20)
@@ -500,7 +500,7 @@ text = "COMECAR"
 [node name="Opcoes" type="Button" parent="VBoxContainer" unique_id=614156751]
 layout_mode = 2
 theme_override_font_sizes/font_size = 36
-text = "OPCOES"
+text = "SAIR"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1894611999]
 stream = ExtResource("3_s0jv3")
@@ -516,64 +516,64 @@ libraries/Animations = SubResource("AnimationLibrary_tw0ij")
 autoplay = &"Animations/idle"
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=2046299914]
-transform = Transform3D(0.9953783, -0.089899965, 0.033766314, 0.0008384017, 0.35973665, 0.9330535, -0.096028455, -0.9287129, 0.35814938, 1.3672061, 14.320804, 19.886059)
+transform = Transform3D(0.99537826, -0.08989997, 0.033766314, -0.056432024, -0.26307055, 0.9631248, -0.07770196, -0.960579, -0.26692796, 1.3672061, 17.196125, 12.07729)
 spot_range = 31.057
-spot_attenuation = -1.79
+spot_attenuation = -0.89
 spot_angle = 13.13
 
 [node name="blockbench_export" type="Node3D" parent="." unique_id=1305908044]
 transform = Transform3D(-0.83941436, 0, -0.543492, 0, 1, 0, 0.543492, 0, -0.83941436, -8.089874, -3.3992162, 10.954849)
 
 [node name="mesh" type="MeshInstance3D" parent="blockbench_export" unique_id=1644481373]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 0.375, -8.3125)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.350937, 0.375, -10.087208)
 mesh = SubResource("ArrayMesh_6yu0o")
 
 [node name="mesh2" type="MeshInstance3D" parent="blockbench_export" unique_id=2013071988]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.53125, 0)
+transform = Transform3D(-0.9250286, 0, 0.37989765, 0, 1, 0, -0.37989765, 0, -0.9250286, -7.03991, 3.3881264, -16.718)
 mesh = SubResource("ArrayMesh_n0h3i")
 
 [node name="mesh3" type="MeshInstance3D" parent="blockbench_export" unique_id=829988134]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.9375, 1.71875, 2.625)
+transform = Transform3D(-0.9250286, 0, 0.37989765, 0, 1, 0, -0.37989765, 0, -0.9250286, -10.610009, 1.2743664, -21.02195)
 mesh = SubResource("ArrayMesh_657td")
 
 [node name="mesh4" type="MeshInstance3D" parent="blockbench_export" unique_id=525312441]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8125, -0.21875, 2.625)
+transform = Transform3D(-0.9250286, 0, 0.37989765, 0, 1, 0, -0.37989765, 0, -0.9250286, -2.5160084, 1.6381264, -17.697842)
 mesh = SubResource("ArrayMesh_gn2ey")
 
 [node name="mesh5" type="MeshInstance3D" parent="blockbench_export" unique_id=2041277524]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1875, 0.84375, 2.625)
+transform = Transform3D(-0.9250286, 0, 0.37989765, 0, 1, 0, -0.37989765, 0, -0.9250286, -8.991206, 0.7882521, -20.357122)
 mesh = SubResource("ArrayMesh_kia3s")
 
 [node name="mesh6" type="MeshInstance3D" parent="blockbench_export" unique_id=842717854]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.75, 0.40625, 0.25)
+transform = Transform3D(-0.9250286, 0, 0.37989765, 0, 1, 0, -0.37989765, 0, -0.9250286, -13.188882, 2.2631264, -19.513575)
 mesh = SubResource("ArrayMesh_7mth1")
 
 [node name="mesh7" type="MeshInstance3D" parent="blockbench_export" unique_id=1857897458]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.5625, 0.40625, 0.25)
+transform = Transform3D(-0.9250286, 0, 0.37989765, 0, 1, 0, -0.37989765, 0, -0.9250286, -11.1653805, 2.2631264, -18.68254)
 mesh = SubResource("ArrayMesh_3ayqa")
 
 [node name="mesh8" type="MeshInstance3D" parent="blockbench_export" unique_id=1772058859]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9375, 0.40625, 0.875)
+transform = Transform3D(-0.9250286, 0, 0.37989765, 0, 1, 0, -0.37989765, 0, -0.9250286, -8.4997425, 2.2631264, -18.263456)
 mesh = SubResource("ArrayMesh_j54ic")
 
 [node name="mesh9" type="MeshInstance3D" parent="blockbench_export" unique_id=2134484332]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6875, 1.34375, 3.25)
+transform = Transform3D(-0.9250286, 0, 0.37989765, 0, 1, 0, -0.37989765, 0, -0.9250286, -6.441198, 1.2882521, -19.98553)
 mesh = SubResource("ArrayMesh_unpho")
 
 [node name="mesh10" type="MeshInstance3D" parent="blockbench_export" unique_id=1397675140]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.625, 0.40625, 2.0625)
+transform = Transform3D(-0.9250286, 0, 0.37989765, 0, 1, 0, -0.37989765, 0, -0.9250286, -4.753196, 2.2631264, -18.00854)
 mesh = SubResource("ArrayMesh_lwbcm")
 
 [node name="mesh11" type="MeshInstance3D" parent="blockbench_export" unique_id=2014199533]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3125, 0.40625, -0.9375)
+transform = Transform3D(-0.9250286, 0, 0.37989765, 0, 1, 0, -0.37989765, 0, -0.9250286, -5.256934, 2.2631264, -14.972277)
 mesh = SubResource("ArrayMesh_dx1sp")
 
 [node name="mesh12" type="MeshInstance3D" parent="blockbench_export" unique_id=984481674]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.3125, 1.09375, -0.9375)
+transform = Transform3D(-0.9250286, 0, 0.37989765, 0, 1, 0, -0.37989765, 0, -0.9250286, -3.4068775, 2.9506264, -14.212481)
 mesh = SubResource("ArrayMesh_b7li4")
 
 [node name="cylinder" type="MeshInstance3D" parent="blockbench_export" unique_id=1207207845]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 11.8125, -4.8125)
+transform = Transform3D(-0.940029, 0, -0.3410952, 0, 1, 0, 0.3410952, 0, -0.940029, -9.681651, 15.913126, -11.081036)
 mesh = SubResource("ArrayMesh_3xco0")
 
 [connection signal="pressed" from="VBoxContainer/Comecar" to="." method="_on_comecar_pressed"]
