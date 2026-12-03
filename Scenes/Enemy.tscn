@@ -1152,7 +1152,7 @@ tracks/16/path = NodePath(".")
 tracks/16/interp = 1
 tracks/16/loop_wrap = true
 tracks/16/keys = {
-"times": PackedFloat32Array(0.04010937),
+"times": PackedFloat32Array(0.26666668),
 "transitions": PackedFloat32Array(1),
 "values": [{
 "args": [],
@@ -1287,6 +1287,11 @@ _data = {
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_287tu"]
 animation = &"shooting"
+use_custom_timeline = true
+timeline_length = 0.5
+stretch_time_scale = true
+start_offset = 0.0
+loop_mode = 2
 
 [sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ghaa6"]
 animation = &"playing dead"
@@ -1345,7 +1350,7 @@ advance_condition = &"die"
 
 [sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_ghaa6"]
 states/Attack/node = SubResource("AnimationNodeAnimation_287tu")
-states/Attack/position = Vector2(639.93567, 92.05376)
+states/Attack/position = Vector2(641.05566, 93.05376)
 states/Death/node = SubResource("AnimationNodeAnimation_ghaa6")
 states/Death/position = Vector2(505.65567, -50.6)
 states/End/position = Vector2(839.19995, 163.2)
@@ -1370,6 +1375,8 @@ height = 1.9483643
 radius = 25.0
 
 [node name="Enemy" type="CharacterBody3D" unique_id=1258378918 node_paths=PackedStringArray("collider", "hitBox")]
+collision_layer = 2
+collision_mask = 2
 script = ExtResource("1_afpow")
 collider = NodePath("Collider")
 hitBox = NodePath("HitBox")
@@ -1380,8 +1387,6 @@ max_health = 2
 metadata/_custom_type_script = "uid://c8x8vtmv00gew"
 
 [node name="HurtBox" type="Area3D" parent="." unique_id=1053369046 node_paths=PackedStringArray("health")]
-collision_layer = 0
-collision_mask = 8
 script = ExtResource("4_oqe0u")
 health = NodePath("../Health")
 metadata/_custom_type_script = "uid://bpjbqtw5xhg2f"
@@ -1396,7 +1401,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.025726318, 1.2387966, -0.0
 shape = SubResource("BoxShape3D_afpow")
 
 [node name="corpo" type="Node3D" parent="." unique_id=232476141]
-transform = Transform3D(0.7, 0, 0, 0, 0.7, 0, 0, 0, 0.7, 0, 0, 0)
+transform = Transform3D(0.51609415, 0, 0.47291315, 0, 0.7, 0, -0.47291315, 0, 0.51609415, 0, 0, 0)
 
 [node name="corpo2" type="Node3D" parent="corpo" unique_id=1983512227]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.375, 0)
@@ -1472,7 +1477,10 @@ mesh = SubResource("ArrayMesh_hgeoe")
 mesh = SubResource("ArrayMesh_tk7xo")
 
 [node name="torso1" type="Node3D" parent="corpo/corpo2" unique_id=694019480]
+<<<<<<< Updated upstream
 transform = Transform3D(0.95371693, -0.3007058, 0, 0.3007058, 0.95371693, 0, 0, 0, 1, 0, 0.024560736, 0)
+=======
+>>>>>>> Stashed changes
 
 [node name="mesh9" type="MeshInstance3D" parent="corpo/corpo2/torso1" unique_id=1686818872]
 mesh = SubResource("ArrayMesh_scl1n")
@@ -1485,14 +1493,18 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1875, 0)
 mesh = SubResource("ArrayMesh_dhkrs")
 
 [node name="pt2 head" type="Node3D" parent="corpo/corpo2/torso1/head" unique_id=1801895042]
-transform = Transform3D(0.95371693, 0.3007058, 0, -0.3007058, 0.95371693, 0, 0, 0, 1, 0, 0.375, -0.0625)
+transform = Transform3D(0.7372773, 0, -0.6755902, 0, 1, 0, 0.6755902, 0, 0.7372773, 0, 0.375, -0.0625)
 
 [node name="mesh11" type="MeshInstance3D" parent="corpo/corpo2/torso1/head/pt2 head" unique_id=1625822301]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1875, -0.0625)
 mesh = SubResource("ArrayMesh_5xdhn")
 
 [node name="Arm1" type="Node3D" parent="corpo/corpo2/torso1" unique_id=629704057]
+<<<<<<< Updated upstream
 transform = Transform3D(0.9961947, 0.08715573, 0, -0.08715574, 0.9961946, 0, 0, 0, 1, 0.5625, 0.40475234, 0)
+=======
+transform = Transform3D(0.04361945, -0.6081819, 0.79259825, 0.99904823, 0.026553854, -0.034605622, -2.6077032e-08, 0.79335326, 0.60876137, 0.5625, 0.4375, 0)
+>>>>>>> Stashed changes
 
 [node name="sphere7" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm1" unique_id=202902366]
 mesh = SubResource("ArrayMesh_4jyny")
@@ -1505,7 +1517,6 @@ mesh = SubResource("ArrayMesh_vh8xy")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.6875, 0)
 
 [node name="group" type="Node3D" parent="corpo/corpo2/torso1/Arm1/pt2 arm1" unique_id=497668053]
-transform = Transform3D(0.976296, 0.21643962, 0, -0.21643962, 0.976296, 0, 0, 0, 1, 0, 0, 0)
 
 [node name="mesh13" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm1/pt2 arm1/group" unique_id=637908222]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
@@ -1516,7 +1527,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.625, 0)
 mesh = SubResource("ArrayMesh_4ycey")
 
 [node name="Arm2" type="Node3D" parent="corpo/corpo2/torso1" unique_id=934818409]
+<<<<<<< Updated upstream
 transform = Transform3D(0.95371693, 0.3007058, 0, -0.3007058, 0.95371693, 0, 0, 0, 1, -0.5625, 0.40475234, 0)
+=======
+transform = Transform3D(0.86794806, 0.49296695, 0.060413282, -0.49522746, 0.8682428, 0.030071484, -0.037629146, -0.0560188, 0.9977204, -0.5625, 0.4375, 0)
+>>>>>>> Stashed changes
 
 [node name="sphere9" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm2" unique_id=1106981549]
 mesh = SubResource("ArrayMesh_8cim4")
@@ -1526,7 +1541,11 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 mesh = SubResource("ArrayMesh_7x82w")
 
 [node name="pt2 arm2" type="Node3D" parent="corpo/corpo2/torso1/Arm2" unique_id=1904539038]
+<<<<<<< Updated upstream
 transform = Transform3D(0.9961947, -0.08715574, 0, 0.08715574, 0.9961947, 0, 0, 0, 1, 0, -0.6875, 0)
+=======
+transform = Transform3D(0.976296, -0.21643962, 0, 0.21643962, 0.976296, 0, 0, 0, 1, 0, -0.6875, 0)
+>>>>>>> Stashed changes
 
 [node name="sphere10" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm2/pt2 arm2" unique_id=843982654]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3125, 0)
@@ -1560,7 +1579,11 @@ path_height_offset = 1.0
 
 [node name="EnemyArea" type="Area3D" parent="." unique_id=1729432382]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.058145, 0)
+<<<<<<< Updated upstream
 collision_layer = 16
+=======
+collision_layer = 0
+>>>>>>> Stashed changes
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="EnemyArea" unique_id=494104650]
 shape = SubResource("CylinderShape3D_0830c")
@@ -1568,7 +1591,11 @@ debug_color = Color(0.95088524, 8.663535e-07, 0.56881344, 0.41960785)
 
 [node name="ChaseArea" type="Area3D" parent="." unique_id=378851505]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.20039034, 0)
+<<<<<<< Updated upstream
 collision_layer = 16
+=======
+collision_layer = 0
+>>>>>>> Stashed changes
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ChaseArea" unique_id=240337681]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.86505127, 0)

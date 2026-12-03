@@ -18,7 +18,7 @@
 [ext_resource type="PackedScene" uid="uid://2hxtntv6ygua" path="res://Scenes/Enemy.tscn" id="13_klt1b"]
 [ext_resource type="Texture2D" uid="uid://bkrw8kisgbu2p" path="res://trenchbroom/textures/Level Eleven Games Sci-Fi Texture Pack v1/MetalPanel-01V_64.png" id="13_wytrw"]
 [ext_resource type="PackedScene" uid="uid://ba5yvigt1c4rc" path="res://Scenes/tutorial_base.tscn" id="15_a5f7n"]
-[ext_resource type="Script" uid="uid://bc0tycpnwq5hg" path="res://Scenes/area_3d.gd" id="19_1mh5f"]
+[ext_resource type="Script" uid="uid://bc0tycpnwq5hg" path="res://Assets/Scripts/area_3d.gd" id="19_1mh5f"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_jt3qx"]
 size = Vector3(5.902954, 1, 6.8953323)

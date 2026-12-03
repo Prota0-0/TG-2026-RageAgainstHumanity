@@ -3,6 +3,13 @@ extends CharacterBody3D
 # Sinal pra avisar a UI de dash
 signal dashing(dashing: bool, cooldown: float)
 
+@export_category("Audio")
+@export var stepInterval : float = 2.0 # Distance traveled between steps
+@export var normalVolumeDb : float = 0.0
+@export var crouchVolumeDb : float = -8.0
+var stepDistance : float = 0.0
+@onready var footStepPlayer: AudioStreamPlayer = $footSteps
+
 @export_category("Controle")
 @export var mouseSens : float = 0.25
 @export var crounchinDepth : float = 0.5
@@ -101,6 +108,7 @@ func _physics_process(delta: float) -> void:
 	_update_camera_effects(delta)
 	
 	move_and_slide()
+	_handle_footsteps(delta)
 
 
 # ==============================================================================
@@ -336,3 +344,18 @@ func _update_camera_effects(delta: float) -> void:
 	var velocity_clamped : float = clamp(velocity.length(), 0.5, speed * 2.0)
 	var target_fov : float = baseFov + maxFov * velocity_clamped
 	camera.fov = lerp(camera.fov, target_fov, delta * 8.0)
+	
+# ==============================================================================
+# AUDIO (PASSOS)
+# ==============================================================================
+func _handle_footsteps(delta: float) -> void:
+	var horizontal_speed : float = Vector2(get_real_velocity().x, get_real_velocity().z).length()
+	var should_play : bool = is_on_floor() and not jumping and not sliding and not doDash and horizontal_speed >= 0.5
+
+	if should_play:
+		footStepPlayer.volume_db = crouchVolumeDb if crouching else normalVolumeDb
+		footStepPlayer.pitch_scale = 1.3 if sprinting else (0.75 if crouching else 1.0)
+		if not footStepPlayer.playing:
+			footStepPlayer.play()
+	elif footStepPlayer.playing:
+		footStepPlayer.stop()

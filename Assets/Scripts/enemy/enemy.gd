@@ -27,6 +27,7 @@ var isDead: bool = false
 @onready var barrel = $Canon/RayCast3D
 @onready var audio_player: AudioStreamPlayer3D = $AudioStreamPlayer3D
 @export var shootSound = preload("res://Assets/SFX/inimigo/Laser inimigo.wav")
+@export var deathSound = preload("res://Assets/SFX/Prota/porrada foda.wav")
 var bullet = load("res://Scenes/EnemyBullet.tscn")
 var instance
 var canShoot: bool = true
@@ -40,9 +41,8 @@ func _process(_delta: float) -> void:
 	
 	#Death
 	if enemyHealth.isDead:
-		collider.process_mode = PROCESS_MODE_DISABLED
-		hitBox.process_mode = PROCESS_MODE_DISABLED
-		anim_tree.set("parameters/conditions/die", true)
+		if not isDead:
+			die()
 		return
 
 	if player == null:
@@ -75,7 +75,8 @@ func _process(_delta: float) -> void:
 			var look_target = Vector3(player.global_position.x, global_position.y, player.global_position.z)
 			if global_position.distance_squared_to(look_target) > 0.001:
 				look_at(look_target, Vector3.UP)
-			
+			await get_tree().create_timer(1).timeout
+				
 			anim_tree.set("parameters/conditions/idle", not isOnLOS)
 			anim_tree.set("parameters/conditions/run", isOnLOS and not inRange)
 			anim_tree.set("parameters/conditions/attack", isOnLOS and inRange)
@@ -136,9 +137,25 @@ func _shoot():
 			if audio_player:
 				audio_player.stream = shootSound
 				audio_player.play()
-				print("tocou")
 				
 			instance.global_transform = barrel.global_transform
 			await get_tree().create_timer(1).timeout
 			if is_inside_tree():
 				canShoot = true
+
+func die() -> void:
+	isDead = true
+	if collider is CollisionShape3D:
+		collider.set_deferred("disabled", true)
+	hitBox.set_deferred("monitorable", false)
+	$HurtBox.set_deferred("monitoring", false)
+	set_process(false)
+	anim_tree.set("parameters/conditions/die", true)
+	if audio_player and deathSound:
+		audio_player.stream = deathSound
+		audio_player.play()
+	if audio_player and audio_player.playing:
+		await audio_player.finished
+	anim_tree.active = false
+	$corpo.reparent(get_parent(), true)
+	queue_free()

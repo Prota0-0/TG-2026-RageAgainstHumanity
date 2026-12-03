@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://yxvdwixwblpo"]
 
-[ext_resource type="Script" uid="uid://3lob43omrhmw" path="res://scene_transition.gd" id="1_crfs3"]
+[ext_resource type="Script" uid="uid://3lob43omrhmw" path="res://Assets/Scripts/scene_transition.gd" id="1_crfs3"]
 
 [node name="SceneTransition" type="CanvasLayer" unique_id=831511124]
 layer = 100

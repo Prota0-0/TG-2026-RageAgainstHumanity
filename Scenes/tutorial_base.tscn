@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ba5yvigt1c4rc"]
 
-[ext_resource type="Script" uid="uid://d3t8jabmrlr8s" path="res://Scenes/Tutorial_Base.gd" id="1_oasql"]
+[ext_resource type="Script" uid="uid://d3t8jabmrlr8s" path="res://Assets/Scripts/Tutorial_Base.gd" id="1_oasql"]
 
 [sub_resource type="CylinderMesh" id="CylinderMesh_bhunq"]
 

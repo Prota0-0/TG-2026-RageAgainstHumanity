@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dsgitdi4couoc"]
 
-[ext_resource type="Script" uid="uid://dyi47nla15ybg" path="res://Final.gd" id="1_m3gqu"]
+[ext_resource type="Script" uid="uid://dyi47nla15ybg" path="res://Assets/Scripts/Final.gd" id="1_m3gqu"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=1744111041]
 script = ExtResource("1_m3gqu")

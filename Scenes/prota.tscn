@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://bi7kbihwxoqdv" path="res://Assets/Icons/dash_icon.png" id="6_1hu3k"]
 [ext_resource type="Texture2D" uid="uid://em6lrgagxbx0" path="res://Assets/Icons/Crosshair.png" id="7_0p8cd"]
 [ext_resource type="Script" uid="uid://c3hlxngxdyh0c" path="res://Assets/Scripts/pause_menu.gd" id="7_1hu3k"]
+[ext_resource type="AudioStream" uid="uid://cloemo4acafa8" path="res://Assets/SFX/SOM DE PASSOS NO METAL.wav" id="10_scn0y"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_6gp88"]
 
@@ -294,14 +295,14 @@ bones/0/parent = -1
 bones/0/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
 bones/0/enabled = true
 bones/0/position = Vector3(0, 0, 0)
-bones/0/rotation = Quaternion(0, -0.34202015, 0, 0.9396926)
+bones/0/rotation = Quaternion(0, 0, 0, 1)
 bones/0/scale = Vector3(1, 1, 1)
 bones/1/name = "arm pt2"
 bones/1/parent = 0
 bones/1/rest = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.4375)
 bones/1/enabled = true
 bones/1/position = Vector3(0, 0, -0.4375)
-bones/1/rotation = Quaternion(0, 0.021814885, 0, 0.999762)
+bones/1/rotation = Quaternion(0, 0, 0, 1)
 bones/1/scale = Vector3(1, 1, 1)
 bones/2/name = "gun"
 bones/2/parent = 1
@@ -339,7 +340,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
 target_position = Vector3(0, 2, 0)
 
 [node name="HurtBox" type="Area3D" parent="." unique_id=610480619 node_paths=PackedStringArray("health")]
-collision_layer = 8
 script = ExtResource("4_s5lh2")
 health = NodePath("../health")
 
@@ -430,7 +430,6 @@ vertical_alignment = 1
 [node name="playerStates" type="Node" parent="GameCanva(HUD)" unique_id=766067315]
 
 [node name="idle" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=494411320]
-visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -442,7 +441,6 @@ grow_vertical = 2
 text = "asd"
 
 [node name="walking" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=656446318]
-visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -454,7 +452,6 @@ grow_vertical = 2
 text = "asd"
 
 [node name="sprinting" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=1601830733]
-visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -466,7 +463,6 @@ grow_vertical = 2
 text = "asd"
 
 [node name="crouching" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=532089506]
-visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -478,7 +474,6 @@ grow_vertical = 2
 text = "asdAS"
 
 [node name="sliding" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=1701507453]
-visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -490,7 +485,6 @@ grow_vertical = 2
 text = "asdAS"
 
 [node name="jumping" type="Label" parent="GameCanva(HUD)/playerStates" unique_id=1340121673]
-visible = false
 anchors_preset = 4
 anchor_top = 0.5
 anchor_bottom = 0.5
@@ -548,6 +542,10 @@ text = "Resume"
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=112746249]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.95291364, 0)
+
+[node name="footSteps" type="AudioStreamPlayer" parent="." unique_id=668842796]
+stream = ExtResource("10_scn0y")
+volume_db = -2.695
 
 [connection signal="dashing" from="." to="GameCanva(HUD)" method="_on_prota_dashing"]
 [connection signal="pressed" from="PauseMenu/Button" to="PauseMenu" method="_on_button_pressed"]

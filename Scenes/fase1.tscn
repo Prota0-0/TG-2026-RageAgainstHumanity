@@ -11,7 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://2hxtntv6ygua" path="res://Scenes/Enemy.tscn" id="8_iujrb"]
 [ext_resource type="Material" uid="uid://tuc3gpbnfs7p" path="res://trenchbroom/textures/Level Eleven Games Sci-Fi Texture Pack v1/Metal-Panel-002_Section-001-2.tres" id="8_p54ds"]
 [ext_resource type="PackedScene" uid="uid://bdpf4ae5hcj0l" path="res://Scenes/prota.tscn" id="10_0oc6h"]
-[ext_resource type="Script" uid="uid://bc0tycpnwq5hg" path="res://Scenes/area_3d.gd" id="12_2qyd1"]
+[ext_resource type="Script" uid="uid://bc0tycpnwq5hg" path="res://Assets/Scripts/area_3d.gd" id="12_2qyd1"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_6ewow"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
