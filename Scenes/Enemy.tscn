@@ -1472,7 +1472,7 @@ mesh = SubResource("ArrayMesh_hgeoe")
 mesh = SubResource("ArrayMesh_tk7xo")
 
 [node name="torso1" type="Node3D" parent="corpo/corpo2" unique_id=694019480]
-transform = Transform3D(0.95371693, -0.3007058, 0, 0.3007058, 0.95371693, 0, 0, 0, 1, 0, 0.022434229, 0)
+transform = Transform3D(0.95371693, -0.3007058, 0, 0.3007058, 0.95371693, 0, 0, 0, 1, 0, 0.024560736, 0)
 
 [node name="mesh9" type="MeshInstance3D" parent="corpo/corpo2/torso1" unique_id=1686818872]
 mesh = SubResource("ArrayMesh_scl1n")
@@ -1492,7 +1492,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1875, -0.0625)
 mesh = SubResource("ArrayMesh_5xdhn")
 
 [node name="Arm1" type="Node3D" parent="corpo/corpo2/torso1" unique_id=629704057]
-transform = Transform3D(0.9961947, 0.08715574, 0, -0.087155744, 0.9961946, 0, 0, 0, 1, 0.5625, 0.4075877, 0)
+transform = Transform3D(0.9961947, 0.08715573, 0, -0.08715574, 0.9961946, 0, 0, 0, 1, 0.5625, 0.40475234, 0)
 
 [node name="sphere7" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm1" unique_id=202902366]
 mesh = SubResource("ArrayMesh_4jyny")
@@ -1516,7 +1516,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.625, 0)
 mesh = SubResource("ArrayMesh_4ycey")
 
 [node name="Arm2" type="Node3D" parent="corpo/corpo2/torso1" unique_id=934818409]
-transform = Transform3D(0.95371693, 0.3007058, 0, -0.3007058, 0.95371693, 0, 0, 0, 1, -0.5625, 0.4075877, 0)
+transform = Transform3D(0.95371693, 0.3007058, 0, -0.3007058, 0.95371693, 0, 0, 0, 1, -0.5625, 0.40475234, 0)
 
 [node name="sphere9" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm2" unique_id=1106981549]
 mesh = SubResource("ArrayMesh_8cim4")
@@ -1526,7 +1526,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
 mesh = SubResource("ArrayMesh_7x82w")
 
 [node name="pt2 arm2" type="Node3D" parent="corpo/corpo2/torso1/Arm2" unique_id=1904539038]
-transform = Transform3D(0.9961947, -0.087155744, 0, 0.087155744, 0.9961947, 0, 0, 0, 1, 0, -0.6875, 0)
+transform = Transform3D(0.9961947, -0.08715574, 0, 0.08715574, 0.9961947, 0, 0, 0, 1, 0, -0.6875, 0)
 
 [node name="sphere10" type="MeshInstance3D" parent="corpo/corpo2/torso1/Arm2/pt2 arm2" unique_id=843982654]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.3125, 0)
@@ -1560,6 +1560,7 @@ path_height_offset = 1.0
 
 [node name="EnemyArea" type="Area3D" parent="." unique_id=1729432382]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.058145, 0)
+collision_layer = 16
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="EnemyArea" unique_id=494104650]
 shape = SubResource("CylinderShape3D_0830c")
@@ -1567,6 +1568,7 @@ debug_color = Color(0.95088524, 8.663535e-07, 0.56881344, 0.41960785)
 
 [node name="ChaseArea" type="Area3D" parent="." unique_id=378851505]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.20039034, 0)
+collision_layer = 16
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ChaseArea" unique_id=240337681]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.86505127, 0)

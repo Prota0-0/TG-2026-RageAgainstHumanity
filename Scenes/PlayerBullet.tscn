@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c7m2yc8cmpd3n"]
 
-[ext_resource type="Script" uid="uid://clkxpb7o4qas" path="res://Scripts/bullet.gd" id="1_vlxeq"]
-[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Scripts/hitbox.gd" id="2_65pnx"]
+[ext_resource type="Script" uid="uid://clkxpb7o4qas" path="res://Assets/Scripts/bullet.gd" id="1_vlxeq"]
+[ext_resource type="Script" uid="uid://dedaal1rid746" path="res://Assets/Scripts/hitbox.gd" id="2_65pnx"]
 
 [sub_resource type="SphereMesh" id="SphereMesh_vlxeq"]
 
@@ -40,7 +40,7 @@ surface_material_override/0 = SubResource("StandardMaterial3D_qvus8")
 [node name="RayCast3D" type="RayCast3D" parent="." unique_id=446455573]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 0.675, 0, 0, 0)
 target_position = Vector3(0, 0, -1)
-collision_mask = 8
+collision_mask = 15
 collide_with_areas = true
 debug_shape_thickness = 5
 
